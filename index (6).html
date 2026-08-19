@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inaiara Seibel — Gerente de Projetos de Software, Produtos Digitais & IA</title>
+<meta name="description" content="Portfólio de Inaiara Seibel: gerente de projetos de desenvolvimento de software, produtos digitais e IA. PMP®, Product Owner Sênior, professora e pesquisadora em Engenharia de Software.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #FAF9FC;
+    --bg-2: #F2EDFA;
+    --surface: #FFFFFF;
+    --ink: #221C31;
+    --ink-soft: #5F5876;
+    --ink-faint: #8B84A0;
+    --purple: #6C4FD6;
+    --purple-deep: #4E36A8;
+    --lilac: #B9A6F2;
+    --lilac-bg: #EEE8FC;
+    --lilac-bg-2: #E4DAFA;
+    --line: #E3DDF2;
+    --line-strong: #D2C7EE;
+    --tag-gestao: #4E36A8;
+    --tag-produto: #6C4FD6;
+    --tag-docencia: #9B4FBE;
+    --tag-pesquisa: #3E6FB0;
+    --radius: 4px;
+    --display: "Space Grotesk", sans-serif;
+    --body: "Source Serif 4", Georgia, serif;
+    --mono: "IBM Plex Mono", monospace;
+  }
+
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    *{ animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; }
+  }
+
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--body);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  a{ color:inherit; }
+  :focus-visible{ outline:2px solid var(--purple); outline-offset:3px; }
+  .wrap{ max-width:1180px; margin:0 auto; padding:0 2cm; }
+  img,svg{ display:block; max-width:100%; }
+
+  header.topnav{
+    position:sticky; top:0; z-index:50;
+    background:rgba(250,249,252,0.9);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .topnav-inner{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 2cm; max-width:1180px; margin:0 auto;
+  }
+  .brand{
+    font-family:var(--mono); font-size:13px; letter-spacing:0.05em;
+    color:var(--ink-soft); text-decoration:none;
+  }
+  .brand strong{ color:var(--ink); font-weight:500; }
+  nav.tabs{ display:flex; gap:2px; flex-wrap:wrap; }
+  nav.tabs a{
+    font-family:var(--mono); font-size:12.5px; letter-spacing:0.02em;
+    text-decoration:none; color:var(--ink-soft);
+    padding:8px 12px; border-radius:var(--radius);
+    transition:background 0.15s ease, color 0.15s ease;
+  }
+  nav.tabs a:hover{ background:var(--lilac-bg); color:var(--purple-deep); }
+
+  main{ position:relative; z-index:1; }
+  .hero{ position:relative; padding:100px 0 56px; overflow:hidden; }
+  .hero-node-art{
+    position:absolute; top:-40px; right:-60px; width:520px; height:520px;
+    opacity:0.55; pointer-events:none; z-index:0;
+  }
+  .hero-inner{ position:relative; z-index:1; max-width:760px; }
+  .eyebrow{
+    font-family:var(--mono); font-size:12.5px; letter-spacing:0.14em;
+    color:var(--purple); text-transform:uppercase; margin:0 0 22px;
+  }
+  h1.headline{
+    font-family:var(--display); font-weight:700;
+    font-size:clamp(2.2rem, 5vw, 3.4rem);
+    line-height:1.12; margin:0 0 22px; letter-spacing:-0.01em; color:var(--ink);
+  }
+  h1.headline .accent{
+    background:linear-gradient(90deg, var(--purple-deep), var(--purple) 60%, var(--lilac));
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .hero-sub{
+    font-family:var(--body); font-size:1.12rem; color:var(--ink-soft);
+    max-width:58ch; margin:0 0 34px;
+  }
+  .hero-divider{ height:1px; background:var(--line-strong); margin:0 0 22px; max-width:640px; }
+  .tag-line{
+    font-family:var(--mono); font-size:13px; color:var(--ink-soft);
+    display:flex; flex-wrap:wrap; gap:0;
+  }
+  .tag-line span:not(:last-child)::after{ content:"|"; margin-left:14px; margin-right:14px; color:var(--line-strong); }
+
+  .facts{
+    display:grid; grid-template-columns:repeat(4, 1fr); gap:1px;
+    background:var(--line); border:1px solid var(--line); border-radius:var(--radius);
+    overflow:hidden; margin-top:48px;
+  }
+  .fact{ background:var(--surface); padding:20px 22px; }
+  .fact .num{ font-family:var(--display); font-weight:700; font-size:1.5rem; color:var(--purple-deep); }
+  .fact .label{ font-family:var(--mono); font-size:11px; color:var(--ink-faint); letter-spacing:0.03em; margin-top:4px; }
+
+  .section{ padding:64px 0; border-top:1px solid var(--line); }
+  .section-head{ margin-bottom:36px; max-width:640px; }
+  .section-eyebrow{
+    font-family:var(--mono); font-size:12px; letter-spacing:0.12em;
+    color:var(--purple); text-transform:uppercase; margin:0 0 10px;
+  }
+  .section-title{
+    font-family:var(--display); font-weight:600; font-size:clamp(1.5rem,3vw,2rem);
+    margin:0 0 12px; color:var(--ink);
+  }
+  .section-desc{ font-size:1.02rem; color:var(--ink-soft); margin:0; }
+
+  .about-text{ max-width:none; }
+  .about-text p{ font-size:1.08rem; color:var(--ink-soft); margin:0 0 18px; }
+  .about-text p:last-child{ margin-bottom:0; }
+
+  .timeline{ position:relative; padding-left:28px; border-left:2px solid var(--line-strong); }
+  .tl-item{
+    position:relative; padding-bottom:34px;
+    opacity:0; transform:translateY(12px);
+    transition:transform 0.5s cubic-bezier(.2,.7,.2,1), opacity 0.5s ease;
+  }
+  .tl-item.is-visible{ opacity:1; transform:translateY(0); }
+  .tl-item:last-child{ padding-bottom:0; }
+  .tl-item::before{
+    content:""; position:absolute; left:-33.5px; top:6px;
+    width:9px; height:9px; border-radius:50%;
+    background:var(--purple); border:2px solid var(--bg);
+    box-shadow:0 0 0 2px var(--lilac);
+  }
+  .tl-period{
+    font-family:var(--mono); font-size:11.5px; color:var(--purple-deep);
+    letter-spacing:0.03em; margin-bottom:6px; display:block;
+  }
+  .tl-item h3{
+    font-family:var(--display); font-size:1.12rem; font-weight:600;
+    margin:0 0 3px; color:var(--ink);
+  }
+  .tl-item .tl-company{
+    font-family:var(--mono); font-size:12.5px; color:var(--ink-faint); margin-bottom:10px; display:block;
+  }
+  .tl-item p{ font-size:0.98rem; color:var(--ink-soft); margin:0; max-width:68ch; }
+  .tl-tag{
+    display:inline-block; font-family:var(--mono); font-size:10px;
+    letter-spacing:0.05em; color:#fff; padding:2px 8px; border-radius:2px;
+    margin-bottom:10px; text-transform:uppercase;
+  }
+  .tl-tag.gestao{ background:var(--tag-gestao); }
+  .tl-tag.produto{ background:var(--tag-produto); }
+  .tl-tag.docencia{ background:var(--tag-docencia); }
+  .tl-tag.pesquisa{ background:var(--tag-pesquisa); }
+
+  .early-toggle{
+    font-family:var(--mono); font-size:12.5px; color:var(--purple-deep);
+    background:none; border:1px solid var(--line-strong); border-radius:var(--radius);
+    padding:10px 16px; cursor:pointer; margin-top:8px;
+    display:inline-flex; align-items:center; gap:8px;
+  }
+  .early-toggle:hover{ background:var(--lilac-bg); }
+  .early-list{ list-style:none; margin:18px 0 0; padding:0; display:none; }
+  .early-list.is-open{ display:block; }
+  .early-list li{
+    display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap;
+    padding:12px 0; border-bottom:1px solid var(--line);
+    font-size:0.95rem;
+  }
+  .early-list li:last-child{ border-bottom:none; }
+  .early-list .role{ color:var(--ink); font-weight:500; }
+  .early-list .company{ color:var(--ink-soft); }
+  .early-list .period{ font-family:var(--mono); font-size:11.5px; color:var(--ink-faint); white-space:nowrap; }
+
+  .projects-company{ margin-bottom:44px; }
+  .projects-company:last-child{ margin-bottom:0; }
+  .company-header{
+    display:flex; align-items:baseline; gap:12px;
+    margin-bottom:18px; padding-bottom:10px; border-bottom:1px solid var(--line-strong);
+  }
+  .company-header h3{
+    font-family:var(--display); font-weight:600; font-size:1.15rem; color:var(--ink); margin:0;
+  }
+  .company-header .company-role{
+    font-family:var(--mono); font-size:11.5px; color:var(--ink-faint);
+  }
+  .project-cards{ display:grid; grid-template-columns:repeat(2, 1fr); gap:18px; }
+  .project-card{
+    background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+    padding:24px;
+  }
+  .project-card h4{
+    font-family:var(--display); font-size:1.02rem; font-weight:600;
+    margin:0 0 6px; color:var(--ink);
+  }
+  .project-card .project-role{
+    font-family:var(--mono); font-size:11px; color:var(--purple-deep);
+    margin-bottom:12px; display:block;
+  }
+  .project-card p.desc{ font-size:0.93rem; color:var(--ink-soft); margin:0 0 16px; }
+  .impact-box{
+    background:var(--lilac-bg); border-left:3px solid var(--purple);
+    border-radius:2px; padding:12px 14px;
+  }
+  .impact-box .impact-label{
+    font-family:var(--mono); font-size:10px; letter-spacing:0.06em; text-transform:uppercase;
+    color:var(--purple-deep); display:block; margin-bottom:5px;
+  }
+  .impact-box p{ font-size:0.9rem; color:var(--ink); margin:0; }
+
+  .edu-grid{ display:grid; grid-template-columns:repeat(2, 1fr); gap:18px; }
+  .edu-card{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:22px; }
+  .edu-card .period{ font-family:var(--mono); font-size:11px; color:var(--purple-deep); margin-bottom:8px; display:block; }
+  .edu-card h3{ font-family:var(--display); font-size:1rem; font-weight:600; margin:0 0 4px; }
+  .edu-card p{ font-size:0.92rem; color:var(--ink-soft); margin:0; }
+
+  .skills-grid{ display:grid; grid-template-columns:1.1fr 1fr 0.8fr; gap:28px; }
+  .skills-block h3{
+    font-family:var(--display); font-size:0.95rem; font-weight:600;
+    text-transform:uppercase; letter-spacing:0.04em; color:var(--ink-faint);
+    margin:0 0 16px;
+  }
+  .chip-row{ display:flex; flex-wrap:wrap; gap:8px; }
+  .chip{
+    font-family:var(--mono); font-size:12px; color:var(--purple-deep);
+    background:var(--lilac-bg); border:1px solid var(--lilac-bg-2);
+    padding:6px 12px; border-radius:20px;
+  }
+  .cert-list, .lang-list{ list-style:none; margin:0; padding:0; }
+  .cert-list li, .lang-list li{
+    padding:9px 0; border-bottom:1px solid var(--line);
+    font-size:0.94rem; color:var(--ink-soft);
+    display:flex; justify-content:space-between; gap:12px;
+  }
+  .cert-list li:last-child, .lang-list li:last-child{ border-bottom:none; }
+  .lang-list .level{ font-family:var(--mono); font-size:11px; color:var(--purple-deep); white-space:nowrap; }
+
+  .research-grid{ display:grid; grid-template-columns:repeat(3, 1fr); gap:18px; }
+  .research-card{
+    background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+    padding:24px; display:flex; flex-direction:column; gap:10px;
+  }
+  .research-card .tl-tag{ align-self:flex-start; }
+  .research-card h3{ font-family:var(--display); font-size:1.02rem; font-weight:600; margin:0; }
+  .research-card p{ font-size:0.92rem; color:var(--ink-soft); margin:0; flex-grow:1; }
+  .research-card .meta{ font-family:var(--mono); font-size:11px; color:var(--ink-faint); }
+
+  .cta-panel{
+    background:linear-gradient(135deg, var(--purple-deep), var(--purple));
+    color:#fff; border-radius:var(--radius); padding:44px;
+    display:grid; grid-template-columns:1.1fr 0.9fr; gap:36px; align-items:center;
+  }
+  .cta-panel h3{ font-family:var(--display); font-size:1.6rem; margin:0 0 14px; }
+  .cta-panel p{ font-size:1rem; color:rgba(255,255,255,0.86); margin:0 0 14px; }
+  .cta-panel p:last-child{ margin-bottom:0; }
+  .cta-btn{
+    display:inline-flex; align-items:center; gap:8px;
+    background:#fff; color:var(--purple-deep);
+    font-family:var(--mono); font-size:12.5px; letter-spacing:0.03em;
+    padding:12px 18px; border-radius:2px; text-decoration:none;
+    transition:transform 0.15s ease;
+  }
+  .cta-btn:hover{ transform:translateY(-2px); }
+  .service-slots{
+    font-family:var(--mono); font-size:11.5px; color:rgba(255,255,255,0.86);
+    border-left:2px solid rgba(255,255,255,0.5); padding-left:14px; line-height:1.9;
+  }
+  .service-slots strong{ display:block; color:#fff; font-family:var(--body); font-size:0.95rem; margin-bottom:4px; }
+
+  footer{ border-top:1px solid var(--line); padding:48px 0 40px; }
+  .footer-grid{ display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:24px; }
+  .footer-contact{ display:flex; flex-direction:column; gap:6px; margin-top:10px; }
+  .footer-links{ display:flex; gap:22px; flex-wrap:wrap; margin-top:10px; }
+  .footer-links a, .footer-contact a{
+    font-family:var(--mono); font-size:12.5px; text-decoration:none;
+    color:var(--ink-soft); border-bottom:1px solid transparent;
+    transition:color 0.15s ease, border-color 0.15s ease;
+  }
+  .footer-links a:hover, .footer-contact a:hover{ color:var(--purple-deep); border-color:var(--purple-deep); }
+  .footer-note{ font-family:var(--mono); font-size:11px; color:var(--ink-faint); }
+
+  @media (max-width: 980px){
+    .facts{ grid-template-columns:repeat(2,1fr); }
+    .skills-grid{ grid-template-columns:1fr; gap:32px; }
+    .research-grid{ grid-template-columns:1fr; }
+    .edu-grid{ grid-template-columns:1fr; }
+    .project-cards{ grid-template-columns:1fr; }
+    .cta-panel{ grid-template-columns:1fr; padding:30px; }
+    .hero-node-art{ width:360px; height:360px; opacity:0.35; }
+  }
+  @media (max-width: 620px){
+    .wrap{ padding:0 18px; }
+    .topnav-inner{ padding:14px 18px; flex-direction:column; align-items:flex-start; gap:8px; }
+    .hero{ padding:56px 0 40px; }
+    .facts{ grid-template-columns:1fr 1fr; }
+    .section{ padding:44px 0; }
+    .timeline{ padding-left:22px; }
+    .tl-item::before{ left:-27.5px; }
+    .hero-node-art{ display:none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topnav">
+  <div class="topnav-inner">
+    <a class="brand" href="#top"><strong>INAIARA SEIBEL</strong> · <strong>portfólio profissional</strong></a>
+    <nav class="tabs" aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#formacao">Formação</a>
+      <a href="#competencias">Competências</a>
+      <a href="#pesquisa">Pesquisa</a>
+      <a href="#mentoria">Mentoria</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero wrap">
+    <svg class="hero-node-art" viewBox="0 0 500 500" aria-hidden="true">
+      <g stroke="#B9A6F2" stroke-width="1" opacity="0.7">
+        <line x1="420" y1="40" x2="470" y2="110"/>
+        <line x1="420" y1="40" x2="360" y2="90"/>
+        <line x1="360" y1="90" x2="470" y2="110"/>
+        <line x1="360" y1="90" x2="300" y2="60"/>
+        <line x1="470" y1="110" x2="440" y2="190"/>
+        <line x1="440" y1="190" x2="360" y2="90"/>
+        <line x1="440" y1="190" x2="480" y2="260"/>
+        <line x1="300" y1="60" x2="250" y2="20"/>
+        <line x1="440" y1="190" x2="370" y2="230"/>
+        <line x1="370" y1="230" x2="410" y2="300"/>
+      </g>
+      <g fill="#6C4FD6">
+        <circle cx="420" cy="40" r="4"/>
+        <circle cx="470" cy="110" r="3"/>
+        <circle cx="360" cy="90" r="5"/>
+        <circle cx="300" cy="60" r="3"/>
+        <circle cx="440" cy="190" r="4.5"/>
+        <circle cx="480" cy="260" r="3"/>
+        <circle cx="250" cy="20" r="2.5"/>
+        <circle cx="370" cy="230" r="3.5"/>
+        <circle cx="410" cy="300" r="3"/>
+      </g>
+    </svg>
+
+    <div class="hero-inner">
+      <p class="eyebrow">Portfólio profissional</p>
+      <h1 class="headline">Gestão de projetos e produtos de software guiados por <span class="accent">estratégia, dados e IA</span></h1>
+      <p class="hero-sub">Sou Inaiara Seibel, PMP®, com formação sólida em Engenharia de Software e experiência de ponta a ponta em produtos e projetos digitais complexos — do discovery à sustentação, sempre com foco em valor de negócio e eficiência operacional.</p>
+      <div class="hero-divider"></div>
+      <p class="tag-line">
+        <span>Gerente de Projetos de TI</span>
+        <span>Product Owner Sênior</span>
+        <span>PMP®</span>
+        <span>IA Aplicada a Projetos</span>
+        <span>Engenharia de Software</span>
+      </p>
+
+      <div class="facts">
+        <div class="fact"><div class="num">7+</div><div class="label">anos em projetos e produtos de TI</div></div>
+        <div class="fact"><div class="num">PMP®</div><div class="label">certificação vigente até 2029</div></div>
+        <div class="fact"><div class="num">MSc</div><div class="label">Engenharia de Software · Unipampa</div></div>
+        <div class="fact"><div class="num">5 mil+</div><div class="label">pessoas na comunidade do LinkedIn</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="sobre">
+    <div class="section-head">
+      <p class="section-eyebrow">Sobre</p>
+      <h2 class="section-title">Elo estratégico entre negócio, tecnologia e pessoas</h2>
+    </div>
+    <div class="about-text">
+      <p>Sou Product Owner com sólida formação em Engenharia de Software, atuando no design, evolução e sustentabilidade de produtos digitais complexos, com foco em valor de negócio, experiência do usuário e eficiência operacional. Meu trabalho combina visão técnica, analítica e estratégica, o que me permite transitar com segurança entre negócio e tecnologia.</p>
+      <p>Atuo de ponta a ponta no ciclo de vida do produto: lidero discovery contínuo, definição e priorização de backlog, planejamento e acompanhamento de roadmap, refinamento de requisitos e apoio à evolução e migração de sistemas. Tenho experiência em diferentes contextos — produtos SaaS, plataformas de autoatendimento e sistemas corporativos — sempre orientada por dados, hipóteses e métricas, aplicando metodologias ágeis, práticas de product discovery e forte colaboração com times multidisciplinares.</p>
+      <p>Ao longo da carreira, atuo como elo estratégico entre stakeholders, times de engenharia e usuários finais, contribuindo para escopo e priorização mais claros, redução de riscos e retrabalho, decisões mais informadas e entregas sustentáveis e escaláveis. Sou Analista de Sistemas, Licenciada em Computação, tenho MBA em Engenharia de Software e MBA em Gerenciamento de Projetos e Métodos Ágeis, e curso atualmente Mestrado em Engenharia de Software — o que fortalece minha atuação prática com pensamento crítico, embasamento científico e mentalidade de melhoria contínua.</p>
+      <p>Também sou voluntária no PMI-RS, liderando iniciativas voltadas à profissionalização da gestão de projetos e produtos. Acredito no impacto da tecnologia quando guiada por uma visão de produto clara e por forte colaboração entre pessoas, processos e estratégia.</p>
+    </div>
+  </section>
+
+  <section class="section wrap" id="experiencia">
+    <div class="section-head">
+      <p class="section-eyebrow">Trajetória profissional</p>
+      <h2 class="section-title">Experiência</h2>
+      <p class="section-desc">Do primeiro contato com sistemas de informação à gestão de projetos e produtos de software de ponta a ponta.</p>
+    </div>
+
+    <div class="timeline">
+
+      <article class="tl-item">
+        <span class="tl-tag produto">Produto</span>
+        <span class="tl-period">Dezembro de 2024 — atual · Santa Cruz do Sul, RS</span>
+        <h3>Product Owner Sênior</h3>
+        <span class="tl-company">IMPLY</span>
+        <p>Responsável pela solução de totens de autoatendimento para clientes de grande porte como AEGEA, SEPLAG e SANEPAR, atuando como elo estratégico entre negócio e desenvolvimento. Lidero a gestão e priorização do backlog, o refinamento de requisitos com times multidisciplinares, o planejamento e acompanhamento do roadmap e o apoio a processos de migração e evolução de sistemas, sempre orientada por entrega contínua de valor.</p>
+      </article>
+
+      <article class="tl-item">
+        <span class="tl-tag docencia">Docência</span>
+        <span class="tl-period">Julho — dezembro de 2025 · Santa Cruz do Sul, RS</span>
+        <h3>Professora</h3>
+        <span class="tl-company">Universidade de Santa Cruz do Sul (UNISC)</span>
+        <p>Docente da disciplina de Análise e Design de Sistemas no curso Técnico em Informática.</p>
+      </article>
+
+      <article class="tl-item">
+        <span class="tl-tag docencia">Docência</span>
+        <span class="tl-period">Março de 2023 — dezembro de 2024</span>
+        <h3>Professora</h3>
+        <span class="tl-company">IFSUL — Instituto Federal Sul-rio-grandense</span>
+        <p>Lecionei nos cursos técnicos integrados em Informática e Refrigeração (Informática Instrumental, Web Design, Design Gráfico e Segurança da Informação) e no curso superior de Tecnologia em Análise e Desenvolvimento de Sistemas, na disciplina de Gestão de Projetos de Desenvolvimento de Software.</p>
+      </article>
+
+      <article class="tl-item">
+        <span class="tl-tag gestao">Gestão</span>
+        <span class="tl-period">Junho de 2023 — novembro de 2024 · Brasil</span>
+        <h3>Gerente de Projetos de Tecnologia da Informação Sênior</h3>
+        <span class="tl-company">PsBR Tecnologia LTDA</span>
+        <p>Gerente de Escritório de Projetos (PMO), responsável pela coordenação de times de desenvolvimento de produtos e operações de sustentação, estruturando processos e governança de projetos estratégicos. Liderei equipes multifuncionais, defini metodologias e boas práticas de gestão, acompanhei indicadores de desempenho e atuei na mitigação de riscos ao longo do ciclo de vida dos projetos, com foco em previsibilidade, eficiência operacional e entrega consistente de valor.</p>
+      </article>
+
+      <article class="tl-item">
+        <span class="tl-tag docencia">Docência</span>
+        <span class="tl-period">Janeiro de 2023 — janeiro de 2024 · Santa Cruz do Sul, RS</span>
+        <h3>Professora</h3>
+        <span class="tl-company">Universidade de Santa Cruz do Sul (UNISC)</span>
+        <p>Responsável pelas disciplinas de Programação Web I, Programação Web II e Análise e Projeto de Sistemas no curso Técnico em Informática, aproximando teoria e prática com exemplos e projetos aplicados.</p>
+      </article>
+
+      <article class="tl-item">
+        <span class="tl-tag gestao">Gestão ágil</span>
+        <span class="tl-period">Novembro de 2022 — julho de 2023 · Uberlândia, MG</span>
+        <h3>Analista de Projetos Pleno (Scrum Master)</h3>
+        <span class="tl-company">Projetas Soluções Integradas</span>
+        <p>Em outsourcing para a Stefanini, atuei como Scrum Master de dois times de desenvolvimento simultâneos em um projeto do grupo Stellantis voltado aos aplicativos de cartão das marcas JEEP e RAM, com integração a bandeiras de pagamento (Mastercard), conformidade com PCI-DSS, adequação à LGPD e forte aderência a regras de negócio. Negociei e alinhei o backlog junto ao Product Owner, traduzindo prioridades de negócio e exigências de compliance em itens claros para os times, o que reduziu retrabalho e manteve o roadmap consistente entre os squads.</p>
+      </article>
+
+      <article class="tl-item">
+        <span class="tl-tag produto">Produto</span>
+        <span class="tl-period">Junho de 2021 — outubro de 2022 · Híbrido</span>
+        <h3>Analista de Negócios Pleno</h3>
+        <span class="tl-company">Paipe | Tecnologia e Inovação</span>
+        <p>Atuei como Analista de Sistemas, de Negócios e Gestora de Projetos, prestando consultoria para empresas como Beira Rio Calçados, HIGRA e FCC, além dos produtos internos PayOS e PaperOn. Trabalhei com Node.js, React, React Native, TypeScript, SQL e PHP, em arquiteturas cloud (AWS e Azure) e bancos relacionais e não relacionais, incluindo um sistema web e mobile de IoT para a HIGRA com transmissão de dados via protocolo MQTT. No mesmo período (fev.–ago. 2022), também atuei como Professora de Tecnologia na empresa, compartilhando esse conhecimento técnico com alunos e profissionais.</p>
+      </article>
+
+      <article class="tl-item">
+        <span class="tl-tag gestao">Sistemas</span>
+        <span class="tl-period">Janeiro — abril de 2021 · Santa Cruz do Sul, RS</span>
+        <h3>Analista de Sistemas de TI Júnior</h3>
+        <span class="tl-company">Premium Tabacos do Brasil</span>
+        <p>Minha primeira posição efetiva na área de tecnologia: suporte e manutenção de sistemas internos, análise de demandas e resolução de incidentes, contribuindo para a continuidade das operações de TI.</p>
+      </article>
+
+      <article class="tl-item">
+        <span class="tl-tag gestao">Sistemas</span>
+        <span class="tl-period">Maio — agosto de 2018 · Candiota, RS</span>
+        <h3>Analista e Desenvolvedora de Sistemas</h3>
+        <span class="tl-company">Eletrobrás CGTEE — Companhia de Geração Térmica de Energia Elétrica</span>
+        <p>Manutenção e atualização do site institucional, incluindo dados de sensores exibidos em tempo real, garantindo disponibilidade, confiabilidade e transparência das informações operacionais publicadas.</p>
+      </article>
+
+      <button class="early-toggle" id="early-toggle" aria-expanded="false" aria-controls="early-list">
+        Ver trajetória inicial (2009–2023) ↓
+      </button>
+      <ul class="early-list" id="early-list">
+        <li><span class="role">Operadora Audiovisual</span><span class="company">CEISC</span><span class="period">Fev/2020 – Mar/2023</span></li>
+        <li><span class="role">Auxiliar Administrativa</span><span class="company">PMSCS — Prefeitura de Santa Cruz do Sul</span><span class="period">Jul/2019 – Jul/2020</span></li>
+        <li><span class="role">Supervisora Comercial</span><span class="company">Damásio Educacional</span><span class="period">Jun/2017 – Out/2017</span></li>
+        <li><span class="role">Gerente de Unidade</span><span class="company">Damásio Educacional</span><span class="period">Jan/2015 – Jun/2017</span></li>
+        <li><span class="role">Auxiliar Administrativo</span><span class="company">Tchê Concursos</span><span class="period">Mar/2012 – Dez/2014</span></li>
+        <li><span class="role">Técnico em Sistemas de Informática</span><span class="company">JW Imobiliária</span><span class="period">Mai/2012 – Jan/2013</span></li>
+        <li><span class="role">Assistente de Contabilidade</span><span class="company">Escritório de Assessoria Empresarial</span><span class="period">Mar/2009 – Nov/2012</span></li>
+        <li><span class="role">Atendente | Jovem Aprendiz</span><span class="company">Papelaria Estrela</span><span class="period">Abr/2009 – Set/2011</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section wrap" id="projetos">
+    <div class="section-head">
+      <p class="section-eyebrow">Projetos & impacto</p>
+      <h2 class="section-title">Projetos por empresa</h2>
+      <p class="section-desc">Uma seleção dos projetos em que atuei diretamente, do mais recente ao mais antigo, com o impacto que cada um gerou.</p>
+    </div>
+
+    <div class="projects-company">
+      <div class="company-header">
+        <h3>IMPLY</h3>
+        <span class="company-role">Product Owner Sênior · dez/2024–atual</span>
+      </div>
+      <div class="project-cards">
+        <article class="project-card">
+          <h4>SANEPAR — totem de autoatendimento</h4>
+          <span class="project-role">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
+          <p class="desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a SANEPAR, companhia de saneamento do Paraná, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
+          <div class="impact-box">
+            <span class="impact-label">Impacto</span>
+            <p>A SANEPAR presta serviço de água e esgoto a 345 municípios do Paraná, com 100% da população urbana abastecida com água tratada. O totem que ajudo a evoluir é um dos canais de atendimento dessa operação de escala estadual.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h4>SABESP — totem de autoatendimento</h4>
+          <span class="project-role">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
+          <p class="desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a SABESP, companhia de saneamento do estado de São Paulo, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
+          <div class="impact-box">
+            <span class="impact-label">Impacto</span>
+            <p>A SABESP abastece mais de 30 milhões de pessoas em 376 municípios paulistas, sendo uma das maiores companhias de saneamento do mundo em número de pessoas atendidas. O totem é um dos pontos de contato dessa base de clientes com a companhia.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h4>CELESC — totem de autoatendimento</h4>
+          <span class="project-role">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
+          <p class="desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a CELESC, distribuidora de energia elétrica de Santa Catarina, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
+          <div class="impact-box">
+            <span class="impact-label">Impacto</span>
+            <p>A CELESC atende mais de 3,3 milhões de unidades consumidoras em 285 municípios de Santa Catarina e do Paraná, o que dá ao totem de autoatendimento um papel relevante na capilaridade do atendimento ao consumidor final.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h4>AEGEA Águas do Piauí — totem de autoatendimento</h4>
+          <span class="project-role">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
+          <p class="desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a Águas do Piauí, concessionária do grupo AEGEA responsável pelo saneamento no estado, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
+          <div class="impact-box">
+            <span class="impact-label">Impacto</span>
+            <p>A Águas do Piauí atende mais de 2,3 milhões de pessoas em 221 municípios piauienses, em uma concessão que segue em expansão pelo estado. O totem soma-se aos canais digitais (app e central 24h) que sustentam esse atendimento em larga escala.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h4>AEGEA Águas do Pará — totem de autoatendimento</h4>
+          <span class="project-role">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
+          <p class="desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a Águas do Pará, concessionária do grupo AEGEA responsável pelo saneamento no estado, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
+          <div class="impact-box">
+            <span class="impact-label">Impacto</span>
+            <p>A Águas do Pará já atende mais de 5,3 milhões de pessoas em 119 municípios paraenses, incluindo Belém, capital sede da COP30, em um contrato que prevê universalizar o saneamento no estado até 2033. O totem é parte da estrutura de atendimento dessa operação em plena expansão.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h4>SEPLAG MG — totem de autoatendimento</h4>
+          <span class="project-role">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
+          <p class="desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a SEPLAG MG, Secretaria de Estado de Planejamento e Gestão de Minas Gerais, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
+          <div class="impact-box">
+            <span class="impact-label">Impacto</span>
+            <p>A SEPLAG MG coordena uma rede estadual de Unidades de Atendimento Integrado (UAIs) com terminais de autoatendimento distribuídos por todas as regiões de Minas Gerais, ampliando a autonomia da população mineira no acesso a serviços públicos sem depender de atendimento presencial.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h4>E-commerce embarcado — venda de ingressos via autoatendimento</h4>
+          <span class="project-role">Papel: Product Owner Sênior (produto interno)</span>
+          <p class="desc">Sou Product Owner do produto interno de e-commerce embarcado no totem, responsável pela venda de ingressos diretamente via autoatendimento.</p>
+          <div class="impact-box">
+            <span class="impact-label">Impacto</span>
+            <p>Deu ao cliente final um canal de compra autônomo, disponível fora do horário de atendimento presencial, reduzindo filas e a dependência de um atendente para a venda de ingressos.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h4>Bowling — venda de ingressos e abertura de pista</h4>
+          <span class="project-role">Papel: Product Owner Sênior (produto interno)</span>
+          <p class="desc">Sou Product Owner do produto Bowling, totem de autoatendimento que permite ao cliente comprar ingressos e abrir a própria pista de boliche sem intervenção de um atendente.</p>
+          <div class="impact-box">
+            <span class="impact-label">Impacto</span>
+            <p>Automatizou etapas do atendimento presencial em casas de boliche, agilizando o início do jogo para o cliente final e reduzindo a necessidade de atendentes dedicados a essa tarefa.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="projects-company">
+      <div class="company-header">
+        <h3>PsBR Tecnologia LTDA</h3>
+        <span class="company-role">Gerente de Projetos de TI Sênior (PMO) · 2023–2024</span>
+      </div>
+      <div class="project-cards">
+        <article class="project-card">
+          <h4>PMO e gestão de projetos para grupo funerário de 5 empresas</h4>
+          <span class="project-role">Papel: Gerente de PMO e gerente de projetos</span>
+          <p class="desc">Atendi um grupo empresarial do ramo funerário formado por cinco empresas — Museu Haas, Funerária Haas (empresa centenária do setor), Neuhaus Crematório e Capelas, Plano Boa Vida e Crematório Pet — respondendo pela gestão do ERP do grupo e pelos sites institucionais do Plano Boa Vida e do Crematório Pet, atuando como Gerente de PMO e gerente de projetos.</p>
+          <div class="impact-box">
+            <span class="impact-label">Impacto</span>
+            <p>Centralizou a governança de projetos e sistemas de um grupo com cinco empresas distintas sob uma única frente de PMO, garantindo consistência de processos, prazos e orçamento entre as unidades e sustentando a operação digital (ERP e sites) que dá suporte ao atendimento em um setor onde confiança e continuidade são essenciais para famílias em momentos sensíveis.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="projects-company">
+      <div class="company-header">
+        <h3>Projetas Soluções Integradas</h3>
+        <span class="company-role">Analista de Projetos Pleno (Scrum Master) · 2022–2023 · Uberlândia, MG</span>
+      </div>
+      <div class="project-cards">
+        <article class="project-card">
+          <h4>Aplicativos de cartão JEEP e RAM — grupo Stellantis</h4>
+          <span class="project-role">Papel: Scrum Master de dois times simultâneos, em outsourcing via Stefanini</span>
+          <p class="desc">Liderei a gestão ágil de dois times de desenvolvimento simultâneos para os aplicativos dos cartões JEEP e RAM, lançados em parceria com a Mastercard — o RAM Card foi o primeiro cartão de crédito de uma marca de veículos premium no Brasil. Facilitei todas as cerimônias Scrum em um contexto de alta exigência financeira: conformidade com PCI-DSS e adequação à LGPD no tratamento de dados pessoais e sensíveis. Negociei e alinhei o backlog junto ao Product Owner, traduzindo prioridades de negócio e exigências de compliance em itens claros e priorizados para os times.</p>
+          <div class="impact-box">
+            <span class="impact-label">Impacto</span>
+            <p>Reduziu retrabalho e manteve o roadmap dos dois aplicativos consistente entre os squads, contribuindo para a estabilização da cadência de sprints em um ambiente multi-stakeholder (Stefanini, Stellantis e times internos) e fortalecendo a confiança do cliente na entrega contínua de um produto financeiro pioneiro no mercado automotivo brasileiro.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="projects-company">
+      <div class="company-header">
+        <h3>Paipe | Tecnologia e Inovação</h3>
+        <span class="company-role">Analista de Negócios Pleno · 2021–2022</span>
+      </div>
+      <div class="project-cards">
+        <article class="project-card">
+          <h4>Gestão documental para ateliês terceirizados — Beira Rio Calçados</h4>
+          <span class="project-role">Papel: Analista de Negócios e Gestora de Projeto</span>
+          <p class="desc">Levantei requisitos e conduzi o desenvolvimento de uma aplicação para que os ateliês terceirizados contratados pela Beira Rio Calçados — uma das maiores fabricantes de calçados do mundo, com mais de 9 mil funcionários diretos e produtos em mais de 90 países — centralizassem o controle de sua documentação legal, guias e obrigações trabalhistas.</p>
+          <div class="impact-box">
+            <span class="impact-label">Impacto</span>
+            <p>Deu à Beira Rio Calçados visibilidade e controle sobre a conformidade documental de toda a sua rede de ateliês terceirizados — parte de uma cadeia produtiva que hoje soma centenas de prestadores de serviço espalhados pelo Rio Grande do Sul — reduzindo o risco trabalhista e regulatório da operação e dando autonomia aos próprios ateliês para manter a documentação em dia.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h4>Monitoramento IoT de turbogeradores — HIGRA</h4>
+          <span class="project-role">Papel: Analista de Negócios e Gestora de Projeto</span>
+          <p class="desc">Participei do desenvolvimento de um site e aplicativo mobile para acompanhamento em tempo real de sensores instalados em turbogeradores da HIGRA, referência nacional em bombas e turbogeradores anfíbios, com equipamentos em operação por todo o Brasil e também em mercados internacionais, com transmissão de dados via protocolo MQTT.</p>
+          <div class="impact-box">
+            <span class="impact-label">Impacto</span>
+            <p>Deu à HIGRA visibilidade remota e em tempo real de equipamentos de uma frota que hoje soma milhares de unidades instaladas pelo país, apoiando decisões de manutenção preventiva e reduzindo a necessidade de deslocamento para inspeção presencial.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h4>Viabilidade de integração com Salesforce — FCC</h4>
+          <span class="project-role">Papel: Analista de Negócios</span>
+          <p class="desc">Analisei a viabilidade de integração com o Salesforce para o desenvolvimento de um novo sistema interno de logística da FCC, indústria de polímeros, mapeando processos e requisitos técnicos do projeto.</p>
+          <div class="impact-box">
+            <span class="impact-label">Impacto</span>
+            <p>Entreguei um diagnóstico técnico que orientou a decisão da FCC sobre como estruturar seu futuro sistema de logística integrado ao Salesforce, antecipando riscos antes do início do desenvolvimento.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h4>PayOS — produto interno de pagamentos</h4>
+          <span class="project-role">Papel: desenvolvimento com o time, do início à entrega</span>
+          <p class="desc">Atuei do início ao fim do ciclo de desenvolvimento do PayOS, produto interno da Paipe, participando da concepção, do levantamento de requisitos e do acompanhamento até o lançamento.</p>
+          <div class="impact-box">
+            <span class="impact-label">Impacto</span>
+            <p>Levou um produto interno da ideia ao lançamento de ponta a ponta, consolidando minha atuação em todo o ciclo de vida de um produto SaaS.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h4>PaperOn — produto interno</h4>
+          <span class="project-role">Papel: participação na fase inicial de desenvolvimento</span>
+          <p class="desc">Integrei o time responsável pela concepção e pelas primeiras etapas de desenvolvimento do PaperOn, produto interno da Paipe.</p>
+          <div class="impact-box">
+            <span class="impact-label">Impacto</span>
+            <p>Contribuí para as fundações do produto na fase mais crítica de definição de escopo e requisitos, quando as decisões têm maior peso sobre o resultado final.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h4>Lets Dev — formação interna de talentos</h4>
+          <span class="project-role">Papel: Coordenadora e professora</span>
+          <p class="desc">Coordenei e lecionei no Lets Dev, programa interno da Paipe voltado à capacitação de novos talentos em tecnologia, cobrindo Node.js, React, React Native, TypeScript e cloud computing.</p>
+          <div class="impact-box">
+            <span class="impact-label">Impacto</span>
+            <p>Fortaleceu o pipeline de talentos técnicos da empresa, formando profissionais internamente e reduzindo a dependência de contratações externas para funções técnicas.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="projects-company">
+      <div class="company-header">
+        <h3>Premium Tabacos do Brasil</h3>
+        <span class="company-role">Analista de Sistemas de TI Júnior · 2021</span>
+      </div>
+      <div class="project-cards">
+        <article class="project-card">
+          <h4>Levantamento de requisitos para substituição do ERP</h4>
+          <span class="project-role">Papel: contratada para levantar requisitos e modelar o novo sistema</span>
+          <p class="desc">Fui contratada especificamente para levantar requisitos e modelar um novo ERP que substituiria o sistema utilizado até então pela empresa. O projeto de substituição acabou sendo descontinuado, e passei a atuar no suporte ao ERP antigo.</p>
+          <div class="impact-box">
+            <span class="impact-label">Impacto</span>
+            <p>Mesmo com a descontinuação do projeto, o trabalho de levantamento e modelagem deixou uma base de requisitos documentada para uma futura modernização, e a transição para o suporte ao ERP legado garantiu a continuidade das operações de TI da empresa sem interrupções.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="projects-company">
+      <div class="company-header">
+        <h3>Eletrobrás CGTEE</h3>
+        <span class="company-role">Analista e Desenvolvedora de Sistemas · 2018</span>
+      </div>
+      <div class="project-cards">
+        <article class="project-card">
+          <h4>Monitoramento em tempo real da usina termelétrica</h4>
+          <span class="project-role">Papel: manutenção e atualização do site institucional</span>
+          <p class="desc">Cuidava do site onde eram atualizados os dados dos sensores da usina termelétrica de Candiota (UTE Candiota III) em tempo real, garantindo que as informações técnicas exibidas publicamente estivessem sempre corretas e disponíveis.</p>
+          <div class="impact-box">
+            <span class="impact-label">Impacto</span>
+            <p>A usina que os dados exibidos representavam tinha 350 MW de capacidade instalada — cerca de 9% de toda a demanda de energia do Rio Grande do Sul na época. Manter esses dados confiáveis e atualizados sustentava a transparência das informações operacionais de uma planta com peso real na matriz energética do estado.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap" id="formacao">
+    <div class="section-head">
+      <p class="section-eyebrow">Formação acadêmica</p>
+      <h2 class="section-title">Formação</h2>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-card">
+        <span class="period">Jan/2025 – Dez/2026 · em andamento</span>
+        <h3>Mestrado em Engenharia de Software</h3>
+        <p>Universidade Federal do Pampa (Unipampa)</p>
+      </div>
+      <div class="edu-card">
+        <span class="period">Set/2024 – Out/2025</span>
+        <h3>MBA em Gestão de Projetos e Metodologias Ágeis</h3>
+        <p>PUC-RS</p>
+      </div>
+      <div class="edu-card">
+        <span class="period">Mar/2023 – Ago/2024</span>
+        <h3>MBA em Engenharia de Software</h3>
+        <p>Universidade Tecnológica Federal do Paraná (UTFPR)</p>
+      </div>
+      <div class="edu-card">
+        <span class="period">Mar/2021 – Mar/2022</span>
+        <h3>Licenciatura em Computação</h3>
+        <p>Centro Universitário Claretiano</p>
+      </div>
+      <div class="edu-card">
+        <span class="period">Jan/2020 – Mai/2021</span>
+        <h3>Pós-Graduação em Direito Eletrônico</h3>
+        <p>Faculdade Venda Nova do Imigrante (FAVENI)</p>
+      </div>
+      <div class="edu-card">
+        <span class="period">2015 – 2018</span>
+        <h3>Tecnologia em Análise e Desenvolvimento de Sistemas</h3>
+        <p>IFSUL — Instituto Federal Sul-rio-grandense</p>
+      </div>
+      <div class="edu-card">
+        <span class="period">2012 – 2014</span>
+        <h3>Técnico em Informática para Internet</h3>
+        <p>IFSUL — Instituto Federal Sul-rio-grandense</p>
+      </div>
+      <div class="edu-card">
+        <span class="period">Dez/2012 – Jan/2016</span>
+        <h3>Bacharelado em Administração</h3>
+        <p>UNINTER</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="competencias">
+    <div class="section-head">
+      <p class="section-eyebrow">Competências</p>
+      <h2 class="section-title">Competências, certificações e idiomas</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skills-block">
+        <h3>Principais competências</h3>
+        <div class="chip-row">
+          <span class="chip">Estratégia de produtos</span>
+          <span class="chip">Agentic AI</span>
+          <span class="chip">Scaled Agile Framework (SAFe)</span>
+          <span class="chip">Scrum</span>
+          <span class="chip">Kanban</span>
+          <span class="chip">PMBOK</span>
+          <span class="chip">Product Discovery</span>
+          <span class="chip">Gestão de backlog e roadmap</span>
+          <span class="chip">SaaS</span>
+          <span class="chip">Cloud (AWS · Azure · Oracle)</span>
+          <span class="chip">IoT & MQTT</span>
+          <span class="chip">PCI-DSS & LGPD</span>
+        </div>
+      </div>
+      <div class="skills-block">
+        <h3>Certificações</h3>
+        <ul class="cert-list">
+          <li><span>PMP® — Project Management Professional</span></li>
+          <li><span>Scrum Escalado: LeSS Framework</span></li>
+          <li><span>Comunicação e Oratória</span></li>
+          <li><span>Certificado de Autoridade: JavaScript</span></li>
+          <li><span>PMI-RS Summit 2024</span></li>
+          <li><span>Língua Inglesa</span></li>
+        </ul>
+      </div>
+      <div class="skills-block">
+        <h3>Idiomas</h3>
+        <ul class="lang-list">
+          <li><span>Português</span><span class="level">Nativo</span></li>
+          <li><span>Inglês</span><span class="level">Professional Working</span></li>
+          <li><span>Espanhol</span><span class="level">Limited Working</span></li>
+          <li><span>Italiano</span><span class="level">Elementary</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="pesquisa">
+    <div class="section-head">
+      <p class="section-eyebrow">Pesquisa & comunidade</p>
+      <h2 class="section-title">Pesquisa, publicações e voluntariado</h2>
+      <p class="section-desc">Onde a prática de produto e projeto encontra o embasamento científico e a comunidade.</p>
+    </div>
+    <div class="research-grid">
+      <article class="research-card">
+        <span class="tl-tag pesquisa">Dissertação</span>
+        <h3>Avaliação empírica de IA em gerência de projetos</h3>
+        <p>Dissertação de mestrado no PPGES/Unipampa sobre o uso de ferramentas de IA generativa e agentiva no apoio à gerência de projetos de software, com o guia GAFIA-GP como artefato central.</p>
+        <span class="meta">Orientação: Prof. Dr. Maicon Bernardino</span>
+      </article>
+      <article class="research-card">
+        <span class="tl-tag pesquisa">Artigo</span>
+        <h3>Taxonomia TAB-PMBOK7</h3>
+        <p>Artigo sobre a percepção do PMBOK® Guide 7ª edição entre profissionais brasileiros, propondo a taxonomia TAB-PMBOK7, com dataset publicado no Zenodo.</p>
+        <span class="meta">Submissão a periódico CSUR</span>
+      </article>
+      <article class="research-card">
+        <span class="tl-tag pesquisa">Jogo sério</span>
+        <h3>The Final Delivery</h3>
+        <p>Jogo sério 2D sobre burnout e gerência de projetos de software, fruto da pesquisa de mestrado, aceito no SE4Games 2026, workshop do CBSoft.</p>
+        <span class="meta">CBSoft 2026 · São Paulo</span>
+      </article>
+      <article class="research-card">
+        <span class="tl-tag gestao">Voluntariado</span>
+        <h3>PMI-RS</h3>
+        <p>Voluntária no capítulo gaúcho do Project Management Institute, liderando iniciativas voltadas à profissionalização da gestão de projetos e produtos e ao desenvolvimento da comunidade.</p>
+        <span class="meta">Atuação contínua</span>
+      </article>
+      <article class="research-card">
+        <span class="tl-tag docencia">Comunidade</span>
+        <h3>5 mil seguidores no LinkedIn</h3>
+        <p>Comunidade construída com publicações semanais sobre gestão de projetos, carreira e tecnologia, incluindo a série Kickstart Monday.</p>
+        <span class="meta">Marco alcançado em 2026</span>
+      </article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="mentoria">
+    <div class="section-head">
+      <p class="section-eyebrow">Serviço</p>
+      <h2 class="section-title">Mentoria de carreira em tecnologia</h2>
+    </div>
+    <div class="cta-panel">
+      <div>
+        <h3>Construída caso a caso, a partir de onde você quer chegar</h3>
+        <p>Atendo pessoas entrando no mercado de tecnologia, migrando de área ou buscando se aperfeiçoar, do desenvolvimento à gestão de projetos de TI. Cada sessão é gravada e, ao final, você recebe uma análise completa com estratégias para alcançar o seu objetivo.</p>
+        <a class="cta-btn" href="https://www.linkedin.com/in/inaiaraseibel" target="_blank" rel="noopener">Falar sobre mentoria →</a>
+      </div>
+      <div class="service-slots">
+        <strong>Horários disponíveis</strong>
+        Terças e quintas · 18h às 20h<br>
+        Sábados · 13h às 15h<br>
+        Vagas limitadas a 6 pessoas por semana
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer id="contato">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-note">Inaiara Soares dos Santos Seibel — Santa Cruz do Sul, RS, Brasil</p>
+      <div class="footer-contact">
+        <a href="mailto:inaiaraseibel@gmail.com">inaiaraseibel@gmail.com</a>
+        <a href="tel:+5551999626190">+55 51 99962-6190</a>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/inaiaraseibel" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://www.instagram.com/projectbyina" target="_blank" rel="noopener">Instagram ↗</a>
+      </div>
+    </div>
+    <p class="footer-note" id="year-note">© <span id="year"></span> Inaiara Seibel</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const items = document.querySelectorAll('.tl-item');
+  if ('IntersectionObserver' in window){
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting){
+          setTimeout(() => entry.target.classList.add('is-visible'), i * 30);
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    items.forEach(c => io.observe(c));
+  } else {
+    items.forEach(c => c.classList.add('is-visible'));
+  }
+
+  const toggle = document.getElementById('early-toggle');
+  const list = document.getElementById('early-list');
+  toggle.addEventListener('click', () => {
+    const open = list.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open);
+    toggle.textContent = open ? 'Ocultar trajetória inicial (2009–2023) ↑' : 'Ver trajetória inicial (2009–2023) ↓';
+  });
+</script>
+
+</body>
+</html>
