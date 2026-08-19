@@ -62,7 +62,7 @@
   }
   .topnav-inner{
     display:flex; align-items:center; justify-content:space-between;
-    padding:16px 2cm; max-width:1180px; margin:0 auto;
+    padding:16px 2cm; max-width:1180px; margin:0 auto; gap:16px; flex-wrap:wrap;
   }
   .brand{
     font-family:var(--mono); font-size:13px; letter-spacing:0.05em;
@@ -77,6 +77,18 @@
     transition:background 0.15s ease, color 0.15s ease;
   }
   nav.tabs a:hover{ background:var(--lilac-bg); color:var(--purple-deep); }
+
+  .nav-right{ display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+
+  .lang-switch{ display:flex; gap:4px; border:1px solid var(--line-strong); border-radius:20px; padding:3px; }
+  .lang-btn{
+    font-family:var(--mono); font-size:11.5px; letter-spacing:0.03em;
+    background:none; border:none; color:var(--ink-soft);
+    padding:5px 10px; border-radius:16px; cursor:pointer;
+    transition:background 0.15s ease, color 0.15s ease;
+  }
+  .lang-btn:hover{ color:var(--purple-deep); }
+  .lang-btn.is-active{ background:var(--purple); color:#fff; }
 
   main{ position:relative; z-index:1; }
   .hero{ position:relative; padding:100px 0 56px; overflow:hidden; }
@@ -307,7 +319,7 @@
   }
   @media (max-width: 620px){
     .wrap{ padding:0 18px; }
-    .topnav-inner{ padding:14px 18px; flex-direction:column; align-items:flex-start; gap:8px; }
+    .topnav-inner{ padding:14px 18px; flex-direction:column; align-items:flex-start; gap:10px; }
     .hero{ padding:56px 0 40px; }
     .facts{ grid-template-columns:1fr 1fr; }
     .section{ padding:44px 0; }
@@ -321,17 +333,25 @@
 
 <header class="topnav">
   <div class="topnav-inner">
-    <a class="brand" href="#top"><strong>INAIARA SEIBEL</strong> · <strong>portfólio profissional</strong></a>
-    <nav class="tabs" aria-label="Navegação principal">
-      <a href="#sobre">Sobre</a>
-      <a href="#experiencia">Experiência</a>
-      <a href="#projetos">Projetos</a>
-      <a href="#formacao">Formação</a>
-      <a href="#competencias">Competências</a>
-      <a href="#pesquisa">Pesquisa</a>
-      <a href="#mentoria">Mentoria</a>
-      <a href="#contato">Contato</a>
-    </nav>
+    <a class="brand" href="#top"><strong>INAIARA SEIBEL</strong> · <strong data-i18n="brand_tagline">portfólio profissional</strong></a>
+    <div class="nav-right">
+      <nav class="tabs" aria-label="Navegação principal">
+        <a href="#sobre" data-i18n="nav_sobre">Sobre</a>
+        <a href="#experiencia" data-i18n="nav_experiencia">Experiência</a>
+        <a href="#projetos" data-i18n="nav_projetos">Projetos</a>
+        <a href="#formacao" data-i18n="nav_formacao">Formação</a>
+        <a href="#competencias" data-i18n="nav_competencias">Competências</a>
+        <a href="#pesquisa" data-i18n="nav_pesquisa">Pesquisa</a>
+        <a href="#mentoria" data-i18n="nav_mentoria">Mentoria</a>
+        <a href="#contato" data-i18n="nav_contato">Contato</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Idioma / Language">
+        <button class="lang-btn is-active" data-lang="pt" type="button">PT</button>
+        <button class="lang-btn" data-lang="en" type="button">EN</button>
+        <button class="lang-btn" data-lang="es" type="button">ES</button>
+        <button class="lang-btn" data-lang="it" type="button">IT</button>
+      </div>
+    </div>
   </div>
 </header>
 
@@ -365,227 +385,227 @@
     </svg>
 
     <div class="hero-inner">
-      <p class="eyebrow">Portfólio profissional</p>
-      <h1 class="headline">Gestão de projetos e produtos de software guiados por <span class="accent">estratégia, dados e IA</span></h1>
-      <p class="hero-sub">Sou Inaiara Seibel, PMP®, com formação sólida em Engenharia de Software e experiência de ponta a ponta em produtos e projetos digitais complexos — do discovery à sustentação, sempre com foco em valor de negócio e eficiência operacional.</p>
+      <p class="eyebrow" data-i18n="hero_eyebrow">Portfólio profissional</p>
+      <h1 class="headline"><span data-i18n="hero_headline_pre">Gestão de projetos e produtos de software guiados por</span> <span class="accent" data-i18n="hero_headline_accent">estratégia, dados e IA</span></h1>
+      <p class="hero-sub" data-i18n="hero_sub">Sou Inaiara Seibel, PMP®, com formação sólida em Engenharia de Software e experiência de ponta a ponta em produtos e projetos digitais complexos — do discovery à sustentação, sempre com foco em valor de negócio e eficiência operacional.</p>
       <div class="hero-divider"></div>
       <p class="tag-line">
-        <span>Gerente de Projetos de TI</span>
-        <span>Product Owner Sênior</span>
+        <span data-i18n="hero_tag1">Gerente de Projetos de TI</span>
+        <span data-i18n="hero_tag2">Product Owner Sênior</span>
         <span>PMP®</span>
-        <span>IA Aplicada a Projetos</span>
-        <span>Engenharia de Software</span>
+        <span data-i18n="hero_tag4">IA Aplicada a Projetos</span>
+        <span data-i18n="hero_tag5">Engenharia de Software</span>
       </p>
 
       <div class="facts">
-        <div class="fact"><div class="num">7+</div><div class="label">anos em projetos e produtos de TI</div></div>
-        <div class="fact"><div class="num">PMP®</div><div class="label">certificação vigente até 2029</div></div>
-        <div class="fact"><div class="num">MSc</div><div class="label">Engenharia de Software · Unipampa</div></div>
-        <div class="fact"><div class="num">5 mil+</div><div class="label">pessoas na comunidade do LinkedIn</div></div>
+        <div class="fact"><div class="num">7+</div><div class="label" data-i18n="fact1_label">anos em projetos e produtos de TI</div></div>
+        <div class="fact"><div class="num">PMP®</div><div class="label" data-i18n="fact2_label">certificação vigente até 2029</div></div>
+        <div class="fact"><div class="num">MSc</div><div class="label" data-i18n="fact3_label">Engenharia de Software · Unipampa</div></div>
+        <div class="fact"><div class="num" data-i18n="fact4_num">5 mil+</div><div class="label" data-i18n="fact4_label">pessoas na comunidade do LinkedIn</div></div>
       </div>
     </div>
   </section>
 
   <section class="section wrap" id="sobre">
     <div class="section-head">
-      <p class="section-eyebrow">Sobre</p>
-      <h2 class="section-title">Elo estratégico entre negócio, tecnologia e pessoas</h2>
+      <p class="section-eyebrow" data-i18n="sobre_eyebrow">Sobre</p>
+      <h2 class="section-title" data-i18n="sobre_title">Elo estratégico entre negócio, tecnologia e pessoas</h2>
     </div>
     <div class="about-text">
-      <p>Sou Product Owner com sólida formação em Engenharia de Software, atuando no design, evolução e sustentabilidade de produtos digitais complexos, com foco em valor de negócio, experiência do usuário e eficiência operacional. Meu trabalho combina visão técnica, analítica e estratégica, o que me permite transitar com segurança entre negócio e tecnologia.</p>
-      <p>Atuo de ponta a ponta no ciclo de vida do produto: lidero discovery contínuo, definição e priorização de backlog, planejamento e acompanhamento de roadmap, refinamento de requisitos e apoio à evolução e migração de sistemas. Tenho experiência em diferentes contextos — produtos SaaS, plataformas de autoatendimento e sistemas corporativos — sempre orientada por dados, hipóteses e métricas, aplicando metodologias ágeis, práticas de product discovery e forte colaboração com times multidisciplinares.</p>
-      <p>Ao longo da carreira, atuo como elo estratégico entre stakeholders, times de engenharia e usuários finais, contribuindo para escopo e priorização mais claros, redução de riscos e retrabalho, decisões mais informadas e entregas sustentáveis e escaláveis. Sou Analista de Sistemas, Licenciada em Computação, tenho MBA em Engenharia de Software e MBA em Gerenciamento de Projetos e Métodos Ágeis, e curso atualmente Mestrado em Engenharia de Software — o que fortalece minha atuação prática com pensamento crítico, embasamento científico e mentalidade de melhoria contínua.</p>
-      <p>Também sou voluntária no PMI-RS, liderando iniciativas voltadas à profissionalização da gestão de projetos e produtos. Acredito no impacto da tecnologia quando guiada por uma visão de produto clara e por forte colaboração entre pessoas, processos e estratégia.</p>
+      <p data-i18n="sobre_p1">Sou Product Owner com sólida formação em Engenharia de Software, atuando no design, evolução e sustentabilidade de produtos digitais complexos, com foco em valor de negócio, experiência do usuário e eficiência operacional. Meu trabalho combina visão técnica, analítica e estratégica, o que me permite transitar com segurança entre negócio e tecnologia.</p>
+      <p data-i18n="sobre_p2">Atuo de ponta a ponta no ciclo de vida do produto: lidero discovery contínuo, definição e priorização de backlog, planejamento e acompanhamento de roadmap, refinamento de requisitos e apoio à evolução e migração de sistemas. Tenho experiência em diferentes contextos — produtos SaaS, plataformas de autoatendimento e sistemas corporativos — sempre orientada por dados, hipóteses e métricas, aplicando metodologias ágeis, práticas de product discovery e forte colaboração com times multidisciplinares.</p>
+      <p data-i18n="sobre_p3">Ao longo da carreira, atuo como elo estratégico entre stakeholders, times de engenharia e usuários finais, contribuindo para escopo e priorização mais claros, redução de riscos e retrabalho, decisões mais informadas e entregas sustentáveis e escaláveis. Sou Analista de Sistemas, Licenciada em Computação, tenho MBA em Engenharia de Software e MBA em Gerenciamento de Projetos e Métodos Ágeis, e curso atualmente Mestrado em Engenharia de Software — o que fortalece minha atuação prática com pensamento crítico, embasamento científico e mentalidade de melhoria contínua.</p>
+      <p data-i18n="sobre_p4">Também sou voluntária no PMI-RS, liderando iniciativas voltadas à profissionalização da gestão de projetos e produtos. Acredito no impacto da tecnologia quando guiada por uma visão de produto clara e por forte colaboração entre pessoas, processos e estratégia.</p>
     </div>
   </section>
 
   <section class="section wrap" id="experiencia">
     <div class="section-head">
-      <p class="section-eyebrow">Trajetória profissional</p>
-      <h2 class="section-title">Experiência</h2>
-      <p class="section-desc">Do primeiro contato com sistemas de informação à gestão de projetos e produtos de software de ponta a ponta.</p>
+      <p class="section-eyebrow" data-i18n="experiencia_eyebrow">Trajetória profissional</p>
+      <h2 class="section-title" data-i18n="experiencia_title">Experiência</h2>
+      <p class="section-desc" data-i18n="experiencia_desc">Do primeiro contato com sistemas de informação à gestão de projetos e produtos de software de ponta a ponta.</p>
     </div>
 
     <div class="timeline">
 
       <article class="tl-item">
-        <span class="tl-tag produto">Produto</span>
-        <span class="tl-period">Dezembro de 2024 — atual · Santa Cruz do Sul, RS</span>
-        <h3>Product Owner Sênior</h3>
+        <span class="tl-tag produto" data-i18n="exp1_tag">Produto</span>
+        <span class="tl-period" data-i18n="exp1_period">Dezembro de 2024 — atual · Santa Cruz do Sul, RS</span>
+        <h3 data-i18n="exp1_title">Product Owner Sênior</h3>
         <span class="tl-company">IMPLY</span>
-        <p>Responsável pela solução de totens de autoatendimento para clientes de grande porte como AEGEA, SEPLAG e SANEPAR, atuando como elo estratégico entre negócio e desenvolvimento. Lidero a gestão e priorização do backlog, o refinamento de requisitos com times multidisciplinares, o planejamento e acompanhamento do roadmap e o apoio a processos de migração e evolução de sistemas, sempre orientada por entrega contínua de valor.</p>
+        <p data-i18n="exp1_desc">Responsável pela solução de totens de autoatendimento para clientes de grande porte como AEGEA, SEPLAG e SANEPAR, atuando como elo estratégico entre negócio e desenvolvimento. Lidero a gestão e priorização do backlog, o refinamento de requisitos com times multidisciplinares, o planejamento e acompanhamento do roadmap e o apoio a processos de migração e evolução de sistemas, sempre orientada por entrega contínua de valor.</p>
       </article>
 
       <article class="tl-item">
-        <span class="tl-tag docencia">Docência</span>
-        <span class="tl-period">Julho — dezembro de 2025 · Santa Cruz do Sul, RS</span>
-        <h3>Professora</h3>
+        <span class="tl-tag docencia" data-i18n="exp2_tag">Docência</span>
+        <span class="tl-period" data-i18n="exp2_period">Julho — dezembro de 2025 · Santa Cruz do Sul, RS</span>
+        <h3 data-i18n="exp2_title">Professora</h3>
         <span class="tl-company">Universidade de Santa Cruz do Sul (UNISC)</span>
-        <p>Docente da disciplina de Análise e Design de Sistemas no curso Técnico em Informática.</p>
+        <p data-i18n="exp2_desc">Docente da disciplina de Análise e Design de Sistemas no curso Técnico em Informática.</p>
       </article>
 
       <article class="tl-item">
-        <span class="tl-tag docencia">Docência</span>
-        <span class="tl-period">Março de 2023 — dezembro de 2024</span>
-        <h3>Professora</h3>
+        <span class="tl-tag docencia" data-i18n="exp3_tag">Docência</span>
+        <span class="tl-period" data-i18n="exp3_period">Março de 2023 — dezembro de 2024</span>
+        <h3 data-i18n="exp3_title">Professora</h3>
         <span class="tl-company">IFSUL — Instituto Federal Sul-rio-grandense</span>
-        <p>Lecionei nos cursos técnicos integrados em Informática e Refrigeração (Informática Instrumental, Web Design, Design Gráfico e Segurança da Informação) e no curso superior de Tecnologia em Análise e Desenvolvimento de Sistemas, na disciplina de Gestão de Projetos de Desenvolvimento de Software.</p>
+        <p data-i18n="exp3_desc">Lecionei nos cursos técnicos integrados em Informática e Refrigeração (Informática Instrumental, Web Design, Design Gráfico e Segurança da Informação) e no curso superior de Tecnologia em Análise e Desenvolvimento de Sistemas, na disciplina de Gestão de Projetos de Desenvolvimento de Software.</p>
       </article>
 
       <article class="tl-item">
-        <span class="tl-tag gestao">Gestão</span>
-        <span class="tl-period">Junho de 2023 — novembro de 2024 · Brasil</span>
-        <h3>Gerente de Projetos de Tecnologia da Informação Sênior</h3>
+        <span class="tl-tag gestao" data-i18n="exp4_tag">Gestão</span>
+        <span class="tl-period" data-i18n="exp4_period">Junho de 2023 — novembro de 2024 · Brasil</span>
+        <h3 data-i18n="exp4_title">Gerente de Projetos de Tecnologia da Informação Sênior</h3>
         <span class="tl-company">PsBR Tecnologia LTDA</span>
-        <p>Gerente de Escritório de Projetos (PMO), responsável pela coordenação de times de desenvolvimento de produtos e operações de sustentação, estruturando processos e governança de projetos estratégicos. Liderei equipes multifuncionais, defini metodologias e boas práticas de gestão, acompanhei indicadores de desempenho e atuei na mitigação de riscos ao longo do ciclo de vida dos projetos, com foco em previsibilidade, eficiência operacional e entrega consistente de valor.</p>
+        <p data-i18n="exp4_desc">Gerente de Escritório de Projetos (PMO), responsável pela coordenação de times de desenvolvimento de produtos e operações de sustentação, estruturando processos e governança de projetos estratégicos. Liderei equipes multifuncionais, defini metodologias e boas práticas de gestão, acompanhei indicadores de desempenho e atuei na mitigação de riscos ao longo do ciclo de vida dos projetos, com foco em previsibilidade, eficiência operacional e entrega consistente de valor.</p>
       </article>
 
       <article class="tl-item">
-        <span class="tl-tag docencia">Docência</span>
-        <span class="tl-period">Janeiro de 2023 — janeiro de 2024 · Santa Cruz do Sul, RS</span>
-        <h3>Professora</h3>
+        <span class="tl-tag docencia" data-i18n="exp5_tag">Docência</span>
+        <span class="tl-period" data-i18n="exp5_period">Janeiro de 2023 — janeiro de 2024 · Santa Cruz do Sul, RS</span>
+        <h3 data-i18n="exp5_title">Professora</h3>
         <span class="tl-company">Universidade de Santa Cruz do Sul (UNISC)</span>
-        <p>Responsável pelas disciplinas de Programação Web I, Programação Web II e Análise e Projeto de Sistemas no curso Técnico em Informática, aproximando teoria e prática com exemplos e projetos aplicados.</p>
+        <p data-i18n="exp5_desc">Responsável pelas disciplinas de Programação Web I, Programação Web II e Análise e Projeto de Sistemas no curso Técnico em Informática, aproximando teoria e prática com exemplos e projetos aplicados.</p>
       </article>
 
       <article class="tl-item">
-        <span class="tl-tag gestao">Gestão ágil</span>
-        <span class="tl-period">Novembro de 2022 — julho de 2023 · Uberlândia, MG</span>
-        <h3>Analista de Projetos Pleno (Scrum Master)</h3>
+        <span class="tl-tag gestao" data-i18n="exp6_tag">Gestão ágil</span>
+        <span class="tl-period" data-i18n="exp6_period">Novembro de 2022 — julho de 2023 · Uberlândia, MG</span>
+        <h3 data-i18n="exp6_title">Analista de Projetos Pleno (Scrum Master)</h3>
         <span class="tl-company">Projetas Soluções Integradas</span>
-        <p>Em outsourcing para a Stefanini, atuei como Scrum Master de dois times de desenvolvimento simultâneos em um projeto do grupo Stellantis voltado aos aplicativos de cartão das marcas JEEP e RAM, com integração a bandeiras de pagamento (Mastercard), conformidade com PCI-DSS, adequação à LGPD e forte aderência a regras de negócio. Negociei e alinhei o backlog junto ao Product Owner, traduzindo prioridades de negócio e exigências de compliance em itens claros para os times, o que reduziu retrabalho e manteve o roadmap consistente entre os squads.</p>
+        <p data-i18n="exp6_desc">Em outsourcing para a Stefanini, atuei como Scrum Master de dois times de desenvolvimento simultâneos em um projeto do grupo Stellantis voltado aos aplicativos de cartão das marcas JEEP e RAM, com integração a bandeiras de pagamento (Mastercard), conformidade com PCI-DSS, adequação à LGPD e forte aderência a regras de negócio. Negociei e alinhei o backlog junto ao Product Owner, traduzindo prioridades de negócio e exigências de compliance em itens claros para os times, o que reduziu retrabalho e manteve o roadmap consistente entre os squads.</p>
       </article>
 
       <article class="tl-item">
-        <span class="tl-tag produto">Produto</span>
-        <span class="tl-period">Junho de 2021 — outubro de 2022 · Híbrido</span>
-        <h3>Analista de Negócios Pleno</h3>
+        <span class="tl-tag produto" data-i18n="exp7_tag">Produto</span>
+        <span class="tl-period" data-i18n="exp7_period">Junho de 2021 — outubro de 2022 · Híbrido</span>
+        <h3 data-i18n="exp7_title">Analista de Negócios Pleno</h3>
         <span class="tl-company">Paipe | Tecnologia e Inovação</span>
-        <p>Atuei como Analista de Sistemas, de Negócios e Gestora de Projetos, prestando consultoria para empresas como Beira Rio Calçados, HIGRA e FCC, além dos produtos internos PayOS e PaperOn. Trabalhei com Node.js, React, React Native, TypeScript, SQL e PHP, em arquiteturas cloud (AWS e Azure) e bancos relacionais e não relacionais, incluindo um sistema web e mobile de IoT para a HIGRA com transmissão de dados via protocolo MQTT. No mesmo período (fev.–ago. 2022), também atuei como Professora de Tecnologia na empresa, compartilhando esse conhecimento técnico com alunos e profissionais.</p>
+        <p data-i18n="exp7_desc">Atuei como Analista de Sistemas, de Negócios e Gestora de Projetos, prestando consultoria para empresas como Beira Rio Calçados, HIGRA e FCC, além dos produtos internos PayOS e PaperOn. Trabalhei com Node.js, React, React Native, TypeScript, SQL e PHP, em arquiteturas cloud (AWS e Azure) e bancos relacionais e não relacionais, incluindo um sistema web e mobile de IoT para a HIGRA com transmissão de dados via protocolo MQTT. No mesmo período (fev.–ago. 2022), também atuei como Professora de Tecnologia na empresa, compartilhando esse conhecimento técnico com alunos e profissionais.</p>
       </article>
 
       <article class="tl-item">
-        <span class="tl-tag gestao">Sistemas</span>
-        <span class="tl-period">Janeiro — abril de 2021 · Santa Cruz do Sul, RS</span>
-        <h3>Analista de Sistemas de TI Júnior</h3>
+        <span class="tl-tag gestao" data-i18n="exp8_tag">Sistemas</span>
+        <span class="tl-period" data-i18n="exp8_period">Janeiro — abril de 2021 · Santa Cruz do Sul, RS</span>
+        <h3 data-i18n="exp8_title">Analista de Sistemas de TI Júnior</h3>
         <span class="tl-company">Premium Tabacos do Brasil</span>
-        <p>Minha primeira posição efetiva na área de tecnologia: suporte e manutenção de sistemas internos, análise de demandas e resolução de incidentes, contribuindo para a continuidade das operações de TI.</p>
+        <p data-i18n="exp8_desc">Minha primeira posição efetiva na área de tecnologia: suporte e manutenção de sistemas internos, análise de demandas e resolução de incidentes, contribuindo para a continuidade das operações de TI.</p>
       </article>
 
       <article class="tl-item">
-        <span class="tl-tag gestao">Sistemas</span>
-        <span class="tl-period">Maio — agosto de 2018 · Candiota, RS</span>
-        <h3>Analista e Desenvolvedora de Sistemas</h3>
+        <span class="tl-tag gestao" data-i18n="exp9_tag">Sistemas</span>
+        <span class="tl-period" data-i18n="exp9_period">Maio — agosto de 2018 · Candiota, RS</span>
+        <h3 data-i18n="exp9_title">Analista e Desenvolvedora de Sistemas</h3>
         <span class="tl-company">Eletrobrás CGTEE — Companhia de Geração Térmica de Energia Elétrica</span>
-        <p>Manutenção e atualização do site institucional, incluindo dados de sensores exibidos em tempo real, garantindo disponibilidade, confiabilidade e transparência das informações operacionais publicadas.</p>
+        <p data-i18n="exp9_desc">Manutenção e atualização do site institucional, incluindo dados de sensores exibidos em tempo real, garantindo disponibilidade, confiabilidade e transparência das informações operacionais publicadas.</p>
       </article>
 
       <button class="early-toggle" id="early-toggle" aria-expanded="false" aria-controls="early-list">
         Ver trajetória inicial (2009–2023) ↓
       </button>
       <ul class="early-list" id="early-list">
-        <li><span class="role">Operadora Audiovisual</span><span class="company">CEISC</span><span class="period">Fev/2020 – Mar/2023</span></li>
-        <li><span class="role">Auxiliar Administrativa</span><span class="company">PMSCS — Prefeitura de Santa Cruz do Sul</span><span class="period">Jul/2019 – Jul/2020</span></li>
-        <li><span class="role">Supervisora Comercial</span><span class="company">Damásio Educacional</span><span class="period">Jun/2017 – Out/2017</span></li>
-        <li><span class="role">Gerente de Unidade</span><span class="company">Damásio Educacional</span><span class="period">Jan/2015 – Jun/2017</span></li>
-        <li><span class="role">Auxiliar Administrativo</span><span class="company">Tchê Concursos</span><span class="period">Mar/2012 – Dez/2014</span></li>
-        <li><span class="role">Técnico em Sistemas de Informática</span><span class="company">JW Imobiliária</span><span class="period">Mai/2012 – Jan/2013</span></li>
-        <li><span class="role">Assistente de Contabilidade</span><span class="company">Escritório de Assessoria Empresarial</span><span class="period">Mar/2009 – Nov/2012</span></li>
-        <li><span class="role">Atendente | Jovem Aprendiz</span><span class="company">Papelaria Estrela</span><span class="period">Abr/2009 – Set/2011</span></li>
+        <li><span class="role" data-i18n="early1_role">Operadora Audiovisual</span><span class="company">CEISC</span><span class="period">Fev/2020 – Mar/2023</span></li>
+        <li><span class="role" data-i18n="early2_role">Auxiliar Administrativa</span><span class="company">PMSCS — Prefeitura de Santa Cruz do Sul</span><span class="period">Jul/2019 – Jul/2020</span></li>
+        <li><span class="role" data-i18n="early3_role">Supervisora Comercial</span><span class="company">Damásio Educacional</span><span class="period">Jun/2017 – Out/2017</span></li>
+        <li><span class="role" data-i18n="early4_role">Gerente de Unidade</span><span class="company">Damásio Educacional</span><span class="period">Jan/2015 – Jun/2017</span></li>
+        <li><span class="role" data-i18n="early5_role">Auxiliar Administrativo</span><span class="company">Tchê Concursos</span><span class="period">Mar/2012 – Dez/2014</span></li>
+        <li><span class="role" data-i18n="early6_role">Técnico em Sistemas de Informática</span><span class="company">JW Imobiliária</span><span class="period">Mai/2012 – Jan/2013</span></li>
+        <li><span class="role" data-i18n="early7_role">Assistente de Contabilidade</span><span class="company">Escritório de Assessoria Empresarial</span><span class="period">Mar/2009 – Nov/2012</span></li>
+        <li><span class="role" data-i18n="early8_role">Atendente | Jovem Aprendiz</span><span class="company">Papelaria Estrela</span><span class="period">Abr/2009 – Set/2011</span></li>
       </ul>
     </div>
   </section>
 
   <section class="section wrap" id="projetos">
     <div class="section-head">
-      <p class="section-eyebrow">Projetos & impacto</p>
-      <h2 class="section-title">Projetos por empresa</h2>
-      <p class="section-desc">Uma seleção dos projetos em que atuei diretamente, do mais recente ao mais antigo, com o impacto que cada um gerou.</p>
+      <p class="section-eyebrow" data-i18n="projetos_eyebrow">Projetos & impacto</p>
+      <h2 class="section-title" data-i18n="projetos_title">Projetos por empresa</h2>
+      <p class="section-desc" data-i18n="projetos_desc">Uma seleção dos projetos em que atuei diretamente, do mais recente ao mais antigo, com o impacto que cada um gerou.</p>
     </div>
 
     <div class="projects-company">
       <div class="company-header">
         <h3>IMPLY</h3>
-        <span class="company-role">Product Owner Sênior · dez/2024–atual</span>
+        <span class="company-role" data-i18n="imply_role">Product Owner Sênior · dez/2024–atual</span>
       </div>
       <div class="project-cards">
         <article class="project-card">
-          <h4>SANEPAR — totem de autoatendimento</h4>
-          <span class="project-role">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
-          <p class="desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a SANEPAR, companhia de saneamento do Paraná, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
+          <h4 data-i18n="p_sanepar_h4">SANEPAR — totem de autoatendimento</h4>
+          <span class="project-role" data-i18n="role_po_backlog">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
+          <p class="desc" data-i18n="p_sanepar_desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a SANEPAR, companhia de saneamento do Paraná, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
           <div class="impact-box">
-            <span class="impact-label">Impacto</span>
-            <p>A SANEPAR presta serviço de água e esgoto a 345 municípios do Paraná, com 100% da população urbana abastecida com água tratada. O totem que ajudo a evoluir é um dos canais de atendimento dessa operação de escala estadual.</p>
+            <span class="impact-label" data-i18n="impact_label">Impacto</span>
+            <p data-i18n="p_sanepar_impact">A SANEPAR presta serviço de água e esgoto a 345 municípios do Paraná, com 100% da população urbana abastecida com água tratada. O totem que ajudo a evoluir é um dos canais de atendimento dessa operação de escala estadual.</p>
           </div>
         </article>
 
         <article class="project-card">
-          <h4>SABESP — totem de autoatendimento</h4>
-          <span class="project-role">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
-          <p class="desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a SABESP, companhia de saneamento do estado de São Paulo, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
+          <h4 data-i18n="p_sabesp_h4">SABESP — totem de autoatendimento</h4>
+          <span class="project-role" data-i18n="role_po_backlog">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
+          <p class="desc" data-i18n="p_sabesp_desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a SABESP, companhia de saneamento do estado de São Paulo, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
           <div class="impact-box">
-            <span class="impact-label">Impacto</span>
-            <p>A SABESP abastece mais de 30 milhões de pessoas em 376 municípios paulistas, sendo uma das maiores companhias de saneamento do mundo em número de pessoas atendidas. O totem é um dos pontos de contato dessa base de clientes com a companhia.</p>
+            <span class="impact-label" data-i18n="impact_label">Impacto</span>
+            <p data-i18n="p_sabesp_impact">A SABESP abastece mais de 30 milhões de pessoas em 376 municípios paulistas, sendo uma das maiores companhias de saneamento do mundo em número de pessoas atendidas. O totem é um dos pontos de contato dessa base de clientes com a companhia.</p>
           </div>
         </article>
 
         <article class="project-card">
-          <h4>CELESC — totem de autoatendimento</h4>
-          <span class="project-role">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
-          <p class="desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a CELESC, distribuidora de energia elétrica de Santa Catarina, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
+          <h4 data-i18n="p_celesc_h4">CELESC — totem de autoatendimento</h4>
+          <span class="project-role" data-i18n="role_po_backlog">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
+          <p class="desc" data-i18n="p_celesc_desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a CELESC, distribuidora de energia elétrica de Santa Catarina, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
           <div class="impact-box">
-            <span class="impact-label">Impacto</span>
-            <p>A CELESC atende mais de 3,3 milhões de unidades consumidoras em 285 municípios de Santa Catarina e do Paraná, o que dá ao totem de autoatendimento um papel relevante na capilaridade do atendimento ao consumidor final.</p>
+            <span class="impact-label" data-i18n="impact_label">Impacto</span>
+            <p data-i18n="p_celesc_impact">A CELESC atende mais de 3,3 milhões de unidades consumidoras em 285 municípios de Santa Catarina e do Paraná, o que dá ao totem de autoatendimento um papel relevante na capilaridade do atendimento ao consumidor final.</p>
           </div>
         </article>
 
         <article class="project-card">
-          <h4>AEGEA Águas do Piauí — totem de autoatendimento</h4>
-          <span class="project-role">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
-          <p class="desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a Águas do Piauí, concessionária do grupo AEGEA responsável pelo saneamento no estado, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
+          <h4 data-i18n="p_aguaspi_h4">AEGEA Águas do Piauí — totem de autoatendimento</h4>
+          <span class="project-role" data-i18n="role_po_backlog">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
+          <p class="desc" data-i18n="p_aguaspi_desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a Águas do Piauí, concessionária do grupo AEGEA responsável pelo saneamento no estado, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
           <div class="impact-box">
-            <span class="impact-label">Impacto</span>
-            <p>A Águas do Piauí atende mais de 2,3 milhões de pessoas em 221 municípios piauienses, em uma concessão que segue em expansão pelo estado. O totem soma-se aos canais digitais (app e central 24h) que sustentam esse atendimento em larga escala.</p>
+            <span class="impact-label" data-i18n="impact_label">Impacto</span>
+            <p data-i18n="p_aguaspi_impact">A Águas do Piauí atende mais de 2,3 milhões de pessoas em 221 municípios piauienses, em uma concessão que segue em expansão pelo estado. O totem soma-se aos canais digitais (app e central 24h) que sustentam esse atendimento em larga escala.</p>
           </div>
         </article>
 
         <article class="project-card">
-          <h4>AEGEA Águas do Pará — totem de autoatendimento</h4>
-          <span class="project-role">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
-          <p class="desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a Águas do Pará, concessionária do grupo AEGEA responsável pelo saneamento no estado, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
+          <h4 data-i18n="p_aguaspa_h4">AEGEA Águas do Pará — totem de autoatendimento</h4>
+          <span class="project-role" data-i18n="role_po_backlog">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
+          <p class="desc" data-i18n="p_aguaspa_desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a Águas do Pará, concessionária do grupo AEGEA responsável pelo saneamento no estado, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
           <div class="impact-box">
-            <span class="impact-label">Impacto</span>
-            <p>A Águas do Pará já atende mais de 5,3 milhões de pessoas em 119 municípios paraenses, incluindo Belém, capital sede da COP30, em um contrato que prevê universalizar o saneamento no estado até 2033. O totem é parte da estrutura de atendimento dessa operação em plena expansão.</p>
+            <span class="impact-label" data-i18n="impact_label">Impacto</span>
+            <p data-i18n="p_aguaspa_impact">A Águas do Pará já atende mais de 5,3 milhões de pessoas em 119 municípios paraenses, incluindo Belém, capital sede da COP30, em um contrato que prevê universalizar o saneamento no estado até 2033. O totem é parte da estrutura de atendimento dessa operação em plena expansão.</p>
           </div>
         </article>
 
         <article class="project-card">
-          <h4>SEPLAG MG — totem de autoatendimento</h4>
-          <span class="project-role">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
-          <p class="desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a SEPLAG MG, Secretaria de Estado de Planejamento e Gestão de Minas Gerais, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
+          <h4 data-i18n="p_seplag_h4">SEPLAG MG — totem de autoatendimento</h4>
+          <span class="project-role" data-i18n="role_po_backlog">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
+          <p class="desc" data-i18n="p_seplag_desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a SEPLAG MG, Secretaria de Estado de Planejamento e Gestão de Minas Gerais, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
           <div class="impact-box">
-            <span class="impact-label">Impacto</span>
-            <p>A SEPLAG MG coordena uma rede estadual de Unidades de Atendimento Integrado (UAIs) com terminais de autoatendimento distribuídos por todas as regiões de Minas Gerais, ampliando a autonomia da população mineira no acesso a serviços públicos sem depender de atendimento presencial.</p>
+            <span class="impact-label" data-i18n="impact_label">Impacto</span>
+            <p data-i18n="p_seplag_impact">A SEPLAG MG coordena uma rede estadual de Unidades de Atendimento Integrado (UAIs) com terminais de autoatendimento distribuídos por todas as regiões de Minas Gerais, ampliando a autonomia da população mineira no acesso a serviços públicos sem depender de atendimento presencial.</p>
           </div>
         </article>
 
         <article class="project-card">
-          <h4>E-commerce embarcado — venda de ingressos via autoatendimento</h4>
-          <span class="project-role">Papel: Product Owner Sênior (produto interno)</span>
-          <p class="desc">Sou Product Owner do produto interno de e-commerce embarcado no totem, responsável pela venda de ingressos diretamente via autoatendimento.</p>
+          <h4 data-i18n="p_ecommerce_h4">E-commerce embarcado — venda de ingressos via autoatendimento</h4>
+          <span class="project-role" data-i18n="role_po_internal">Papel: Product Owner Sênior (produto interno)</span>
+          <p class="desc" data-i18n="p_ecommerce_desc">Sou Product Owner do produto interno de e-commerce embarcado no totem, responsável pela venda de ingressos diretamente via autoatendimento.</p>
           <div class="impact-box">
-            <span class="impact-label">Impacto</span>
-            <p>Deu ao cliente final um canal de compra autônomo, disponível fora do horário de atendimento presencial, reduzindo filas e a dependência de um atendente para a venda de ingressos.</p>
+            <span class="impact-label" data-i18n="impact_label">Impacto</span>
+            <p data-i18n="p_ecommerce_impact">Deu ao cliente final um canal de compra autônomo, disponível fora do horário de atendimento presencial, reduzindo filas e a dependência de um atendente para a venda de ingressos.</p>
           </div>
         </article>
 
         <article class="project-card">
-          <h4>Bowling — venda de ingressos e abertura de pista</h4>
-          <span class="project-role">Papel: Product Owner Sênior (produto interno)</span>
-          <p class="desc">Sou Product Owner do produto Bowling, totem de autoatendimento que permite ao cliente comprar ingressos e abrir a própria pista de boliche sem intervenção de um atendente.</p>
+          <h4 data-i18n="p_bowling_h4">Bowling — venda de ingressos e abertura de pista</h4>
+          <span class="project-role" data-i18n="role_po_internal">Papel: Product Owner Sênior (produto interno)</span>
+          <p class="desc" data-i18n="p_bowling_desc">Sou Product Owner do produto Bowling, totem de autoatendimento que permite ao cliente comprar ingressos e abrir a própria pista de boliche sem intervenção de um atendente.</p>
           <div class="impact-box">
-            <span class="impact-label">Impacto</span>
-            <p>Automatizou etapas do atendimento presencial em casas de boliche, agilizando o início do jogo para o cliente final e reduzindo a necessidade de atendentes dedicados a essa tarefa.</p>
+            <span class="impact-label" data-i18n="impact_label">Impacto</span>
+            <p data-i18n="p_bowling_impact">Automatizou etapas do atendimento presencial em casas de boliche, agilizando o início do jogo para o cliente final e reduzindo a necessidade de atendentes dedicados a essa tarefa.</p>
           </div>
         </article>
       </div>
@@ -594,16 +614,16 @@
     <div class="projects-company">
       <div class="company-header">
         <h3>PsBR Tecnologia LTDA</h3>
-        <span class="company-role">Gerente de Projetos de TI Sênior (PMO) · 2023–2024</span>
+        <span class="company-role" data-i18n="psbr_role">Gerente de Projetos de TI Sênior (PMO) · 2023–2024</span>
       </div>
       <div class="project-cards">
         <article class="project-card">
-          <h4>PMO e gestão de projetos para grupo funerário de 5 empresas</h4>
-          <span class="project-role">Papel: Gerente de PMO e gerente de projetos</span>
-          <p class="desc">Atendi um grupo empresarial do ramo funerário formado por cinco empresas — Museu Haas, Funerária Haas (empresa centenária do setor), Neuhaus Crematório e Capelas, Plano Boa Vida e Crematório Pet — respondendo pela gestão do ERP do grupo e pelos sites institucionais do Plano Boa Vida e do Crematório Pet, atuando como Gerente de PMO e gerente de projetos.</p>
+          <h4 data-i18n="p_psbr_h4">PMO e gestão de projetos para grupo funerário de 5 empresas</h4>
+          <span class="project-role" data-i18n="p_psbr_role">Papel: Gerente de PMO e gerente de projetos</span>
+          <p class="desc" data-i18n="p_psbr_desc">Atendi um grupo empresarial do ramo funerário formado por cinco empresas — Museu Haas, Funerária Haas (empresa centenária do setor), Neuhaus Crematório e Capelas, Plano Boa Vida e Crematório Pet — respondendo pela gestão do ERP do grupo e pelos sites institucionais do Plano Boa Vida e do Crematório Pet, atuando como Gerente de PMO e gerente de projetos.</p>
           <div class="impact-box">
-            <span class="impact-label">Impacto</span>
-            <p>Centralizou a governança de projetos e sistemas de um grupo com cinco empresas distintas sob uma única frente de PMO, garantindo consistência de processos, prazos e orçamento entre as unidades e sustentando a operação digital (ERP e sites) que dá suporte ao atendimento em um setor onde confiança e continuidade são essenciais para famílias em momentos sensíveis.</p>
+            <span class="impact-label" data-i18n="impact_label">Impacto</span>
+            <p data-i18n="p_psbr_impact">Centralizou a governança de projetos e sistemas de um grupo com cinco empresas distintas sob uma única frente de PMO, garantindo consistência de processos, prazos e orçamento entre as unidades e sustentando a operação digital (ERP e sites) que dá suporte ao atendimento em um setor onde confiança e continuidade são essenciais para famílias em momentos sensíveis.</p>
           </div>
         </article>
       </div>
@@ -612,16 +632,16 @@
     <div class="projects-company">
       <div class="company-header">
         <h3>Projetas Soluções Integradas</h3>
-        <span class="company-role">Analista de Projetos Pleno (Scrum Master) · 2022–2023 · Uberlândia, MG</span>
+        <span class="company-role" data-i18n="projetas_role">Analista de Projetos Pleno (Scrum Master) · 2022–2023 · Uberlândia, MG</span>
       </div>
       <div class="project-cards">
         <article class="project-card">
-          <h4>Aplicativos de cartão JEEP e RAM — grupo Stellantis</h4>
-          <span class="project-role">Papel: Scrum Master de dois times simultâneos, em outsourcing via Stefanini</span>
-          <p class="desc">Liderei a gestão ágil de dois times de desenvolvimento simultâneos para os aplicativos dos cartões JEEP e RAM, lançados em parceria com a Mastercard — o RAM Card foi o primeiro cartão de crédito de uma marca de veículos premium no Brasil. Facilitei todas as cerimônias Scrum em um contexto de alta exigência financeira: conformidade com PCI-DSS e adequação à LGPD no tratamento de dados pessoais e sensíveis. Negociei e alinhei o backlog junto ao Product Owner, traduzindo prioridades de negócio e exigências de compliance em itens claros e priorizados para os times.</p>
+          <h4 data-i18n="p_stellantis_h4">Aplicativos de cartão JEEP e RAM — grupo Stellantis</h4>
+          <span class="project-role" data-i18n="p_stellantis_role">Papel: Scrum Master de dois times simultâneos, em outsourcing via Stefanini</span>
+          <p class="desc" data-i18n="exp6_desc">Em outsourcing para a Stefanini, atuei como Scrum Master de dois times de desenvolvimento simultâneos em um projeto do grupo Stellantis voltado aos aplicativos de cartão das marcas JEEP e RAM, com integração a bandeiras de pagamento (Mastercard), conformidade com PCI-DSS, adequação à LGPD e forte aderência a regras de negócio. Negociei e alinhei o backlog junto ao Product Owner, traduzindo prioridades de negócio e exigências de compliance em itens claros para os times, o que reduziu retrabalho e manteve o roadmap consistente entre os squads.</p>
           <div class="impact-box">
-            <span class="impact-label">Impacto</span>
-            <p>Reduziu retrabalho e manteve o roadmap dos dois aplicativos consistente entre os squads, contribuindo para a estabilização da cadência de sprints em um ambiente multi-stakeholder (Stefanini, Stellantis e times internos) e fortalecendo a confiança do cliente na entrega contínua de um produto financeiro pioneiro no mercado automotivo brasileiro.</p>
+            <span class="impact-label" data-i18n="impact_label">Impacto</span>
+            <p data-i18n="p_stellantis_impact">Reduziu retrabalho e manteve o roadmap dos dois aplicativos consistente entre os squads, contribuindo para a estabilização da cadência de sprints em um ambiente multi-stakeholder (Stefanini, Stellantis e times internos) e fortalecendo a confiança do cliente na entrega contínua de um produto financeiro pioneiro no mercado automotivo brasileiro.</p>
           </div>
         </article>
       </div>
@@ -630,66 +650,66 @@
     <div class="projects-company">
       <div class="company-header">
         <h3>Paipe | Tecnologia e Inovação</h3>
-        <span class="company-role">Analista de Negócios Pleno · 2021–2022</span>
+        <span class="company-role" data-i18n="paipe_role">Analista de Negócios Pleno · 2021–2022</span>
       </div>
       <div class="project-cards">
         <article class="project-card">
-          <h4>Gestão documental para ateliês terceirizados — Beira Rio Calçados</h4>
-          <span class="project-role">Papel: Analista de Negócios e Gestora de Projeto</span>
-          <p class="desc">Levantei requisitos e conduzi o desenvolvimento de uma aplicação para que os ateliês terceirizados contratados pela Beira Rio Calçados — uma das maiores fabricantes de calçados do mundo, com mais de 9 mil funcionários diretos e produtos em mais de 90 países — centralizassem o controle de sua documentação legal, guias e obrigações trabalhistas.</p>
+          <h4 data-i18n="p_beirario_h4">Gestão documental para ateliês terceirizados — Beira Rio Calçados</h4>
+          <span class="project-role" data-i18n="role_ba_pm">Papel: Analista de Negócios e Gestora de Projeto</span>
+          <p class="desc" data-i18n="p_beirario_desc">Levantei requisitos e conduzi o desenvolvimento de uma aplicação para que os ateliês terceirizados contratados pela Beira Rio Calçados — uma das maiores fabricantes de calçados do mundo, com mais de 9 mil funcionários diretos e produtos em mais de 90 países — centralizassem o controle de sua documentação legal, guias e obrigações trabalhistas.</p>
           <div class="impact-box">
-            <span class="impact-label">Impacto</span>
-            <p>Deu à Beira Rio Calçados visibilidade e controle sobre a conformidade documental de toda a sua rede de ateliês terceirizados — parte de uma cadeia produtiva que hoje soma centenas de prestadores de serviço espalhados pelo Rio Grande do Sul — reduzindo o risco trabalhista e regulatório da operação e dando autonomia aos próprios ateliês para manter a documentação em dia.</p>
+            <span class="impact-label" data-i18n="impact_label">Impacto</span>
+            <p data-i18n="p_beirario_impact">Deu à Beira Rio Calçados visibilidade e controle sobre a conformidade documental de toda a sua rede de ateliês terceirizados — parte de uma cadeia produtiva que hoje soma centenas de prestadores de serviço espalhados pelo Rio Grande do Sul — reduzindo o risco trabalhista e regulatório da operação e dando autonomia aos próprios ateliês para manter a documentação em dia.</p>
           </div>
         </article>
 
         <article class="project-card">
-          <h4>Monitoramento IoT de turbogeradores — HIGRA</h4>
-          <span class="project-role">Papel: Analista de Negócios e Gestora de Projeto</span>
-          <p class="desc">Participei do desenvolvimento de um site e aplicativo mobile para acompanhamento em tempo real de sensores instalados em turbogeradores da HIGRA, referência nacional em bombas e turbogeradores anfíbios, com equipamentos em operação por todo o Brasil e também em mercados internacionais, com transmissão de dados via protocolo MQTT.</p>
+          <h4 data-i18n="p_higra_h4">Monitoramento IoT de turbogeradores — HIGRA</h4>
+          <span class="project-role" data-i18n="role_ba_pm">Papel: Analista de Negócios e Gestora de Projeto</span>
+          <p class="desc" data-i18n="p_higra_desc">Participei do desenvolvimento de um site e aplicativo mobile para acompanhamento em tempo real de sensores instalados em turbogeradores da HIGRA, referência nacional em bombas e turbogeradores anfíbios, com equipamentos em operação por todo o Brasil e também em mercados internacionais, com transmissão de dados via protocolo MQTT.</p>
           <div class="impact-box">
-            <span class="impact-label">Impacto</span>
-            <p>Deu à HIGRA visibilidade remota e em tempo real de equipamentos de uma frota que hoje soma milhares de unidades instaladas pelo país, apoiando decisões de manutenção preventiva e reduzindo a necessidade de deslocamento para inspeção presencial.</p>
+            <span class="impact-label" data-i18n="impact_label">Impacto</span>
+            <p data-i18n="p_higra_impact">Deu à HIGRA visibilidade remota e em tempo real de equipamentos de uma frota que hoje soma milhares de unidades instaladas pelo país, apoiando decisões de manutenção preventiva e reduzindo a necessidade de deslocamento para inspeção presencial.</p>
           </div>
         </article>
 
         <article class="project-card">
-          <h4>Viabilidade de integração com Salesforce — FCC</h4>
-          <span class="project-role">Papel: Analista de Negócios</span>
-          <p class="desc">Analisei a viabilidade de integração com o Salesforce para o desenvolvimento de um novo sistema interno de logística da FCC, indústria de polímeros, mapeando processos e requisitos técnicos do projeto.</p>
+          <h4 data-i18n="p_fcc_h4">Viabilidade de integração com Salesforce — FCC</h4>
+          <span class="project-role" data-i18n="p_fcc_role">Papel: Analista de Negócios</span>
+          <p class="desc" data-i18n="p_fcc_desc">Analisei a viabilidade de integração com o Salesforce para o desenvolvimento de um novo sistema interno de logística da FCC, indústria de polímeros, mapeando processos e requisitos técnicos do projeto.</p>
           <div class="impact-box">
-            <span class="impact-label">Impacto</span>
-            <p>Entreguei um diagnóstico técnico que orientou a decisão da FCC sobre como estruturar seu futuro sistema de logística integrado ao Salesforce, antecipando riscos antes do início do desenvolvimento.</p>
+            <span class="impact-label" data-i18n="impact_label">Impacto</span>
+            <p data-i18n="p_fcc_impact">Entreguei um diagnóstico técnico que orientou a decisão da FCC sobre como estruturar seu futuro sistema de logística integrado ao Salesforce, antecipando riscos antes do início do desenvolvimento.</p>
           </div>
         </article>
 
         <article class="project-card">
-          <h4>PayOS — produto interno de pagamentos</h4>
-          <span class="project-role">Papel: desenvolvimento com o time, do início à entrega</span>
-          <p class="desc">Atuei do início ao fim do ciclo de desenvolvimento do PayOS, produto interno da Paipe, participando da concepção, do levantamento de requisitos e do acompanhamento até o lançamento.</p>
+          <h4 data-i18n="p_payos_h4">PayOS — produto interno de pagamentos</h4>
+          <span class="project-role" data-i18n="p_payos_role">Papel: desenvolvimento com o time, do início à entrega</span>
+          <p class="desc" data-i18n="p_payos_desc">Atuei do início ao fim do ciclo de desenvolvimento do PayOS, produto interno da Paipe, participando da concepção, do levantamento de requisitos e do acompanhamento até o lançamento.</p>
           <div class="impact-box">
-            <span class="impact-label">Impacto</span>
-            <p>Levou um produto interno da ideia ao lançamento de ponta a ponta, consolidando minha atuação em todo o ciclo de vida de um produto SaaS.</p>
+            <span class="impact-label" data-i18n="impact_label">Impacto</span>
+            <p data-i18n="p_payos_impact">Levou um produto interno da ideia ao lançamento de ponta a ponta, consolidando minha atuação em todo o ciclo de vida de um produto SaaS.</p>
           </div>
         </article>
 
         <article class="project-card">
-          <h4>PaperOn — produto interno</h4>
-          <span class="project-role">Papel: participação na fase inicial de desenvolvimento</span>
-          <p class="desc">Integrei o time responsável pela concepção e pelas primeiras etapas de desenvolvimento do PaperOn, produto interno da Paipe.</p>
+          <h4 data-i18n="p_paperon_h4">PaperOn — produto interno</h4>
+          <span class="project-role" data-i18n="p_paperon_role">Papel: participação na fase inicial de desenvolvimento</span>
+          <p class="desc" data-i18n="p_paperon_desc">Integrei o time responsável pela concepção e pelas primeiras etapas de desenvolvimento do PaperOn, produto interno da Paipe.</p>
           <div class="impact-box">
-            <span class="impact-label">Impacto</span>
-            <p>Contribuí para as fundações do produto na fase mais crítica de definição de escopo e requisitos, quando as decisões têm maior peso sobre o resultado final.</p>
+            <span class="impact-label" data-i18n="impact_label">Impacto</span>
+            <p data-i18n="p_paperon_impact">Contribuí para as fundações do produto na fase mais crítica de definição de escopo e requisitos, quando as decisões têm maior peso sobre o resultado final.</p>
           </div>
         </article>
 
         <article class="project-card">
-          <h4>Lets Dev — formação interna de talentos</h4>
-          <span class="project-role">Papel: Coordenadora e professora</span>
-          <p class="desc">Coordenei e lecionei no Lets Dev, programa interno da Paipe voltado à capacitação de novos talentos em tecnologia, cobrindo Node.js, React, React Native, TypeScript e cloud computing.</p>
+          <h4 data-i18n="p_letsdev_h4">Lets Dev — formação interna de talentos</h4>
+          <span class="project-role" data-i18n="p_letsdev_role">Papel: Coordenadora e professora</span>
+          <p class="desc" data-i18n="p_letsdev_desc">Coordenei e lecionei no Lets Dev, programa interno da Paipe voltado à capacitação de novos talentos em tecnologia, cobrindo Node.js, React, React Native, TypeScript e cloud computing.</p>
           <div class="impact-box">
-            <span class="impact-label">Impacto</span>
-            <p>Fortaleceu o pipeline de talentos técnicos da empresa, formando profissionais internamente e reduzindo a dependência de contratações externas para funções técnicas.</p>
+            <span class="impact-label" data-i18n="impact_label">Impacto</span>
+            <p data-i18n="p_letsdev_impact">Fortaleceu o pipeline de talentos técnicos da empresa, formando profissionais internamente e reduzindo a dependência de contratações externas para funções técnicas.</p>
           </div>
         </article>
       </div>
@@ -698,16 +718,16 @@
     <div class="projects-company">
       <div class="company-header">
         <h3>Premium Tabacos do Brasil</h3>
-        <span class="company-role">Analista de Sistemas de TI Júnior · 2021</span>
+        <span class="company-role" data-i18n="premium_role">Analista de Sistemas de TI Júnior · 2021</span>
       </div>
       <div class="project-cards">
         <article class="project-card">
-          <h4>Levantamento de requisitos para substituição do ERP</h4>
-          <span class="project-role">Papel: contratada para levantar requisitos e modelar o novo sistema</span>
-          <p class="desc">Fui contratada especificamente para levantar requisitos e modelar um novo ERP que substituiria o sistema utilizado até então pela empresa. O projeto de substituição acabou sendo descontinuado, e passei a atuar no suporte ao ERP antigo.</p>
+          <h4 data-i18n="p_premium_h4">Levantamento de requisitos para substituição do ERP</h4>
+          <span class="project-role" data-i18n="p_premium_role">Papel: contratada para levantar requisitos e modelar o novo sistema</span>
+          <p class="desc" data-i18n="p_premium_desc">Fui contratada especificamente para levantar requisitos e modelar um novo ERP que substituiria o sistema utilizado até então pela empresa. O projeto de substituição acabou sendo descontinuado, e passei a atuar no suporte ao ERP antigo.</p>
           <div class="impact-box">
-            <span class="impact-label">Impacto</span>
-            <p>Mesmo com a descontinuação do projeto, o trabalho de levantamento e modelagem deixou uma base de requisitos documentada para uma futura modernização, e a transição para o suporte ao ERP legado garantiu a continuidade das operações de TI da empresa sem interrupções.</p>
+            <span class="impact-label" data-i18n="impact_label">Impacto</span>
+            <p data-i18n="p_premium_impact">Mesmo com a descontinuação do projeto, o trabalho de levantamento e modelagem deixou uma base de requisitos documentada para uma futura modernização, e a transição para o suporte ao ERP legado garantiu a continuidade das operações de TI da empresa sem interrupções.</p>
           </div>
         </article>
       </div>
@@ -716,65 +736,66 @@
     <div class="projects-company">
       <div class="company-header">
         <h3>Eletrobrás CGTEE</h3>
-        <span class="company-role">Analista e Desenvolvedora de Sistemas · 2018</span>
+        <span class="company-role" data-i18n="eletro_role">Analista e Desenvolvedora de Sistemas · 2018</span>
       </div>
       <div class="project-cards">
         <article class="project-card">
-          <h4>Monitoramento em tempo real da usina termelétrica</h4>
-          <span class="project-role">Papel: manutenção e atualização do site institucional</span>
-          <p class="desc">Cuidava do site onde eram atualizados os dados dos sensores da usina termelétrica de Candiota (UTE Candiota III) em tempo real, garantindo que as informações técnicas exibidas publicamente estivessem sempre corretas e disponíveis.</p>
+          <h4 data-i18n="p_eletro_h4">Monitoramento em tempo real da usina termelétrica</h4>
+          <span class="project-role" data-i18n="p_eletro_role">Papel: manutenção e atualização do site institucional</span>
+          <p class="desc" data-i18n="p_eletro_desc">Cuidava do site onde eram atualizados os dados dos sensores da usina termelétrica de Candiota (UTE Candiota III) em tempo real, garantindo que as informações técnicas exibidas publicamente estivessem sempre corretas e disponíveis.</p>
           <div class="impact-box">
-            <span class="impact-label">Impacto</span>
-            <p>A usina que os dados exibidos representavam tinha 350 MW de capacidade instalada — cerca de 9% de toda a demanda de energia do Rio Grande do Sul na época. Manter esses dados confiáveis e atualizados sustentava a transparência das informações operacionais de uma planta com peso real na matriz energética do estado.</p>
+            <span class="impact-label" data-i18n="impact_label">Impacto</span>
+            <p data-i18n="p_eletro_impact">A usina que os dados exibidos representavam tinha 350 MW de capacidade instalada — cerca de 9% de toda a demanda de energia do Rio Grande do Sul na época. Manter esses dados confiáveis e atualizados sustentava a transparência das informações operacionais de uma planta com peso real na matriz energética do estado.</p>
           </div>
         </article>
       </div>
     </div>
   </section>
+
   <section class="section wrap" id="formacao">
     <div class="section-head">
-      <p class="section-eyebrow">Formação acadêmica</p>
-      <h2 class="section-title">Formação</h2>
+      <p class="section-eyebrow" data-i18n="formacao_eyebrow">Formação acadêmica</p>
+      <h2 class="section-title" data-i18n="formacao_title">Formação</h2>
     </div>
     <div class="edu-grid">
       <div class="edu-card">
-        <span class="period">Jan/2025 – Dez/2026 · em andamento</span>
-        <h3>Mestrado em Engenharia de Software</h3>
+        <span class="period" data-i18n="edu1_period">Jan/2025 – Dez/2026 · em andamento</span>
+        <h3 data-i18n="edu1_title">Mestrado em Engenharia de Software</h3>
         <p>Universidade Federal do Pampa (Unipampa)</p>
       </div>
       <div class="edu-card">
-        <span class="period">Set/2024 – Out/2025</span>
-        <h3>MBA em Gestão de Projetos e Metodologias Ágeis</h3>
+        <span class="period" data-i18n="edu2_period">Set/2024 – Out/2025</span>
+        <h3 data-i18n="edu2_title">MBA em Gestão de Projetos e Metodologias Ágeis</h3>
         <p>PUC-RS</p>
       </div>
       <div class="edu-card">
-        <span class="period">Mar/2023 – Ago/2024</span>
-        <h3>MBA em Engenharia de Software</h3>
+        <span class="period" data-i18n="edu3_period">Mar/2023 – Ago/2024</span>
+        <h3 data-i18n="edu3_title">MBA em Engenharia de Software</h3>
         <p>Universidade Tecnológica Federal do Paraná (UTFPR)</p>
       </div>
       <div class="edu-card">
-        <span class="period">Mar/2021 – Mar/2022</span>
-        <h3>Licenciatura em Computação</h3>
+        <span class="period" data-i18n="edu4_period">Mar/2021 – Mar/2022</span>
+        <h3 data-i18n="edu4_title">Licenciatura em Computação</h3>
         <p>Centro Universitário Claretiano</p>
       </div>
       <div class="edu-card">
-        <span class="period">Jan/2020 – Mai/2021</span>
-        <h3>Pós-Graduação em Direito Eletrônico</h3>
+        <span class="period" data-i18n="edu5_period">Jan/2020 – Mai/2021</span>
+        <h3 data-i18n="edu5_title">Pós-Graduação em Direito Eletrônico</h3>
         <p>Faculdade Venda Nova do Imigrante (FAVENI)</p>
       </div>
       <div class="edu-card">
         <span class="period">2015 – 2018</span>
-        <h3>Tecnologia em Análise e Desenvolvimento de Sistemas</h3>
+        <h3 data-i18n="edu6_title">Tecnologia em Análise e Desenvolvimento de Sistemas</h3>
         <p>IFSUL — Instituto Federal Sul-rio-grandense</p>
       </div>
       <div class="edu-card">
         <span class="period">2012 – 2014</span>
-        <h3>Técnico em Informática para Internet</h3>
+        <h3 data-i18n="edu7_title">Técnico em Informática para Internet</h3>
         <p>IFSUL — Instituto Federal Sul-rio-grandense</p>
       </div>
       <div class="edu-card">
-        <span class="period">Dez/2012 – Jan/2016</span>
-        <h3>Bacharelado em Administração</h3>
+        <span class="period" data-i18n="edu8_period">Dez/2012 – Jan/2016</span>
+        <h3 data-i18n="edu8_title">Bacharelado em Administração</h3>
         <p>UNINTER</p>
       </div>
     </div>
@@ -782,45 +803,45 @@
 
   <section class="section wrap" id="competencias">
     <div class="section-head">
-      <p class="section-eyebrow">Competências</p>
-      <h2 class="section-title">Competências, certificações e idiomas</h2>
+      <p class="section-eyebrow" data-i18n="competencias_eyebrow">Competências</p>
+      <h2 class="section-title" data-i18n="competencias_title">Competências, certificações e idiomas</h2>
     </div>
     <div class="skills-grid">
       <div class="skills-block">
-        <h3>Principais competências</h3>
+        <h3 data-i18n="skills_h3">Principais competências</h3>
         <div class="chip-row">
-          <span class="chip">Estratégia de produtos</span>
+          <span class="chip" data-i18n="chip1">Estratégia de produtos</span>
           <span class="chip">Agentic AI</span>
           <span class="chip">Scaled Agile Framework (SAFe)</span>
           <span class="chip">Scrum</span>
           <span class="chip">Kanban</span>
           <span class="chip">PMBOK</span>
           <span class="chip">Product Discovery</span>
-          <span class="chip">Gestão de backlog e roadmap</span>
+          <span class="chip" data-i18n="chip8">Gestão de backlog e roadmap</span>
           <span class="chip">SaaS</span>
           <span class="chip">Cloud (AWS · Azure · Oracle)</span>
-          <span class="chip">IoT & MQTT</span>
-          <span class="chip">PCI-DSS & LGPD</span>
+          <span class="chip">IoT &amp; MQTT</span>
+          <span class="chip">PCI-DSS &amp; LGPD</span>
         </div>
       </div>
       <div class="skills-block">
-        <h3>Certificações</h3>
+        <h3 data-i18n="certs_h3">Certificações</h3>
         <ul class="cert-list">
           <li><span>PMP® — Project Management Professional</span></li>
-          <li><span>Scrum Escalado: LeSS Framework</span></li>
-          <li><span>Comunicação e Oratória</span></li>
-          <li><span>Certificado de Autoridade: JavaScript</span></li>
+          <li><span data-i18n="cert2">Scrum Escalado: LeSS Framework</span></li>
+          <li><span data-i18n="cert3">Comunicação e Oratória</span></li>
+          <li><span data-i18n="cert4">Certificado de Autoridade: JavaScript</span></li>
           <li><span>PMI-RS Summit 2024</span></li>
-          <li><span>Língua Inglesa</span></li>
+          <li><span data-i18n="cert6">Língua Inglesa</span></li>
         </ul>
       </div>
       <div class="skills-block">
-        <h3>Idiomas</h3>
+        <h3 data-i18n="langs_h3">Idiomas</h3>
         <ul class="lang-list">
-          <li><span>Português</span><span class="level">Nativo</span></li>
-          <li><span>Inglês</span><span class="level">Professional Working</span></li>
-          <li><span>Espanhol</span><span class="level">Limited Working</span></li>
-          <li><span>Italiano</span><span class="level">Elementary</span></li>
+          <li><span data-i18n="lang1_name">Português</span><span class="level" data-i18n="lang1_level">Nativo</span></li>
+          <li><span data-i18n="lang2_name">Inglês</span><span class="level">Professional Working</span></li>
+          <li><span data-i18n="lang3_name">Espanhol</span><span class="level">Limited Working</span></li>
+          <li><span data-i18n="lang4_name">Italiano</span><span class="level">Elementary</span></li>
         </ul>
       </div>
     </div>
@@ -828,60 +849,60 @@
 
   <section class="section wrap" id="pesquisa">
     <div class="section-head">
-      <p class="section-eyebrow">Pesquisa & comunidade</p>
-      <h2 class="section-title">Pesquisa, publicações e voluntariado</h2>
-      <p class="section-desc">Onde a prática de produto e projeto encontra o embasamento científico e a comunidade.</p>
+      <p class="section-eyebrow" data-i18n="pesquisa_eyebrow">Pesquisa & comunidade</p>
+      <h2 class="section-title" data-i18n="pesquisa_title">Pesquisa, publicações e voluntariado</h2>
+      <p class="section-desc" data-i18n="pesquisa_desc">Onde a prática de produto e projeto encontra o embasamento científico e a comunidade.</p>
     </div>
     <div class="research-grid">
       <article class="research-card">
-        <span class="tl-tag pesquisa">Dissertação</span>
-        <h3>Avaliação empírica de IA em gerência de projetos</h3>
-        <p>Dissertação de mestrado no PPGES/Unipampa sobre o uso de ferramentas de IA generativa e agentiva no apoio à gerência de projetos de software, com o guia GAFIA-GP como artefato central.</p>
-        <span class="meta">Orientação: Prof. Dr. Maicon Bernardino</span>
+        <span class="tl-tag pesquisa" data-i18n="tag_dissertacao">Dissertação</span>
+        <h3 data-i18n="card1_h3">Avaliação empírica de IA em gerência de projetos</h3>
+        <p data-i18n="card1_desc">Dissertação de mestrado no PPGES/Unipampa sobre o uso de ferramentas de IA generativa e agentiva no apoio à gerência de projetos de software, com o guia GAFIA-GP como artefato central.</p>
+        <span class="meta" data-i18n="card1_meta">Orientação: Prof. Dr. Maicon Bernardino</span>
       </article>
       <article class="research-card">
-        <span class="tl-tag pesquisa">Artigo</span>
-        <h3>Taxonomia TAB-PMBOK7</h3>
-        <p>Artigo sobre a percepção do PMBOK® Guide 7ª edição entre profissionais brasileiros, propondo a taxonomia TAB-PMBOK7, com dataset publicado no Zenodo.</p>
-        <span class="meta">Submissão a periódico CSUR</span>
+        <span class="tl-tag pesquisa" data-i18n="tag_artigo">Artigo</span>
+        <h3 data-i18n="card2_h3">Taxonomia TAB-PMBOK7</h3>
+        <p data-i18n="card2_desc">Artigo sobre a percepção do PMBOK® Guide 7ª edição entre profissionais brasileiros, propondo a taxonomia TAB-PMBOK7, com dataset publicado no Zenodo.</p>
+        <span class="meta" data-i18n="card2_meta">Submissão a periódico CSUR</span>
       </article>
       <article class="research-card">
-        <span class="tl-tag pesquisa">Jogo sério</span>
+        <span class="tl-tag pesquisa" data-i18n="tag_jogo">Jogo sério</span>
         <h3>The Final Delivery</h3>
-        <p>Jogo sério 2D sobre burnout e gerência de projetos de software, fruto da pesquisa de mestrado, aceito no SE4Games 2026, workshop do CBSoft.</p>
+        <p data-i18n="card3_desc">Jogo sério 2D sobre burnout e gerência de projetos de software, fruto da pesquisa de mestrado, aceito no SE4Games 2026, workshop do CBSoft.</p>
         <span class="meta">CBSoft 2026 · São Paulo</span>
       </article>
       <article class="research-card">
-        <span class="tl-tag gestao">Voluntariado</span>
+        <span class="tl-tag gestao" data-i18n="tag_voluntariado">Voluntariado</span>
         <h3>PMI-RS</h3>
-        <p>Voluntária no capítulo gaúcho do Project Management Institute, liderando iniciativas voltadas à profissionalização da gestão de projetos e produtos e ao desenvolvimento da comunidade.</p>
-        <span class="meta">Atuação contínua</span>
+        <p data-i18n="card4_desc">Voluntária no capítulo gaúcho do Project Management Institute, liderando iniciativas voltadas à profissionalização da gestão de projetos e produtos e ao desenvolvimento da comunidade.</p>
+        <span class="meta" data-i18n="card4_meta">Atuação contínua</span>
       </article>
       <article class="research-card">
-        <span class="tl-tag docencia">Comunidade</span>
-        <h3>5 mil seguidores no LinkedIn</h3>
-        <p>Comunidade construída com publicações semanais sobre gestão de projetos, carreira e tecnologia, incluindo a série Kickstart Monday.</p>
-        <span class="meta">Marco alcançado em 2026</span>
+        <span class="tl-tag docencia" data-i18n="tag_comunidade">Comunidade</span>
+        <h3 data-i18n="card5_h3">5 mil seguidores no LinkedIn</h3>
+        <p data-i18n="card5_desc">Comunidade construída com publicações semanais sobre gestão de projetos, carreira e tecnologia, incluindo a série Kickstart Monday.</p>
+        <span class="meta" data-i18n="card5_meta">Marco alcançado em 2026</span>
       </article>
     </div>
   </section>
 
   <section class="section wrap" id="mentoria">
     <div class="section-head">
-      <p class="section-eyebrow">Serviço</p>
-      <h2 class="section-title">Mentoria de carreira em tecnologia</h2>
+      <p class="section-eyebrow" data-i18n="mentoria_eyebrow">Serviço</p>
+      <h2 class="section-title" data-i18n="mentoria_title">Mentoria de carreira em tecnologia</h2>
     </div>
     <div class="cta-panel">
       <div>
-        <h3>Construída caso a caso, a partir de onde você quer chegar</h3>
-        <p>Atendo pessoas entrando no mercado de tecnologia, migrando de área ou buscando se aperfeiçoar, do desenvolvimento à gestão de projetos de TI. Cada sessão é gravada e, ao final, você recebe uma análise completa com estratégias para alcançar o seu objetivo.</p>
-        <a class="cta-btn" href="https://www.linkedin.com/in/inaiaraseibel" target="_blank" rel="noopener">Falar sobre mentoria →</a>
+        <h3 data-i18n="mentoria_h3">Construída caso a caso, a partir de onde você quer chegar</h3>
+        <p data-i18n="mentoria_p">Atendo pessoas entrando no mercado de tecnologia, migrando de área ou buscando se aperfeiçoar, do desenvolvimento à gestão de projetos de TI. Cada sessão é gravada e, ao final, você recebe uma análise completa com estratégias para alcançar o seu objetivo.</p>
+        <a class="cta-btn" href="https://www.linkedin.com/in/inaiaraseibel" target="_blank" rel="noopener" data-i18n="mentoria_cta">Falar sobre mentoria →</a>
       </div>
       <div class="service-slots">
-        <strong>Horários disponíveis</strong>
-        Terças e quintas · 18h às 20h<br>
-        Sábados · 13h às 15h<br>
-        Vagas limitadas a 6 pessoas por semana
+        <strong data-i18n="mentoria_slots_label">Horários disponíveis</strong>
+        <span data-i18n="mentoria_slot1">Terças e quintas · 18h às 20h</span><br>
+        <span data-i18n="mentoria_slot2">Sábados · 13h às 15h</span><br>
+        <span data-i18n="mentoria_slot3">Vagas limitadas a 6 pessoas por semana</span>
       </div>
     </div>
   </section>
@@ -891,7 +912,7 @@
 <footer id="contato">
   <div class="wrap footer-grid">
     <div>
-      <p class="footer-note">Inaiara Soares dos Santos Seibel — Santa Cruz do Sul, RS, Brasil</p>
+      <p class="footer-note" data-i18n="footer_location">Inaiara Soares dos Santos Seibel — Santa Cruz do Sul, RS, Brasil</p>
       <div class="footer-contact">
         <a href="mailto:inaiaraseibel@gmail.com">inaiaraseibel@gmail.com</a>
         <a href="tel:+5551999626190">+55 51 99962-6190</a>
@@ -923,13 +944,594 @@
     items.forEach(c => c.classList.add('is-visible'));
   }
 
-  const toggle = document.getElementById('early-toggle');
-  const list = document.getElementById('early-list');
-  toggle.addEventListener('click', () => {
-    const open = list.classList.toggle('is-open');
-    toggle.setAttribute('aria-expanded', open);
-    toggle.textContent = open ? 'Ocultar trajetória inicial (2009–2023) ↑' : 'Ver trajetória inicial (2009–2023) ↓';
+  const earlyToggle = document.getElementById('early-toggle');
+  const earlyList = document.getElementById('early-list');
+  let earlyOpen = false;
+  earlyToggle.addEventListener('click', () => {
+    earlyOpen = earlyList.classList.toggle('is-open');
+    earlyToggle.setAttribute('aria-expanded', earlyOpen);
+    updateEarlyToggleText();
   });
+
+  const translations = {
+    pt: {
+      brand_tagline: "portfólio profissional",
+      nav_sobre: "Sobre", nav_experiencia: "Experiência", nav_projetos: "Projetos", nav_formacao: "Formação",
+      nav_competencias: "Competências", nav_pesquisa: "Pesquisa", nav_mentoria: "Mentoria", nav_contato: "Contato",
+      hero_eyebrow: "Portfólio profissional",
+      hero_headline_pre: "Gestão de projetos e produtos de software guiados por",
+      hero_headline_accent: "estratégia, dados e IA",
+      hero_sub: "Sou Inaiara Seibel, PMP®, com formação sólida em Engenharia de Software e experiência de ponta a ponta em produtos e projetos digitais complexos — do discovery à sustentação, sempre com foco em valor de negócio e eficiência operacional.",
+      hero_tag1: "Gerente de Projetos de TI", hero_tag2: "Product Owner Sênior", hero_tag4: "IA Aplicada a Projetos", hero_tag5: "Engenharia de Software",
+      fact1_label: "anos em projetos e produtos de TI", fact2_label: "certificação vigente até 2029", fact3_label: "Engenharia de Software · Unipampa",
+      fact4_num: "5 mil+", fact4_label: "pessoas na comunidade do LinkedIn",
+      sobre_eyebrow: "Sobre", sobre_title: "Elo estratégico entre negócio, tecnologia e pessoas",
+      sobre_p1: "Sou Product Owner com sólida formação em Engenharia de Software, atuando no design, evolução e sustentabilidade de produtos digitais complexos, com foco em valor de negócio, experiência do usuário e eficiência operacional. Meu trabalho combina visão técnica, analítica e estratégica, o que me permite transitar com segurança entre negócio e tecnologia.",
+      sobre_p2: "Atuo de ponta a ponta no ciclo de vida do produto: lidero discovery contínuo, definição e priorização de backlog, planejamento e acompanhamento de roadmap, refinamento de requisitos e apoio à evolução e migração de sistemas. Tenho experiência em diferentes contextos — produtos SaaS, plataformas de autoatendimento e sistemas corporativos — sempre orientada por dados, hipóteses e métricas, aplicando metodologias ágeis, práticas de product discovery e forte colaboração com times multidisciplinares.",
+      sobre_p3: "Ao longo da carreira, atuo como elo estratégico entre stakeholders, times de engenharia e usuários finais, contribuindo para escopo e priorização mais claros, redução de riscos e retrabalho, decisões mais informadas e entregas sustentáveis e escaláveis. Sou Analista de Sistemas, Licenciada em Computação, tenho MBA em Engenharia de Software e MBA em Gerenciamento de Projetos e Métodos Ágeis, e curso atualmente Mestrado em Engenharia de Software — o que fortalece minha atuação prática com pensamento crítico, embasamento científico e mentalidade de melhoria contínua.",
+      sobre_p4: "Também sou voluntária no PMI-RS, liderando iniciativas voltadas à profissionalização da gestão de projetos e produtos. Acredito no impacto da tecnologia quando guiada por uma visão de produto clara e por forte colaboração entre pessoas, processos e estratégia.",
+      experiencia_eyebrow: "Trajetória profissional", experiencia_title: "Experiência",
+      experiencia_desc: "Do primeiro contato com sistemas de informação à gestão de projetos e produtos de software de ponta a ponta.",
+      exp1_tag: "Produto", exp1_period: "Dezembro de 2024 — atual · Santa Cruz do Sul, RS", exp1_title: "Product Owner Sênior",
+      exp1_desc: "Responsável pela solução de totens de autoatendimento para clientes de grande porte como AEGEA, SEPLAG e SANEPAR, atuando como elo estratégico entre negócio e desenvolvimento. Lidero a gestão e priorização do backlog, o refinamento de requisitos com times multidisciplinares, o planejamento e acompanhamento do roadmap e o apoio a processos de migração e evolução de sistemas, sempre orientada por entrega contínua de valor.",
+      exp2_tag: "Docência", exp2_period: "Julho — dezembro de 2025 · Santa Cruz do Sul, RS", exp2_title: "Professora",
+      exp2_desc: "Docente da disciplina de Análise e Design de Sistemas no curso Técnico em Informática.",
+      exp3_tag: "Docência", exp3_period: "Março de 2023 — dezembro de 2024", exp3_title: "Professora",
+      exp3_desc: "Lecionei nos cursos técnicos integrados em Informática e Refrigeração (Informática Instrumental, Web Design, Design Gráfico e Segurança da Informação) e no curso superior de Tecnologia em Análise e Desenvolvimento de Sistemas, na disciplina de Gestão de Projetos de Desenvolvimento de Software.",
+      exp4_tag: "Gestão", exp4_period: "Junho de 2023 — novembro de 2024 · Brasil", exp4_title: "Gerente de Projetos de Tecnologia da Informação Sênior",
+      exp4_desc: "Gerente de Escritório de Projetos (PMO), responsável pela coordenação de times de desenvolvimento de produtos e operações de sustentação, estruturando processos e governança de projetos estratégicos. Liderei equipes multifuncionais, defini metodologias e boas práticas de gestão, acompanhei indicadores de desempenho e atuei na mitigação de riscos ao longo do ciclo de vida dos projetos, com foco em previsibilidade, eficiência operacional e entrega consistente de valor.",
+      exp5_tag: "Docência", exp5_period: "Janeiro de 2023 — janeiro de 2024 · Santa Cruz do Sul, RS", exp5_title: "Professora",
+      exp5_desc: "Responsável pelas disciplinas de Programação Web I, Programação Web II e Análise e Projeto de Sistemas no curso Técnico em Informática, aproximando teoria e prática com exemplos e projetos aplicados.",
+      exp6_tag: "Gestão ágil", exp6_period: "Novembro de 2022 — julho de 2023 · Uberlândia, MG", exp6_title: "Analista de Projetos Pleno (Scrum Master)",
+      exp6_desc: "Em outsourcing para a Stefanini, atuei como Scrum Master de dois times de desenvolvimento simultâneos em um projeto do grupo Stellantis voltado aos aplicativos de cartão das marcas JEEP e RAM, com integração a bandeiras de pagamento (Mastercard), conformidade com PCI-DSS, adequação à LGPD e forte aderência a regras de negócio. Negociei e alinhei o backlog junto ao Product Owner, traduzindo prioridades de negócio e exigências de compliance em itens claros para os times, o que reduziu retrabalho e manteve o roadmap consistente entre os squads.",
+      exp7_tag: "Produto", exp7_period: "Junho de 2021 — outubro de 2022 · Híbrido", exp7_title: "Analista de Negócios Pleno",
+      exp7_desc: "Atuei como Analista de Sistemas, de Negócios e Gestora de Projetos, prestando consultoria para empresas como Beira Rio Calçados, HIGRA e FCC, além dos produtos internos PayOS e PaperOn. Trabalhei com Node.js, React, React Native, TypeScript, SQL e PHP, em arquiteturas cloud (AWS e Azure) e bancos relacionais e não relacionais, incluindo um sistema web e mobile de IoT para a HIGRA com transmissão de dados via protocolo MQTT. No mesmo período (fev.–ago. 2022), também atuei como Professora de Tecnologia na empresa, compartilhando esse conhecimento técnico com alunos e profissionais.",
+      exp8_tag: "Sistemas", exp8_period: "Janeiro — abril de 2021 · Santa Cruz do Sul, RS", exp8_title: "Analista de Sistemas de TI Júnior",
+      exp8_desc: "Minha primeira posição efetiva na área de tecnologia: suporte e manutenção de sistemas internos, análise de demandas e resolução de incidentes, contribuindo para a continuidade das operações de TI.",
+      exp9_tag: "Sistemas", exp9_period: "Maio — agosto de 2018 · Candiota, RS", exp9_title: "Analista e Desenvolvedora de Sistemas",
+      exp9_desc: "Manutenção e atualização do site institucional, incluindo dados de sensores exibidos em tempo real, garantindo disponibilidade, confiabilidade e transparência das informações operacionais publicadas.",
+      early_toggle_closed: "Ver trajetória inicial (2009–2023) ↓", early_toggle_open: "Ocultar trajetória inicial (2009–2023) ↑",
+      early1_role: "Operadora Audiovisual", early2_role: "Auxiliar Administrativa", early3_role: "Supervisora Comercial", early4_role: "Gerente de Unidade",
+      early5_role: "Auxiliar Administrativo", early6_role: "Técnico em Sistemas de Informática", early7_role: "Assistente de Contabilidade", early8_role: "Atendente | Jovem Aprendiz",
+      projetos_eyebrow: "Projetos & impacto", projetos_title: "Projetos por empresa",
+      projetos_desc: "Uma seleção dos projetos em que atuei diretamente, do mais recente ao mais antigo, com o impacto que cada um gerou.",
+      imply_role: "Product Owner Sênior · dez/2024–atual", psbr_role: "Gerente de Projetos de TI Sênior (PMO) · 2023–2024",
+      projetas_role: "Analista de Projetos Pleno (Scrum Master) · 2022–2023 · Uberlândia, MG", paipe_role: "Analista de Negócios Pleno · 2021–2022",
+      premium_role: "Analista de Sistemas de TI Júnior · 2021", eletro_role: "Analista e Desenvolvedora de Sistemas · 2018",
+      impact_label: "Impacto", role_po_backlog: "Papel: Product Owner Sênior — backlog, roadmap e requisitos", role_po_internal: "Papel: Product Owner Sênior (produto interno)",
+      role_ba_pm: "Papel: Analista de Negócios e Gestora de Projeto",
+      p_sanepar_h4: "SANEPAR — totem de autoatendimento",
+      p_sanepar_desc: "Lidero o desenvolvimento da solução de totens de autoatendimento para a SANEPAR, companhia de saneamento do Paraná, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.",
+      p_sanepar_impact: "A SANEPAR presta serviço de água e esgoto a 345 municípios do Paraná, com 100% da população urbana abastecida com água tratada. O totem que ajudo a evoluir é um dos canais de atendimento dessa operação de escala estadual.",
+      p_sabesp_h4: "SABESP — totem de autoatendimento",
+      p_sabesp_desc: "Lidero o desenvolvimento da solução de totens de autoatendimento para a SABESP, companhia de saneamento do estado de São Paulo, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.",
+      p_sabesp_impact: "A SABESP abastece mais de 30 milhões de pessoas em 376 municípios paulistas, sendo uma das maiores companhias de saneamento do mundo em número de pessoas atendidas. O totem é um dos pontos de contato dessa base de clientes com a companhia.",
+      p_celesc_h4: "CELESC — totem de autoatendimento",
+      p_celesc_desc: "Lidero o desenvolvimento da solução de totens de autoatendimento para a CELESC, distribuidora de energia elétrica de Santa Catarina, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.",
+      p_celesc_impact: "A CELESC atende mais de 3,3 milhões de unidades consumidoras em 285 municípios de Santa Catarina e do Paraná, o que dá ao totem de autoatendimento um papel relevante na capilaridade do atendimento ao consumidor final.",
+      p_aguaspi_h4: "AEGEA Águas do Piauí — totem de autoatendimento",
+      p_aguaspi_desc: "Lidero o desenvolvimento da solução de totens de autoatendimento para a Águas do Piauí, concessionária do grupo AEGEA responsável pelo saneamento no estado, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.",
+      p_aguaspi_impact: "A Águas do Piauí atende mais de 2,3 milhões de pessoas em 221 municípios piauienses, em uma concessão que segue em expansão pelo estado. O totem soma-se aos canais digitais (app e central 24h) que sustentam esse atendimento em larga escala.",
+      p_aguaspa_h4: "AEGEA Águas do Pará — totem de autoatendimento",
+      p_aguaspa_desc: "Lidero o desenvolvimento da solução de totens de autoatendimento para a Águas do Pará, concessionária do grupo AEGEA responsável pelo saneamento no estado, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.",
+      p_aguaspa_impact: "A Águas do Pará já atende mais de 5,3 milhões de pessoas em 119 municípios paraenses, incluindo Belém, capital sede da COP30, em um contrato que prevê universalizar o saneamento no estado até 2033. O totem é parte da estrutura de atendimento dessa operação em plena expansão.",
+      p_seplag_h4: "SEPLAG MG — totem de autoatendimento",
+      p_seplag_desc: "Lidero o desenvolvimento da solução de totens de autoatendimento para a SEPLAG MG, Secretaria de Estado de Planejamento e Gestão de Minas Gerais, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.",
+      p_seplag_impact: "A SEPLAG MG coordena uma rede estadual de Unidades de Atendimento Integrado (UAIs) com terminais de autoatendimento distribuídos por todas as regiões de Minas Gerais, ampliando a autonomia da população mineira no acesso a serviços públicos sem depender de atendimento presencial.",
+      p_ecommerce_h4: "E-commerce embarcado — venda de ingressos via autoatendimento",
+      p_ecommerce_desc: "Sou Product Owner do produto interno de e-commerce embarcado no totem, responsável pela venda de ingressos diretamente via autoatendimento.",
+      p_ecommerce_impact: "Deu ao cliente final um canal de compra autônomo, disponível fora do horário de atendimento presencial, reduzindo filas e a dependência de um atendente para a venda de ingressos.",
+      p_bowling_h4: "Bowling — venda de ingressos e abertura de pista",
+      p_bowling_desc: "Sou Product Owner do produto Bowling, totem de autoatendimento que permite ao cliente comprar ingressos e abrir a própria pista de boliche sem intervenção de um atendente.",
+      p_bowling_impact: "Automatizou etapas do atendimento presencial em casas de boliche, agilizando o início do jogo para o cliente final e reduzindo a necessidade de atendentes dedicados a essa tarefa.",
+      p_psbr_h4: "PMO e gestão de projetos para grupo funerário de 5 empresas", p_psbr_role: "Papel: Gerente de PMO e gerente de projetos",
+      p_psbr_desc: "Atendi um grupo empresarial do ramo funerário formado por cinco empresas — Museu Haas, Funerária Haas (empresa centenária do setor), Neuhaus Crematório e Capelas, Plano Boa Vida e Crematório Pet — respondendo pela gestão do ERP do grupo e pelos sites institucionais do Plano Boa Vida e do Crematório Pet, atuando como Gerente de PMO e gerente de projetos.",
+      p_psbr_impact: "Centralizou a governança de projetos e sistemas de um grupo com cinco empresas distintas sob uma única frente de PMO, garantindo consistência de processos, prazos e orçamento entre as unidades e sustentando a operação digital (ERP e sites) que dá suporte ao atendimento em um setor onde confiança e continuidade são essenciais para famílias em momentos sensíveis.",
+      p_stellantis_h4: "Aplicativos de cartão JEEP e RAM — grupo Stellantis", p_stellantis_role: "Papel: Scrum Master de dois times simultâneos, em outsourcing via Stefanini",
+      p_stellantis_impact: "Reduziu retrabalho e manteve o roadmap dos dois aplicativos consistente entre os squads, contribuindo para a estabilização da cadência de sprints em um ambiente multi-stakeholder (Stefanini, Stellantis e times internos) e fortalecendo a confiança do cliente na entrega contínua de um produto financeiro pioneiro no mercado automotivo brasileiro.",
+      p_beirario_h4: "Gestão documental para ateliês terceirizados — Beira Rio Calçados",
+      p_beirario_desc: "Levantei requisitos e conduzi o desenvolvimento de uma aplicação para que os ateliês terceirizados contratados pela Beira Rio Calçados — uma das maiores fabricantes de calçados do mundo, com mais de 9 mil funcionários diretos e produtos em mais de 90 países — centralizassem o controle de sua documentação legal, guias e obrigações trabalhistas.",
+      p_beirario_impact: "Deu à Beira Rio Calçados visibilidade e controle sobre a conformidade documental de toda a sua rede de ateliês terceirizados — parte de uma cadeia produtiva que hoje soma centenas de prestadores de serviço espalhados pelo Rio Grande do Sul — reduzindo o risco trabalhista e regulatório da operação e dando autonomia aos próprios ateliês para manter a documentação em dia.",
+      p_higra_h4: "Monitoramento IoT de turbogeradores — HIGRA",
+      p_higra_desc: "Participei do desenvolvimento de um site e aplicativo mobile para acompanhamento em tempo real de sensores instalados em turbogeradores da HIGRA, referência nacional em bombas e turbogeradores anfíbios, com equipamentos em operação por todo o Brasil e também em mercados internacionais, com transmissão de dados via protocolo MQTT.",
+      p_higra_impact: "Deu à HIGRA visibilidade remota e em tempo real de equipamentos de uma frota que hoje soma milhares de unidades instaladas pelo país, apoiando decisões de manutenção preventiva e reduzindo a necessidade de deslocamento para inspeção presencial.",
+      p_fcc_h4: "Viabilidade de integração com Salesforce — FCC", p_fcc_role: "Papel: Analista de Negócios",
+      p_fcc_desc: "Analisei a viabilidade de integração com o Salesforce para o desenvolvimento de um novo sistema interno de logística da FCC, indústria de polímeros, mapeando processos e requisitos técnicos do projeto.",
+      p_fcc_impact: "Entreguei um diagnóstico técnico que orientou a decisão da FCC sobre como estruturar seu futuro sistema de logística integrado ao Salesforce, antecipando riscos antes do início do desenvolvimento.",
+      p_payos_h4: "PayOS — produto interno de pagamentos", p_payos_role: "Papel: desenvolvimento com o time, do início à entrega",
+      p_payos_desc: "Atuei do início ao fim do ciclo de desenvolvimento do PayOS, produto interno da Paipe, participando da concepção, do levantamento de requisitos e do acompanhamento até o lançamento.",
+      p_payos_impact: "Levou um produto interno da ideia ao lançamento de ponta a ponta, consolidando minha atuação em todo o ciclo de vida de um produto SaaS.",
+      p_paperon_h4: "PaperOn — produto interno", p_paperon_role: "Papel: participação na fase inicial de desenvolvimento",
+      p_paperon_desc: "Integrei o time responsável pela concepção e pelas primeiras etapas de desenvolvimento do PaperOn, produto interno da Paipe.",
+      p_paperon_impact: "Contribuí para as fundações do produto na fase mais crítica de definição de escopo e requisitos, quando as decisões têm maior peso sobre o resultado final.",
+      p_letsdev_h4: "Lets Dev — formação interna de talentos", p_letsdev_role: "Papel: Coordenadora e professora",
+      p_letsdev_desc: "Coordenei e lecionei no Lets Dev, programa interno da Paipe voltado à capacitação de novos talentos em tecnologia, cobrindo Node.js, React, React Native, TypeScript e cloud computing.",
+      p_letsdev_impact: "Fortaleceu o pipeline de talentos técnicos da empresa, formando profissionais internamente e reduzindo a dependência de contratações externas para funções técnicas.",
+      p_premium_h4: "Levantamento de requisitos para substituição do ERP", p_premium_role: "Papel: contratada para levantar requisitos e modelar o novo sistema",
+      p_premium_desc: "Fui contratada especificamente para levantar requisitos e modelar um novo ERP que substituiria o sistema utilizado até então pela empresa. O projeto de substituição acabou sendo descontinuado, e passei a atuar no suporte ao ERP antigo.",
+      p_premium_impact: "Mesmo com a descontinuação do projeto, o trabalho de levantamento e modelagem deixou uma base de requisitos documentada para uma futura modernização, e a transição para o suporte ao ERP legado garantiu a continuidade das operações de TI da empresa sem interrupções.",
+      p_eletro_h4: "Monitoramento em tempo real da usina termelétrica", p_eletro_role: "Papel: manutenção e atualização do site institucional",
+      p_eletro_desc: "Cuidava do site onde eram atualizados os dados dos sensores da usina termelétrica de Candiota (UTE Candiota III) em tempo real, garantindo que as informações técnicas exibidas publicamente estivessem sempre corretas e disponíveis.",
+      p_eletro_impact: "A usina que os dados exibidos representavam tinha 350 MW de capacidade instalada — cerca de 9% de toda a demanda de energia do Rio Grande do Sul na época. Manter esses dados confiáveis e atualizados sustentava a transparência das informações operacionais de uma planta com peso real na matriz energética do estado.",
+      formacao_eyebrow: "Formação acadêmica", formacao_title: "Formação",
+      edu1_period: "Jan/2025 – Dez/2026 · em andamento", edu1_title: "Mestrado em Engenharia de Software",
+      edu2_period: "Set/2024 – Out/2025", edu2_title: "MBA em Gestão de Projetos e Metodologias Ágeis",
+      edu3_period: "Mar/2023 – Ago/2024", edu3_title: "MBA em Engenharia de Software",
+      edu4_period: "Mar/2021 – Mar/2022", edu4_title: "Licenciatura em Computação",
+      edu5_period: "Jan/2020 – Mai/2021", edu5_title: "Pós-Graduação em Direito Eletrônico",
+      edu6_title: "Tecnologia em Análise e Desenvolvimento de Sistemas", edu7_title: "Técnico em Informática para Internet",
+      edu8_period: "Dez/2012 – Jan/2016", edu8_title: "Bacharelado em Administração",
+      competencias_eyebrow: "Competências", competencias_title: "Competências, certificações e idiomas",
+      skills_h3: "Principais competências", certs_h3: "Certificações", langs_h3: "Idiomas",
+      chip1: "Estratégia de produtos", chip8: "Gestão de backlog e roadmap",
+      cert2: "Scrum Escalado: LeSS Framework", cert3: "Comunicação e Oratória", cert4: "Certificado de Autoridade: JavaScript", cert6: "Língua Inglesa",
+      lang1_name: "Português", lang1_level: "Nativo", lang2_name: "Inglês", lang3_name: "Espanhol", lang4_name: "Italiano",
+      pesquisa_eyebrow: "Pesquisa & comunidade", pesquisa_title: "Pesquisa, publicações e voluntariado",
+      pesquisa_desc: "Onde a prática de produto e projeto encontra o embasamento científico e a comunidade.",
+      tag_dissertacao: "Dissertação", tag_artigo: "Artigo", tag_jogo: "Jogo sério", tag_voluntariado: "Voluntariado", tag_comunidade: "Comunidade",
+      card1_h3: "Avaliação empírica de IA em gerência de projetos",
+      card1_desc: "Dissertação de mestrado no PPGES/Unipampa sobre o uso de ferramentas de IA generativa e agentiva no apoio à gerência de projetos de software, com o guia GAFIA-GP como artefato central.",
+      card1_meta: "Orientação: Prof. Dr. Maicon Bernardino",
+      card2_h3: "Taxonomia TAB-PMBOK7",
+      card2_desc: "Artigo sobre a percepção do PMBOK® Guide 7ª edição entre profissionais brasileiros, propondo a taxonomia TAB-PMBOK7, com dataset publicado no Zenodo.",
+      card2_meta: "Submissão a periódico CSUR",
+      card3_desc: "Jogo sério 2D sobre burnout e gerência de projetos de software, fruto da pesquisa de mestrado, aceito no SE4Games 2026, workshop do CBSoft.",
+      card4_desc: "Voluntária no capítulo gaúcho do Project Management Institute, liderando iniciativas voltadas à profissionalização da gestão de projetos e produtos e ao desenvolvimento da comunidade.",
+      card4_meta: "Atuação contínua",
+      card5_h3: "5 mil seguidores no LinkedIn",
+      card5_desc: "Comunidade construída com publicações semanais sobre gestão de projetos, carreira e tecnologia, incluindo a série Kickstart Monday.",
+      card5_meta: "Marco alcançado em 2026",
+      mentoria_eyebrow: "Serviço", mentoria_title: "Mentoria de carreira em tecnologia",
+      mentoria_h3: "Construída caso a caso, a partir de onde você quer chegar",
+      mentoria_p: "Atendo pessoas entrando no mercado de tecnologia, migrando de área ou buscando se aperfeiçoar, do desenvolvimento à gestão de projetos de TI. Cada sessão é gravada e, ao final, você recebe uma análise completa com estratégias para alcançar o seu objetivo.",
+      mentoria_cta: "Falar sobre mentoria →", mentoria_slots_label: "Horários disponíveis",
+      mentoria_slot1: "Terças e quintas · 18h às 20h", mentoria_slot2: "Sábados · 13h às 15h", mentoria_slot3: "Vagas limitadas a 6 pessoas por semana",
+      footer_location: "Inaiara Soares dos Santos Seibel — Santa Cruz do Sul, RS, Brasil",
+      meta_title: "Inaiara Seibel — Gerente de Projetos de Software, Produtos Digitais & IA",
+      meta_description: "Portfólio de Inaiara Seibel: gerente de projetos de desenvolvimento de software, produtos digitais e IA. PMP®, Product Owner Sênior, professora e pesquisadora em Engenharia de Software."
+    },
+    en: {
+      brand_tagline: "professional portfolio",
+      nav_sobre: "About", nav_experiencia: "Experience", nav_projetos: "Projects", nav_formacao: "Education",
+      nav_competencias: "Skills", nav_pesquisa: "Research", nav_mentoria: "Mentoring", nav_contato: "Contact",
+      hero_eyebrow: "Professional portfolio",
+      hero_headline_pre: "Software project and product management guided by",
+      hero_headline_accent: "strategy, data and AI",
+      hero_sub: "I'm Inaiara Seibel, PMP®, with a solid background in Software Engineering and end-to-end experience in complex digital products and projects — from discovery to sustainment, always focused on business value and operational efficiency.",
+      hero_tag1: "IT Project Manager", hero_tag2: "Senior Product Owner", hero_tag4: "AI Applied to Projects", hero_tag5: "Software Engineering",
+      fact1_label: "years in IT projects and products", fact2_label: "certification valid until 2029", fact3_label: "Software Engineering · Unipampa",
+      fact4_num: "5k+", fact4_label: "people in the LinkedIn community",
+      sobre_eyebrow: "About", sobre_title: "Strategic link between business, technology and people",
+      sobre_p1: "I'm a Product Owner with a solid background in Software Engineering, working on the design, evolution and sustainability of complex digital products, with a focus on business value, user experience and operational efficiency. My work combines technical, analytical and strategic vision, which lets me move confidently between business and technology.",
+      sobre_p2: "I work end-to-end across the product lifecycle: leading continuous discovery, backlog definition and prioritization, roadmap planning and tracking, requirements refinement, and supporting system evolution and migration. I have experience across different contexts — SaaS products, self-service platforms and corporate systems — always driven by data, hypotheses and metrics, applying agile methodologies, product discovery practices and strong collaboration with cross-functional teams.",
+      sobre_p3: "Throughout my career, I've acted as a strategic link between stakeholders, engineering teams and end users, helping bring clearer scope and prioritization, reduced risk and rework, better-informed decisions, and sustainable, scalable delivery. I'm a Systems Analyst, hold a teaching degree in Computer Science, an MBA in Software Engineering and an MBA in Project Management and Agile Methods, and I'm currently pursuing a Master's in Software Engineering — which strengthens my practice with critical thinking, scientific grounding and a continuous-improvement mindset.",
+      sobre_p4: "I'm also a volunteer at PMI-RS, leading initiatives focused on professionalizing project and product management. I believe in the impact of technology when it's guided by a clear product vision and strong collaboration between people, process and strategy.",
+      experiencia_eyebrow: "Career path", experiencia_title: "Experience",
+      experiencia_desc: "From my first contact with information systems to end-to-end management of software projects and products.",
+      exp1_tag: "Product", exp1_period: "December 2024 — present · Santa Cruz do Sul, Brazil", exp1_title: "Senior Product Owner",
+      exp1_desc: "Responsible for the self-service kiosk solution for large clients such as AEGEA, SEPLAG and SANEPAR, acting as a strategic link between business and development. I lead backlog management and prioritization, requirements refinement with cross-functional teams, roadmap planning and tracking, and support for system migration and evolution, always driven by continuous value delivery.",
+      exp2_tag: "Teaching", exp2_period: "July — December 2025 · Santa Cruz do Sul, Brazil", exp2_title: "Lecturer",
+      exp2_desc: "Lecturer for the Systems Analysis and Design course within the Information Technology technical program.",
+      exp3_tag: "Teaching", exp3_period: "March 2023 — December 2024", exp3_title: "Lecturer",
+      exp3_desc: "I taught in the integrated technical programs in Information Technology and Refrigeration (Applied IT, Web Design, Graphic Design and Information Security), as well as Software Development Project Management in the Systems Analysis and Development degree program.",
+      exp4_tag: "Management", exp4_period: "June 2023 — November 2024 · Brazil", exp4_title: "Senior IT Project Manager",
+      exp4_desc: "Project Management Office (PMO) Manager, responsible for coordinating product development and support operations teams, structuring processes and governance for strategic projects. I led cross-functional teams, defined methodologies and management best practices, tracked performance indicators and worked on risk mitigation throughout the project lifecycle, focused on predictability, operational efficiency and consistent value delivery.",
+      exp5_tag: "Teaching", exp5_period: "January 2023 — January 2024 · Santa Cruz do Sul, Brazil", exp5_title: "Lecturer",
+      exp5_desc: "Responsible for the Web Programming I, Web Programming II and Systems Analysis and Design courses in the Information Technology technical program, bringing theory and practice together through applied examples and projects.",
+      exp6_tag: "Agile management", exp6_period: "November 2022 — July 2023 · Uberlândia, Brazil", exp6_title: "Mid-level Project Analyst (Scrum Master)",
+      exp6_desc: "Outsourced to Stefanini, I worked as Scrum Master for two simultaneous development teams on a Stellantis group project for the JEEP and RAM branded card apps, involving integration with payment networks (Mastercard), PCI-DSS compliance, LGPD adherence and strict business rules. I negotiated and aligned the backlog with the Product Owner, translating business priorities and compliance requirements into clear, prioritized items for the teams, which reduced rework and kept the roadmap consistent across squads.",
+      exp7_tag: "Product", exp7_period: "June 2021 — October 2022 · Hybrid", exp7_title: "Mid-level Business Analyst",
+      exp7_desc: "I worked as a Systems Analyst, Business Analyst and Project Manager, consulting for companies such as Beira Rio Calçados, HIGRA and FCC, in addition to the internal products PayOS and PaperOn. I worked with Node.js, React, React Native, TypeScript, SQL and PHP, on cloud architectures (AWS and Azure) and relational and non-relational databases, including an IoT web and mobile system for HIGRA with data transmission via the MQTT protocol. During the same period (Feb.–Aug. 2022), I also worked as a Technology Lecturer at the company, sharing that technical knowledge with students and professionals.",
+      exp8_tag: "Systems", exp8_period: "January — April 2021 · Santa Cruz do Sul, Brazil", exp8_title: "Junior IT Systems Analyst",
+      exp8_desc: "My first permanent position in technology: support and maintenance of internal systems, demand analysis and incident resolution, contributing to the continuity of IT operations.",
+      exp9_tag: "Systems", exp9_period: "May — August 2018 · Candiota, Brazil", exp9_title: "Systems Analyst and Developer",
+      exp9_desc: "Maintenance and updating of the institutional website, including real-time sensor data displays, ensuring the availability, reliability and transparency of published operational information.",
+      early_toggle_closed: "See early career (2009–2023) ↓", early_toggle_open: "Hide early career (2009–2023) ↑",
+      early1_role: "Audiovisual Operator", early2_role: "Administrative Assistant", early3_role: "Sales Supervisor", early4_role: "Branch Manager",
+      early5_role: "Administrative Assistant", early6_role: "IT Systems Technician", early7_role: "Accounting Assistant", early8_role: "Customer Service | Apprentice",
+      projetos_eyebrow: "Projects & impact", projetos_title: "Projects by company",
+      projetos_desc: "A selection of the projects I worked on directly, from most recent to oldest, with the impact each one generated.",
+      imply_role: "Senior Product Owner · Dec/2024–present", psbr_role: "Senior IT Project Manager (PMO) · 2023–2024",
+      projetas_role: "Mid-level Project Analyst (Scrum Master) · 2022–2023 · Uberlândia, Brazil", paipe_role: "Mid-level Business Analyst · 2021–2022",
+      premium_role: "Junior IT Systems Analyst · 2021", eletro_role: "Systems Analyst and Developer · 2018",
+      impact_label: "Impact", role_po_backlog: "Role: Senior Product Owner — backlog, roadmap and requirements", role_po_internal: "Role: Senior Product Owner (internal product)",
+      role_ba_pm: "Role: Business Analyst and Project Manager",
+      p_sanepar_h4: "SANEPAR — self-service kiosk",
+      p_sanepar_desc: "I lead development of the self-service kiosk solution for SANEPAR, the sanitation utility of Paraná state, acting as a strategic link between the client's business needs and the development team.",
+      p_sanepar_impact: "SANEPAR provides water and sewage services to 345 municipalities in Paraná, with 100% of the urban population supplied with treated water. The kiosk I help evolve is one of the service channels for this state-wide operation.",
+      p_sabesp_h4: "SABESP — self-service kiosk",
+      p_sabesp_desc: "I lead development of the self-service kiosk solution for SABESP, the sanitation utility of São Paulo state, acting as a strategic link between the client's business needs and the development team.",
+      p_sabesp_impact: "SABESP supplies more than 30 million people across 376 municipalities in São Paulo state, making it one of the largest sanitation companies in the world by people served. The kiosk is one of the touchpoints this customer base has with the company.",
+      p_celesc_h4: "CELESC — self-service kiosk",
+      p_celesc_desc: "I lead development of the self-service kiosk solution for CELESC, the electric utility of Santa Catarina state, acting as a strategic link between the client's business needs and the development team.",
+      p_celesc_impact: "CELESC serves more than 3.3 million consumer units across 285 municipalities in Santa Catarina and Paraná, which gives the self-service kiosk a meaningful role in reaching end consumers at scale.",
+      p_aguaspi_h4: "AEGEA Águas do Piauí — self-service kiosk",
+      p_aguaspi_desc: "I lead development of the self-service kiosk solution for Águas do Piauí, an AEGEA group utility responsible for sanitation in the state, acting as a strategic link between the client's business needs and the development team.",
+      p_aguaspi_impact: "Águas do Piauí serves more than 2.3 million people in 221 municipalities across Piauí state, under a concession that continues to expand statewide. The kiosk adds to the digital channels (app and 24h call center) that support this large-scale service.",
+      p_aguaspa_h4: "AEGEA Águas do Pará — self-service kiosk",
+      p_aguaspa_desc: "I lead development of the self-service kiosk solution for Águas do Pará, an AEGEA group utility responsible for sanitation in the state, acting as a strategic link between the client's business needs and the development team.",
+      p_aguaspa_impact: "Águas do Pará already serves more than 5.3 million people in 119 municipalities across Pará state, including Belém, the host city of COP30, under a contract aimed at universalizing sanitation in the state by 2033. The kiosk is part of the service structure for this fast-growing operation.",
+      p_seplag_h4: "SEPLAG MG — self-service kiosk",
+      p_seplag_desc: "I lead development of the self-service kiosk solution for SEPLAG MG, the Minas Gerais State Department of Planning and Management, acting as a strategic link between the client's business needs and the development team.",
+      p_seplag_impact: "SEPLAG MG coordinates a statewide network of Integrated Service Units (UAIs) with self-service terminals distributed across every region of Minas Gerais, expanding residents' autonomy in accessing public services without relying on in-person assistance.",
+      p_ecommerce_h4: "Embedded e-commerce — ticket sales via self-service",
+      p_ecommerce_desc: "I'm the Product Owner for the internal e-commerce product embedded in the kiosk, responsible for selling tickets directly through self-service.",
+      p_ecommerce_impact: "Gave end customers an autonomous purchase channel, available outside in-person service hours, reducing lines and dependence on an attendant for ticket sales.",
+      p_bowling_h4: "Bowling — ticket sales and lane opening",
+      p_bowling_desc: "I'm the Product Owner for the Bowling product, a self-service kiosk that lets customers buy tickets and open their own bowling lane without an attendant's involvement.",
+      p_bowling_impact: "Automated steps of in-person service at bowling venues, speeding up the start of the game for the end customer and reducing the need for attendants dedicated to that task.",
+      p_psbr_h4: "PMO and project management for a 5-company funeral services group", p_psbr_role: "Role: PMO Manager and Project Manager",
+      p_psbr_desc: "I served a business group in the funeral services industry made up of five companies — Museu Haas, Funerária Haas (a century-old company in the sector), Neuhaus Crematório e Capelas, Plano Boa Vida and Crematório Pet — overseeing the group's ERP and the institutional websites of Plano Boa Vida and Crematório Pet, acting as PMO Manager and Project Manager.",
+      p_psbr_impact: "Centralized project and systems governance for a group of five distinct companies under a single PMO front, ensuring consistency in processes, timelines and budget across units, and sustaining the digital operation (ERP and websites) that supports service in an industry where trust and continuity are essential for families at sensitive moments.",
+      p_stellantis_h4: "JEEP and RAM card apps — Stellantis group", p_stellantis_role: "Role: Scrum Master for two simultaneous teams, outsourced via Stefanini",
+      p_stellantis_impact: "Reduced rework and kept the roadmap for both apps consistent across squads, contributing to stabilizing sprint cadence in a multi-stakeholder environment (Stefanini, Stellantis and internal teams) and strengthening client confidence in the continuous delivery of a pioneering financial product in the Brazilian automotive market.",
+      p_beirario_h4: "Document management for outsourced ateliers — Beira Rio Calçados",
+      p_beirario_desc: "I gathered requirements and led development of an application so that outsourced ateliers contracted by Beira Rio Calçados — one of the world's largest footwear manufacturers, with more than 9,000 direct employees and products in over 90 countries — could centralize control of their legal documentation, permits and labor obligations.",
+      p_beirario_impact: "Gave Beira Rio Calçados visibility and control over documentation compliance across its entire network of outsourced ateliers — part of a production chain that today totals hundreds of service providers across Rio Grande do Sul — reducing the operation's labor and regulatory risk and giving the ateliers themselves the autonomy to keep documentation up to date.",
+      p_higra_h4: "IoT monitoring of turbogenerators — HIGRA",
+      p_higra_desc: "I took part in developing a website and mobile app for real-time monitoring of sensors installed on HIGRA turbogenerators — a national reference in amphibious pumps and turbogenerators, with equipment operating across Brazil and in international markets — with data transmission via the MQTT protocol.",
+      p_higra_impact: "Gave HIGRA remote, real-time visibility into a fleet that today totals thousands of units installed across the country, supporting preventive maintenance decisions and reducing the need for travel for in-person inspection.",
+      p_fcc_h4: "Salesforce integration feasibility — FCC", p_fcc_role: "Role: Business Analyst",
+      p_fcc_desc: "I analyzed the feasibility of integrating with Salesforce for the development of a new internal logistics system for FCC, a polymer manufacturer, mapping the project's processes and technical requirements.",
+      p_fcc_impact: "Delivered a technical assessment that guided FCC's decision on how to structure its future Salesforce-integrated logistics system, flagging risks before development began.",
+      p_payos_h4: "PayOS — internal payments product", p_payos_role: "Role: development with the team, from kickoff to delivery",
+      p_payos_desc: "I worked from start to finish on the development cycle of PayOS, an internal Paipe product, taking part in conception, requirements gathering and tracking through to launch.",
+      p_payos_impact: "Took an internal product from idea to launch end-to-end, consolidating my experience across the full lifecycle of a SaaS product.",
+      p_paperon_h4: "PaperOn — internal product", p_paperon_role: "Role: involvement in the early development phase",
+      p_paperon_desc: "I joined the team responsible for the conception and early development stages of PaperOn, an internal Paipe product.",
+      p_paperon_impact: "Contributed to the product's foundations during the most critical phase of scope and requirements definition, when decisions carry the most weight on the final outcome.",
+      p_letsdev_h4: "Lets Dev — internal talent development", p_letsdev_role: "Role: Coordinator and Lecturer",
+      p_letsdev_desc: "I coordinated and taught in Lets Dev, an internal Paipe program focused on training new technology talent, covering Node.js, React, React Native, TypeScript and cloud computing.",
+      p_letsdev_impact: "Strengthened the company's technical talent pipeline, training professionals internally and reducing reliance on external hiring for technical roles.",
+      p_premium_h4: "Requirements gathering for ERP replacement", p_premium_role: "Role: hired to gather requirements and model the new system",
+      p_premium_desc: "I was hired specifically to gather requirements and model a new ERP that would replace the system the company had been using. The replacement project ended up being discontinued, and I moved into supporting the legacy ERP.",
+      p_premium_impact: "Even with the project discontinued, the requirements gathering and modeling work left a documented baseline for a future modernization, and the transition to legacy ERP support ensured the company's IT operations continued without interruption.",
+      p_eletro_h4: "Real-time monitoring of the thermal power plant", p_eletro_role: "Role: maintenance and updating of the institutional website",
+      p_eletro_desc: "I maintained the website where sensor data from the Candiota thermal power plant (UTE Candiota III) was updated in real time, ensuring the technical information displayed publicly was always accurate and available.",
+      p_eletro_impact: "The plant behind that data had 350 MW of installed capacity — around 9% of Rio Grande do Sul's entire energy demand at the time. Keeping that data reliable and up to date sustained the transparency of operational information for a plant with real weight in the state's energy mix.",
+      formacao_eyebrow: "Academic background", formacao_title: "Education",
+      edu1_period: "Jan/2025 – Dec/2026 · in progress", edu1_title: "Master's in Software Engineering",
+      edu2_period: "Sep/2024 – Oct/2025", edu2_title: "MBA in Project Management and Agile Methods",
+      edu3_period: "Mar/2023 – Aug/2024", edu3_title: "MBA in Software Engineering",
+      edu4_period: "Mar/2021 – Mar/2022", edu4_title: "Teaching Degree in Computer Science",
+      edu5_period: "Jan/2020 – May/2021", edu5_title: "Postgraduate Certificate in Electronic Law",
+      edu6_title: "Associate Degree in Systems Analysis and Development", edu7_title: "Technical Diploma in Internet Computing",
+      edu8_period: "Dec/2012 – Jan/2016", edu8_title: "Bachelor's in Business Administration",
+      competencias_eyebrow: "Skills", competencias_title: "Skills, certifications and languages",
+      skills_h3: "Core skills", certs_h3: "Certifications", langs_h3: "Languages",
+      chip1: "Product strategy", chip8: "Backlog and roadmap management",
+      cert2: "Scaled Scrum: LeSS Framework", cert3: "Communication and Public Speaking", cert4: "JavaScript Authority Certificate", cert6: "English Language",
+      lang1_name: "Portuguese", lang1_level: "Native", lang2_name: "English", lang3_name: "Spanish", lang4_name: "Italian",
+      pesquisa_eyebrow: "Research & community", pesquisa_title: "Research, publications and volunteering",
+      pesquisa_desc: "Where product and project practice meets scientific grounding and community.",
+      tag_dissertacao: "Dissertation", tag_artigo: "Paper", tag_jogo: "Serious game", tag_voluntariado: "Volunteering", tag_comunidade: "Community",
+      card1_h3: "Empirical evaluation of AI in project management",
+      card1_desc: "Master's dissertation at PPGES/Unipampa on the use of generative and agentic AI tools to support software project management, with the GAFIA-GP guide as the central artifact.",
+      card1_meta: "Advisor: Prof. Dr. Maicon Bernardino",
+      card2_h3: "TAB-PMBOK7 Taxonomy",
+      card2_desc: "Paper on the perception of the PMBOK® Guide 7th edition among Brazilian practitioners, proposing the TAB-PMBOK7 taxonomy, with a dataset published on Zenodo.",
+      card2_meta: "Submitted to CSUR journal",
+      card3_desc: "2D serious game about burnout and software project management, born from the master's research, accepted at SE4Games 2026, a CBSoft workshop.",
+      card4_desc: "Volunteer at the Rio Grande do Sul chapter of the Project Management Institute, leading initiatives focused on professionalizing project and product management and developing the community.",
+      card4_meta: "Ongoing",
+      card5_h3: "5,000 followers on LinkedIn",
+      card5_desc: "A community built through weekly posts on project management, career and technology, including the Kickstart Monday series.",
+      card5_meta: "Milestone reached in 2026",
+      mentoria_eyebrow: "Service", mentoria_title: "Tech career mentoring",
+      mentoria_h3: "Built case by case, starting from where you want to go",
+      mentoria_p: "I work with people entering the tech industry, switching careers, or looking to level up, from development to IT project management. Every session is recorded, and at the end you receive a full analysis with strategies to reach your goal.",
+      mentoria_cta: "Talk about mentoring →", mentoria_slots_label: "Available time slots",
+      mentoria_slot1: "Tuesdays and Thursdays · 6pm–8pm", mentoria_slot2: "Saturdays · 1pm–3pm", mentoria_slot3: "Limited to 6 people per week",
+      footer_location: "Inaiara Soares dos Santos Seibel — Santa Cruz do Sul, RS, Brazil",
+      meta_title: "Inaiara Seibel — Software Project Manager, Digital Products & AI",
+      meta_description: "Portfolio of Inaiara Seibel: software development project manager, digital products and AI. PMP®, Senior Product Owner, lecturer and researcher in Software Engineering."
+    },
+    es: {
+      brand_tagline: "portafolio profesional",
+      nav_sobre: "Sobre mí", nav_experiencia: "Experiencia", nav_projetos: "Proyectos", nav_formacao: "Formación",
+      nav_competencias: "Competencias", nav_pesquisa: "Investigación", nav_mentoria: "Mentoría", nav_contato: "Contacto",
+      hero_eyebrow: "Portafolio profesional",
+      hero_headline_pre: "Gestión de proyectos y productos de software guiada por",
+      hero_headline_accent: "estrategia, datos e IA",
+      hero_sub: "Soy Inaiara Seibel, PMP®, con una sólida formación en Ingeniería de Software y experiencia de punta a punta en productos y proyectos digitales complejos — desde el discovery hasta el soporte, siempre enfocada en el valor de negocio y la eficiencia operativa.",
+      hero_tag1: "Gerente de Proyectos de TI", hero_tag2: "Product Owner Sénior", hero_tag4: "IA Aplicada a Proyectos", hero_tag5: "Ingeniería de Software",
+      fact1_label: "años en proyectos y productos de TI", fact2_label: "certificación vigente hasta 2029", fact3_label: "Ingeniería de Software · Unipampa",
+      fact4_num: "5 mil+", fact4_label: "personas en la comunidad de LinkedIn",
+      sobre_eyebrow: "Sobre mí", sobre_title: "Vínculo estratégico entre negocio, tecnología y personas",
+      sobre_p1: "Soy Product Owner con sólida formación en Ingeniería de Software, actuando en el diseño, evolución y sostenibilidad de productos digitales complejos, con foco en valor de negocio, experiencia de usuario y eficiencia operativa. Mi trabajo combina visión técnica, analítica y estratégica, lo que me permite transitar con seguridad entre negocio y tecnología.",
+      sobre_p2: "Actúo de punta a punta en el ciclo de vida del producto: lidero discovery continuo, definición y priorización de backlog, planificación y seguimiento de roadmap, refinamiento de requisitos y apoyo a la evolución y migración de sistemas. Tengo experiencia en diferentes contextos — productos SaaS, plataformas de autoatención y sistemas corporativos — siempre orientada por datos, hipótesis y métricas, aplicando metodologías ágiles, prácticas de product discovery y fuerte colaboración con equipos multidisciplinarios.",
+      sobre_p3: "A lo largo de mi carrera, actúo como vínculo estratégico entre stakeholders, equipos de ingeniería y usuarios finales, contribuyendo a un alcance y priorización más claros, menor riesgo y retrabajo, decisiones más informadas y entregas sostenibles y escalables. Soy Analista de Sistemas, Licenciada en Computación, tengo un MBA en Ingeniería de Software y un MBA en Gestión de Proyectos y Métodos Ágiles, y actualmente curso una Maestría en Ingeniería de Software — lo que fortalece mi actuación práctica con pensamiento crítico, base científica y mentalidad de mejora continua.",
+      sobre_p4: "También soy voluntaria en el PMI-RS, liderando iniciativas orientadas a la profesionalización de la gestión de proyectos y productos. Creo en el impacto de la tecnología cuando está guiada por una visión de producto clara y por una fuerte colaboración entre personas, procesos y estrategia.",
+      experiencia_eyebrow: "Trayectoria profesional", experiencia_title: "Experiencia",
+      experiencia_desc: "Del primer contacto con sistemas de información a la gestión de proyectos y productos de software de punta a punta.",
+      exp1_tag: "Producto", exp1_period: "Diciembre de 2024 — actual · Santa Cruz do Sul, Brasil", exp1_title: "Product Owner Sénior",
+      exp1_desc: "Responsable de la solución de totems de autoatención para clientes de gran porte como AEGEA, SEPLAG y SANEPAR, actuando como vínculo estratégico entre negocio y desarrollo. Lidero la gestión y priorización del backlog, el refinamiento de requisitos con equipos multidisciplinarios, la planificación y seguimiento del roadmap y el apoyo a procesos de migración y evolución de sistemas, siempre orientada a la entrega continua de valor.",
+      exp2_tag: "Docencia", exp2_period: "Julio — diciembre de 2025 · Santa Cruz do Sul, Brasil", exp2_title: "Profesora",
+      exp2_desc: "Docente de la asignatura de Análisis y Diseño de Sistemas en el curso Técnico en Informática.",
+      exp3_tag: "Docencia", exp3_period: "Marzo de 2023 — diciembre de 2024", exp3_title: "Profesora",
+      exp3_desc: "Impartí clases en los cursos técnicos integrados de Informática y Refrigeración (Informática Instrumental, Web Design, Diseño Gráfico y Seguridad de la Información) y en el curso superior de Tecnología en Análisis y Desarrollo de Sistemas, en la asignatura de Gestión de Proyectos de Desarrollo de Software.",
+      exp4_tag: "Gestión", exp4_period: "Junio de 2023 — noviembre de 2024 · Brasil", exp4_title: "Gerente de Proyectos de Tecnología de la Información Sénior",
+      exp4_desc: "Gerente de la Oficina de Proyectos (PMO), responsable de la coordinación de equipos de desarrollo de productos y operaciones de soporte, estructurando procesos y gobernanza de proyectos estratégicos. Lideré equipos multifuncionales, definí metodologías y buenas prácticas de gestión, hice seguimiento de indicadores de desempeño y trabajé en la mitigación de riesgos a lo largo del ciclo de vida de los proyectos, con foco en previsibilidad, eficiencia operativa y entrega consistente de valor.",
+      exp5_tag: "Docencia", exp5_period: "Enero de 2023 — enero de 2024 · Santa Cruz do Sul, Brasil", exp5_title: "Profesora",
+      exp5_desc: "Responsable de las asignaturas de Programación Web I, Programación Web II y Análisis y Diseño de Sistemas en el curso Técnico en Informática, acercando teoría y práctica con ejemplos y proyectos aplicados.",
+      exp6_tag: "Gestión ágil", exp6_period: "Noviembre de 2022 — julio de 2023 · Uberlândia, Brasil", exp6_title: "Analista de Proyectos Pleno (Scrum Master)",
+      exp6_desc: "En outsourcing para Stefanini, actué como Scrum Master de dos equipos de desarrollo simultáneos en un proyecto del grupo Stellantis para las apps de tarjeta de las marcas JEEP y RAM, con integración a marcas de pago (Mastercard), cumplimiento de PCI-DSS, adecuación a la LGPD y fuerte adherencia a reglas de negocio. Negocié y alineé el backlog junto al Product Owner, traduciendo prioridades de negocio y exigencias de compliance en ítems claros para los equipos, lo que redujo el retrabajo y mantuvo el roadmap consistente entre los squads.",
+      exp7_tag: "Producto", exp7_period: "Junio de 2021 — octubre de 2022 · Híbrido", exp7_title: "Analista de Negocios Pleno",
+      exp7_desc: "Actué como Analista de Sistemas, de Negocios y Gestora de Proyectos, brindando consultoría a empresas como Beira Rio Calçados, HIGRA y FCC, además de los productos internos PayOS y PaperOn. Trabajé con Node.js, React, React Native, TypeScript, SQL y PHP, en arquitecturas cloud (AWS y Azure) y bases de datos relacionales y no relacionales, incluyendo un sistema web y mobile de IoT para HIGRA con transmisión de datos vía protocolo MQTT. En el mismo período (feb.–ago. 2022), también actué como Profesora de Tecnología en la empresa, compartiendo ese conocimiento técnico con alumnos y profesionales.",
+      exp8_tag: "Sistemas", exp8_period: "Enero — abril de 2021 · Santa Cruz do Sul, Brasil", exp8_title: "Analista de Sistemas de TI Júnior",
+      exp8_desc: "Mi primera posición efectiva en el área de tecnología: soporte y mantenimiento de sistemas internos, análisis de demandas y resolución de incidentes, contribuyendo a la continuidad de las operaciones de TI.",
+      exp9_tag: "Sistemas", exp9_period: "Mayo — agosto de 2018 · Candiota, Brasil", exp9_title: "Analista y Desarrolladora de Sistemas",
+      exp9_desc: "Mantenimiento y actualización del sitio institucional, incluyendo datos de sensores exhibidos en tiempo real, garantizando disponibilidad, confiabilidad y transparencia de la información operativa publicada.",
+      early_toggle_closed: "Ver trayectoria inicial (2009–2023) ↓", early_toggle_open: "Ocultar trayectoria inicial (2009–2023) ↑",
+      early1_role: "Operadora Audiovisual", early2_role: "Auxiliar Administrativa", early3_role: "Supervisora Comercial", early4_role: "Gerente de Unidad",
+      early5_role: "Auxiliar Administrativo", early6_role: "Técnico en Sistemas de Informática", early7_role: "Asistente de Contabilidad", early8_role: "Atención al Cliente | Aprendiz",
+      projetos_eyebrow: "Proyectos e impacto", projetos_title: "Proyectos por empresa",
+      projetos_desc: "Una selección de los proyectos en los que trabajé directamente, del más reciente al más antiguo, con el impacto que cada uno generó.",
+      imply_role: "Product Owner Sénior · dic/2024–actual", psbr_role: "Gerente de Proyectos de TI Sénior (PMO) · 2023–2024",
+      projetas_role: "Analista de Proyectos Pleno (Scrum Master) · 2022–2023 · Uberlândia, Brasil", paipe_role: "Analista de Negocios Pleno · 2021–2022",
+      premium_role: "Analista de Sistemas de TI Júnior · 2021", eletro_role: "Analista y Desarrolladora de Sistemas · 2018",
+      impact_label: "Impacto", role_po_backlog: "Rol: Product Owner Sénior — backlog, roadmap y requisitos", role_po_internal: "Rol: Product Owner Sénior (producto interno)",
+      role_ba_pm: "Rol: Analista de Negocios y Gestora de Proyecto",
+      p_sanepar_h4: "SANEPAR — totem de autoatención",
+      p_sanepar_desc: "Lidero el desarrollo de la solución de totems de autoatención para SANEPAR, compañía de saneamiento de Paraná, actuando como vínculo estratégico entre las necesidades de negocio del cliente y el equipo de desarrollo.",
+      p_sanepar_impact: "SANEPAR presta servicio de agua y alcantarillado a 345 municipios de Paraná, con el 100% de la población urbana abastecida con agua tratada. El totem que ayudo a evolucionar es uno de los canales de atención de esta operación a escala estatal.",
+      p_sabesp_h4: "SABESP — totem de autoatención",
+      p_sabesp_desc: "Lidero el desarrollo de la solución de totems de autoatención para SABESP, compañía de saneamiento del estado de São Paulo, actuando como vínculo estratégico entre las necesidades de negocio del cliente y el equipo de desarrollo.",
+      p_sabesp_impact: "SABESP abastece a más de 30 millones de personas en 376 municipios paulistas, siendo una de las mayores compañías de saneamiento del mundo en número de personas atendidas. El totem es uno de los puntos de contacto de esta base de clientes con la compañía.",
+      p_celesc_h4: "CELESC — totem de autoatención",
+      p_celesc_desc: "Lidero el desarrollo de la solución de totems de autoatención para CELESC, distribuidora de energía eléctrica de Santa Catarina, actuando como vínculo estratégico entre las necesidades de negocio del cliente y el equipo de desarrollo.",
+      p_celesc_impact: "CELESC atiende a más de 3,3 millones de unidades consumidoras en 285 municipios de Santa Catarina y Paraná, lo que le da al totem de autoatención un papel relevante en la capilaridad de la atención al consumidor final.",
+      p_aguaspi_h4: "AEGEA Águas do Piauí — totem de autoatención",
+      p_aguaspi_desc: "Lidero el desarrollo de la solución de totems de autoatención para Águas do Piauí, concesionaria del grupo AEGEA responsable del saneamiento en el estado, actuando como vínculo estratégico entre las necesidades de negocio del cliente y el equipo de desarrollo.",
+      p_aguaspi_impact: "Águas do Piauí atiende a más de 2,3 millones de personas en 221 municipios de Piauí, en una concesión que sigue en expansión por el estado. El totem se suma a los canales digitales (app y central 24h) que sostienen esta atención a gran escala.",
+      p_aguaspa_h4: "AEGEA Águas do Pará — totem de autoatención",
+      p_aguaspa_desc: "Lidero el desarrollo de la solución de totems de autoatención para Águas do Pará, concesionaria del grupo AEGEA responsable del saneamiento en el estado, actuando como vínculo estratégico entre las necesidades de negocio del cliente y el equipo de desarrollo.",
+      p_aguaspa_impact: "Águas do Pará ya atiende a más de 5,3 millones de personas en 119 municipios de Pará, incluyendo Belém, ciudad sede de la COP30, en un contrato que prevé universalizar el saneamiento en el estado hasta 2033. El totem es parte de la estructura de atención de esta operación en plena expansión.",
+      p_seplag_h4: "SEPLAG MG — totem de autoatención",
+      p_seplag_desc: "Lidero el desarrollo de la solución de totems de autoatención para SEPLAG MG, Secretaría de Estado de Planificación y Gestión de Minas Gerais, actuando como vínculo estratégico entre las necesidades de negocio del cliente y el equipo de desarrollo.",
+      p_seplag_impact: "SEPLAG MG coordina una red estatal de Unidades de Atención Integrada (UAIs) con terminales de autoatención distribuidos por todas las regiones de Minas Gerais, ampliando la autonomía de la población para acceder a servicios públicos sin depender de la atención presencial.",
+      p_ecommerce_h4: "E-commerce embarcado — venta de entradas vía autoatención",
+      p_ecommerce_desc: "Soy Product Owner del producto interno de e-commerce embarcado en el totem, responsable de la venta de entradas directamente vía autoatención.",
+      p_ecommerce_impact: "Le dio al cliente final un canal de compra autónomo, disponible fuera del horario de atención presencial, reduciendo filas y la dependencia de un empleado para la venta de entradas.",
+      p_bowling_h4: "Bowling — venta de entradas y apertura de pista",
+      p_bowling_desc: "Soy Product Owner del producto Bowling, totem de autoatención que permite al cliente comprar entradas y abrir su propia pista de boliche sin intervención de un empleado.",
+      p_bowling_impact: "Automatizó etapas de la atención presencial en boleras, agilizando el inicio del juego para el cliente final y reduciendo la necesidad de empleados dedicados a esa tarea.",
+      p_psbr_h4: "PMO y gestión de proyectos para grupo funerario de 5 empresas", p_psbr_role: "Rol: Gerente de PMO y gerente de proyectos",
+      p_psbr_desc: "Atendí a un grupo empresarial del rubro funerario formado por cinco empresas — Museu Haas, Funerária Haas (empresa centenaria del sector), Neuhaus Crematório e Capelas, Plano Boa Vida y Crematório Pet — a cargo de la gestión del ERP del grupo y de los sitios institucionales de Plano Boa Vida y Crematório Pet, actuando como Gerente de PMO y gerente de proyectos.",
+      p_psbr_impact: "Centralizó la gobernanza de proyectos y sistemas de un grupo con cinco empresas distintas bajo un único frente de PMO, garantizando consistencia de procesos, plazos y presupuesto entre las unidades y sosteniendo la operación digital (ERP y sitios) que da soporte a la atención en un sector donde la confianza y la continuidad son esenciales para las familias en momentos sensibles.",
+      p_stellantis_h4: "Apps de tarjeta JEEP y RAM — grupo Stellantis", p_stellantis_role: "Rol: Scrum Master de dos equipos simultáneos, en outsourcing vía Stefanini",
+      p_stellantis_impact: "Redujo el retrabajo y mantuvo el roadmap de ambas apps consistente entre los squads, contribuyendo a la estabilización de la cadencia de sprints en un entorno multi-stakeholder (Stefanini, Stellantis y equipos internos) y fortaleciendo la confianza del cliente en la entrega continua de un producto financiero pionero en el mercado automotor brasileño.",
+      p_beirario_h4: "Gestión documental para talleres tercerizados — Beira Rio Calçados",
+      p_beirario_desc: "Relevé requisitos y conduje el desarrollo de una aplicación para que los talleres tercerizados contratados por Beira Rio Calçados — una de las mayores fabricantes de calzado del mundo, con más de 9 mil empleados directos y productos en más de 90 países — centralizaran el control de su documentación legal, guías y obligaciones laborales.",
+      p_beirario_impact: "Le dio a Beira Rio Calçados visibilidad y control sobre la conformidad documental de toda su red de talleres tercerizados — parte de una cadena productiva que hoy suma cientos de prestadores de servicio repartidos por Rio Grande do Sul — reduciendo el riesgo laboral y regulatorio de la operación y dando autonomía a los propios talleres para mantener la documentación al día.",
+      p_higra_h4: "Monitoreo IoT de turbogeneradores — HIGRA",
+      p_higra_desc: "Participé en el desarrollo de un sitio web y una app mobile para el seguimiento en tiempo real de sensores instalados en turbogeneradores de HIGRA, referencia nacional en bombas y turbogeneradores anfibios, con equipos en operación en todo Brasil y también en mercados internacionales, con transmisión de datos vía protocolo MQTT.",
+      p_higra_impact: "Le dio a HIGRA visibilidad remota y en tiempo real de una flota que hoy suma miles de unidades instaladas por el país, apoyando decisiones de mantenimiento preventivo y reduciendo la necesidad de desplazamiento para inspección presencial.",
+      p_fcc_h4: "Viabilidad de integración con Salesforce — FCC", p_fcc_role: "Rol: Analista de Negocios",
+      p_fcc_desc: "Analicé la viabilidad de integración con Salesforce para el desarrollo de un nuevo sistema interno de logística de FCC, industria de polímeros, mapeando procesos y requisitos técnicos del proyecto.",
+      p_fcc_impact: "Entregué un diagnóstico técnico que orientó la decisión de FCC sobre cómo estructurar su futuro sistema de logística integrado a Salesforce, anticipando riesgos antes del inicio del desarrollo.",
+      p_payos_h4: "PayOS — producto interno de pagos", p_payos_role: "Rol: desarrollo con el equipo, desde el inicio hasta la entrega",
+      p_payos_desc: "Actué de principio a fin en el ciclo de desarrollo de PayOS, producto interno de Paipe, participando de la concepción, el relevamiento de requisitos y el seguimiento hasta el lanzamiento.",
+      p_payos_impact: "Llevó un producto interno de la idea al lanzamiento de punta a punta, consolidando mi actuación en todo el ciclo de vida de un producto SaaS.",
+      p_paperon_h4: "PaperOn — producto interno", p_paperon_role: "Rol: participación en la fase inicial de desarrollo",
+      p_paperon_desc: "Integré el equipo responsable de la concepción y las primeras etapas de desarrollo de PaperOn, producto interno de Paipe.",
+      p_paperon_impact: "Contribuí a los cimientos del producto en la fase más crítica de definición de alcance y requisitos, cuando las decisiones tienen mayor peso sobre el resultado final.",
+      p_letsdev_h4: "Lets Dev — formación interna de talentos", p_letsdev_role: "Rol: Coordinadora y profesora",
+      p_letsdev_desc: "Coordiné y dicté clases en Lets Dev, programa interno de Paipe orientado a la capacitación de nuevos talentos en tecnología, cubriendo Node.js, React, React Native, TypeScript y cloud computing.",
+      p_letsdev_impact: "Fortaleció el pipeline de talentos técnicos de la empresa, formando profesionales internamente y reduciendo la dependencia de contrataciones externas para funciones técnicas.",
+      p_premium_h4: "Relevamiento de requisitos para sustitución del ERP", p_premium_role: "Rol: contratada para relevar requisitos y modelar el nuevo sistema",
+      p_premium_desc: "Fui contratada específicamente para relevar requisitos y modelar un nuevo ERP que sustituiría al sistema utilizado hasta entonces por la empresa. El proyecto de sustitución terminó siendo discontinuado, y pasé a actuar en el soporte al ERP antiguo.",
+      p_premium_impact: "Aun con la discontinuación del proyecto, el trabajo de relevamiento y modelado dejó una base de requisitos documentada para una futura modernización, y la transición al soporte del ERP heredado garantizó la continuidad de las operaciones de TI de la empresa sin interrupciones.",
+      p_eletro_h4: "Monitoreo en tiempo real de la planta termoeléctrica", p_eletro_role: "Rol: mantenimiento y actualización del sitio institucional",
+      p_eletro_desc: "Cuidaba el sitio donde se actualizaban los datos de los sensores de la planta termoeléctrica de Candiota (UTE Candiota III) en tiempo real, garantizando que la información técnica exhibida públicamente estuviera siempre correcta y disponible.",
+      p_eletro_impact: "La planta que representaban esos datos tenía 350 MW de capacidad instalada — cerca del 9% de toda la demanda de energía de Rio Grande do Sul en ese momento. Mantener esos datos confiables y actualizados sostenía la transparencia de la información operativa de una planta con peso real en la matriz energética del estado.",
+      formacao_eyebrow: "Formación académica", formacao_title: "Formación",
+      edu1_period: "Ene/2025 – Dic/2026 · en curso", edu1_title: "Maestría en Ingeniería de Software",
+      edu2_period: "Sep/2024 – Oct/2025", edu2_title: "MBA en Gestión de Proyectos y Metodologías Ágiles",
+      edu3_period: "Mar/2023 – Ago/2024", edu3_title: "MBA en Ingeniería de Software",
+      edu4_period: "Mar/2021 – Mar/2022", edu4_title: "Licenciatura en Computación",
+      edu5_period: "Ene/2020 – May/2021", edu5_title: "Posgrado en Derecho Electrónico",
+      edu6_title: "Tecnólogo en Análisis y Desarrollo de Sistemas", edu7_title: "Técnico en Informática para Internet",
+      edu8_period: "Dic/2012 – Ene/2016", edu8_title: "Licenciatura en Administración",
+      competencias_eyebrow: "Competencias", competencias_title: "Competencias, certificaciones e idiomas",
+      skills_h3: "Principales competencias", certs_h3: "Certificaciones", langs_h3: "Idiomas",
+      chip1: "Estrategia de productos", chip8: "Gestión de backlog y roadmap",
+      cert2: "Scrum Escalado: LeSS Framework", cert3: "Comunicación y Oratoria", cert4: "Certificado de Autoridad: JavaScript", cert6: "Idioma Inglés",
+      lang1_name: "Portugués", lang1_level: "Nativo", lang2_name: "Inglés", lang3_name: "Español", lang4_name: "Italiano",
+      pesquisa_eyebrow: "Investigación y comunidad", pesquisa_title: "Investigación, publicaciones y voluntariado",
+      pesquisa_desc: "Donde la práctica de producto y proyecto se encuentra con el sustento científico y la comunidad.",
+      tag_dissertacao: "Disertación", tag_artigo: "Artículo", tag_jogo: "Juego serio", tag_voluntariado: "Voluntariado", tag_comunidade: "Comunidad",
+      card1_h3: "Evaluación empírica de IA en gerencia de proyectos",
+      card1_desc: "Disertación de maestría en el PPGES/Unipampa sobre el uso de herramientas de IA generativa y agentiva en apoyo a la gerencia de proyectos de software, con la guía GAFIA-GP como artefacto central.",
+      card1_meta: "Dirección: Prof. Dr. Maicon Bernardino",
+      card2_h3: "Taxonomía TAB-PMBOK7",
+      card2_desc: "Artículo sobre la percepción de la 7ª edición del PMBOK® Guide entre profesionales brasileños, proponiendo la taxonomía TAB-PMBOK7, con dataset publicado en Zenodo.",
+      card2_meta: "Enviado a la revista CSUR",
+      card3_desc: "Juego serio 2D sobre burnout y gerencia de proyectos de software, fruto de la investigación de maestría, aceptado en SE4Games 2026, workshop de CBSoft.",
+      card4_desc: "Voluntaria en el capítulo gaúcho del Project Management Institute, liderando iniciativas orientadas a la profesionalización de la gestión de proyectos y productos y al desarrollo de la comunidad.",
+      card4_meta: "Actuación continua",
+      card5_h3: "5 mil seguidores en LinkedIn",
+      card5_desc: "Comunidad construida con publicaciones semanales sobre gestión de proyectos, carrera y tecnología, incluyendo la serie Kickstart Monday.",
+      card5_meta: "Hito alcanzado en 2026",
+      mentoria_eyebrow: "Servicio", mentoria_title: "Mentoría de carrera en tecnología",
+      mentoria_h3: "Construida caso a caso, a partir de adónde quieres llegar",
+      mentoria_p: "Atiendo a personas que están entrando al mercado de tecnología, migrando de área o buscando perfeccionarse, desde el desarrollo hasta la gestión de proyectos de TI. Cada sesión se graba y, al final, recibes un análisis completo con estrategias para alcanzar tu objetivo.",
+      mentoria_cta: "Hablar sobre mentoría →", mentoria_slots_label: "Horarios disponibles",
+      mentoria_slot1: "Martes y jueves · 18h a 20h", mentoria_slot2: "Sábados · 13h a 15h", mentoria_slot3: "Cupos limitados a 6 personas por semana",
+      footer_location: "Inaiara Soares dos Santos Seibel — Santa Cruz do Sul, RS, Brasil",
+      meta_title: "Inaiara Seibel — Gerente de Proyectos de Software, Productos Digitales e IA",
+      meta_description: "Portafolio de Inaiara Seibel: gerente de proyectos de desarrollo de software, productos digitales e IA. PMP®, Product Owner Sénior, profesora e investigadora en Ingeniería de Software."
+    },
+    it: {
+      brand_tagline: "portfolio professionale",
+      nav_sobre: "Chi sono", nav_experiencia: "Esperienza", nav_projetos: "Progetti", nav_formacao: "Formazione",
+      nav_competencias: "Competenze", nav_pesquisa: "Ricerca", nav_mentoria: "Mentoring", nav_contato: "Contatto",
+      hero_eyebrow: "Portfolio professionale",
+      hero_headline_pre: "Gestione di progetti e prodotti software guidata da",
+      hero_headline_accent: "strategia, dati e IA",
+      hero_sub: "Sono Inaiara Seibel, PMP®, con una solida formazione in Ingegneria del Software ed esperienza end-to-end in prodotti e progetti digitali complessi — dalla discovery al mantenimento, sempre con focus sul valore di business e sull'efficienza operativa.",
+      hero_tag1: "Project Manager IT", hero_tag2: "Product Owner Senior", hero_tag4: "IA Applicata ai Progetti", hero_tag5: "Ingegneria del Software",
+      fact1_label: "anni in progetti e prodotti IT", fact2_label: "certificazione valida fino al 2029", fact3_label: "Ingegneria del Software · Unipampa",
+      fact4_num: "5 mila+", fact4_label: "persone nella community di LinkedIn",
+      sobre_eyebrow: "Chi sono", sobre_title: "Collegamento strategico tra business, tecnologia e persone",
+      sobre_p1: "Sono una Product Owner con una solida formazione in Ingegneria del Software, che lavora sulla progettazione, evoluzione e sostenibilità di prodotti digitali complessi, con focus su valore di business, esperienza utente ed efficienza operativa. Il mio lavoro combina visione tecnica, analitica e strategica, il che mi permette di muovermi con sicurezza tra business e tecnologia.",
+      sobre_p2: "Lavoro end-to-end lungo tutto il ciclo di vita del prodotto: guido la discovery continua, la definizione e priorizzazione del backlog, la pianificazione e il monitoraggio della roadmap, il raffinamento dei requisiti e il supporto all'evoluzione e migrazione dei sistemi. Ho esperienza in diversi contesti — prodotti SaaS, piattaforme di self-service e sistemi aziendali — sempre guidata da dati, ipotesi e metriche, applicando metodologie agili, pratiche di product discovery e una forte collaborazione con team multidisciplinari.",
+      sobre_p3: "Nel corso della mia carriera, ho agito come collegamento strategico tra stakeholder, team di ingegneria e utenti finali, contribuendo a uno scope e una priorizzazione più chiari, minori rischi e rework, decisioni più informate e consegne sostenibili e scalabili. Sono un'Analista di Sistemi, laureata in Informatica (indirizzo didattico), con un MBA in Ingegneria del Software e un MBA in Project Management e Metodi Agili, e sto attualmente frequentando un Master in Ingegneria del Software — il che rafforza la mia pratica con pensiero critico, basi scientifiche e mentalità di miglioramento continuo.",
+      sobre_p4: "Sono anche volontaria presso il PMI-RS, dove guido iniziative volte alla professionalizzazione della gestione di progetti e prodotti. Credo nell'impatto della tecnologia quando è guidata da una visione di prodotto chiara e da una forte collaborazione tra persone, processi e strategia.",
+      experiencia_eyebrow: "Percorso professionale", experiencia_title: "Esperienza",
+      experiencia_desc: "Dal primo contatto con i sistemi informativi alla gestione end-to-end di progetti e prodotti software.",
+      exp1_tag: "Prodotto", exp1_period: "Dicembre 2024 — attuale · Santa Cruz do Sul, Brasile", exp1_title: "Product Owner Senior",
+      exp1_desc: "Responsabile della soluzione di totem self-service per grandi clienti come AEGEA, SEPLAG e SANEPAR, agendo come collegamento strategico tra business e sviluppo. Guido la gestione e priorizzazione del backlog, il raffinamento dei requisiti con team multidisciplinari, la pianificazione e il monitoraggio della roadmap e il supporto ai processi di migrazione ed evoluzione dei sistemi, sempre orientata alla consegna continua di valore.",
+      exp2_tag: "Insegnamento", exp2_period: "Luglio — dicembre 2025 · Santa Cruz do Sul, Brasile", exp2_title: "Docente",
+      exp2_desc: "Docente del corso di Analisi e Progettazione dei Sistemi nell'ambito del corso tecnico in Informatica.",
+      exp3_tag: "Insegnamento", exp3_period: "Marzo 2023 — dicembre 2024", exp3_title: "Docente",
+      exp3_desc: "Ho insegnato nei corsi tecnici integrati di Informatica e Refrigerazione (Informatica Applicata, Web Design, Design Grafico e Sicurezza delle Informazioni) e nel corso di laurea in Analisi e Sviluppo dei Sistemi, nella materia di Gestione dei Progetti di Sviluppo Software.",
+      exp4_tag: "Gestione", exp4_period: "Giugno 2023 — novembre 2024 · Brasile", exp4_title: "Project Manager IT Senior",
+      exp4_desc: "Responsabile del Project Management Office (PMO), incaricata del coordinamento dei team di sviluppo prodotto e delle operazioni di supporto, strutturando processi e governance dei progetti strategici. Ho guidato team multifunzionali, definito metodologie e best practice di gestione, monitorato indicatori di performance e lavorato sulla mitigazione dei rischi lungo tutto il ciclo di vita dei progetti, con focus su prevedibilità, efficienza operativa e consegna costante di valore.",
+      exp5_tag: "Insegnamento", exp5_period: "Gennaio 2023 — gennaio 2024 · Santa Cruz do Sul, Brasile", exp5_title: "Docente",
+      exp5_desc: "Responsabile dei corsi di Programmazione Web I, Programmazione Web II e Analisi e Progettazione dei Sistemi nel corso tecnico in Informatica, avvicinando teoria e pratica con esempi e progetti applicati.",
+      exp6_tag: "Gestione agile", exp6_period: "Novembre 2022 — luglio 2023 · Uberlândia, Brasile", exp6_title: "Project Analyst (Scrum Master)",
+      exp6_desc: "In outsourcing per Stefanini, ho lavorato come Scrum Master di due team di sviluppo simultanei in un progetto del gruppo Stellantis per le app delle carte dei marchi JEEP e RAM, con integrazione ai circuiti di pagamento (Mastercard), conformità PCI-DSS, adeguamento alla LGPD e forte aderenza alle regole di business. Ho negoziato e allineato il backlog con il Product Owner, traducendo priorità di business ed esigenze di compliance in elementi chiari per i team, il che ha ridotto il rework e mantenuto la roadmap coerente tra gli squad.",
+      exp7_tag: "Prodotto", exp7_period: "Giugno 2021 — ottobre 2022 · Ibrido", exp7_title: "Business Analyst",
+      exp7_desc: "Ho lavorato come Analista di Sistemi, Business Analyst e Project Manager, fornendo consulenza ad aziende come Beira Rio Calçados, HIGRA e FCC, oltre ai prodotti interni PayOS e PaperOn. Ho lavorato con Node.js, React, React Native, TypeScript, SQL e PHP, su architetture cloud (AWS e Azure) e database relazionali e non relazionali, incluso un sistema web e mobile IoT per HIGRA con trasmissione dati via protocollo MQTT. Nello stesso periodo (feb.–ago. 2022), ho anche lavorato come Docente di Tecnologia in azienda, condividendo queste competenze tecniche con studenti e professionisti.",
+      exp8_tag: "Sistemi", exp8_period: "Gennaio — aprile 2021 · Santa Cruz do Sul, Brasile", exp8_title: "Analista di Sistemi IT Junior",
+      exp8_desc: "La mia prima posizione stabile nel settore tecnologico: supporto e manutenzione dei sistemi interni, analisi delle richieste e risoluzione degli incidenti, contribuendo alla continuità delle operazioni IT.",
+      exp9_tag: "Sistemi", exp9_period: "Maggio — agosto 2018 · Candiota, Brasile", exp9_title: "Analista e Sviluppatrice di Sistemi",
+      exp9_desc: "Manutenzione e aggiornamento del sito istituzionale, inclusi i dati dei sensori mostrati in tempo reale, garantendo disponibilità, affidabilità e trasparenza delle informazioni operative pubblicate.",
+      early_toggle_closed: "Vedi il percorso iniziale (2009–2023) ↓", early_toggle_open: "Nascondi il percorso iniziale (2009–2023) ↑",
+      early1_role: "Operatrice Audiovisiva", early2_role: "Assistente Amministrativa", early3_role: "Supervisore Commerciale", early4_role: "Responsabile di Filiale",
+      early5_role: "Assistente Amministrativo", early6_role: "Tecnico dei Sistemi Informatici", early7_role: "Assistente Contabile", early8_role: "Addetta alla Vendita | Apprendista",
+      projetos_eyebrow: "Progetti e impatto", projetos_title: "Progetti per azienda",
+      projetos_desc: "Una selezione dei progetti a cui ho lavorato direttamente, dal più recente al più datato, con l'impatto generato da ciascuno.",
+      imply_role: "Product Owner Senior · dic/2024–attuale", psbr_role: "Project Manager IT Senior (PMO) · 2023–2024",
+      projetas_role: "Project Analyst (Scrum Master) · 2022–2023 · Uberlândia, Brasile", paipe_role: "Business Analyst · 2021–2022",
+      premium_role: "Analista di Sistemi IT Junior · 2021", eletro_role: "Analista e Sviluppatrice di Sistemi · 2018",
+      impact_label: "Impatto", role_po_backlog: "Ruolo: Product Owner Senior — backlog, roadmap e requisiti", role_po_internal: "Ruolo: Product Owner Senior (prodotto interno)",
+      role_ba_pm: "Ruolo: Business Analyst e Project Manager",
+      p_sanepar_h4: "SANEPAR — totem self-service",
+      p_sanepar_desc: "Guido lo sviluppo della soluzione di totem self-service per SANEPAR, l'azienda di servizi idrici dello stato del Paraná, agendo come collegamento strategico tra le esigenze di business del cliente e il team di sviluppo.",
+      p_sanepar_impact: "SANEPAR fornisce servizi idrici e fognari a 345 comuni del Paraná, con il 100% della popolazione urbana rifornita di acqua trattata. Il totem che contribuisco a far evolvere è uno dei canali di assistenza di questa operazione su scala statale.",
+      p_sabesp_h4: "SABESP — totem self-service",
+      p_sabesp_desc: "Guido lo sviluppo della soluzione di totem self-service per SABESP, l'azienda di servizi idrici dello stato di San Paolo, agendo come collegamento strategico tra le esigenze di business del cliente e il team di sviluppo.",
+      p_sabesp_impact: "SABESP rifornisce oltre 30 milioni di persone in 376 comuni dello stato di San Paolo, risultando una delle più grandi aziende di servizi idrici al mondo per numero di persone servite. Il totem è uno dei punti di contatto di questa base clienti con l'azienda.",
+      p_celesc_h4: "CELESC — totem self-service",
+      p_celesc_desc: "Guido lo sviluppo della soluzione di totem self-service per CELESC, il distributore di energia elettrica di Santa Catarina, agendo come collegamento strategico tra le esigenze di business del cliente e il team di sviluppo.",
+      p_celesc_impact: "CELESC serve oltre 3,3 milioni di utenze in 285 comuni tra Santa Catarina e Paraná, il che conferisce al totem self-service un ruolo rilevante nella capillarità del servizio al consumatore finale.",
+      p_aguaspi_h4: "AEGEA Águas do Piauí — totem self-service",
+      p_aguaspi_desc: "Guido lo sviluppo della soluzione di totem self-service per Águas do Piauí, concessionaria del gruppo AEGEA responsabile dei servizi idrici nello stato, agendo come collegamento strategico tra le esigenze di business del cliente e il team di sviluppo.",
+      p_aguaspi_impact: "Águas do Piauí serve oltre 2,3 milioni di persone in 221 comuni dello stato del Piauí, nell'ambito di una concessione in continua espansione. Il totem si aggiunge ai canali digitali (app e centrale 24h) che sostengono questo servizio su larga scala.",
+      p_aguaspa_h4: "AEGEA Águas do Pará — totem self-service",
+      p_aguaspa_desc: "Guido lo sviluppo della soluzione di totem self-service per Águas do Pará, concessionaria del gruppo AEGEA responsabile dei servizi idrici nello stato, agendo come collegamento strategico tra le esigenze di business del cliente e il team di sviluppo.",
+      p_aguaspa_impact: "Águas do Pará serve già oltre 5,3 milioni di persone in 119 comuni dello stato del Pará, inclusa Belém, città che ospita la COP30, nell'ambito di un contratto che prevede l'universalizzazione dei servizi idrici nello stato entro il 2033. Il totem fa parte della struttura di assistenza di questa operazione in piena espansione.",
+      p_seplag_h4: "SEPLAG MG — totem self-service",
+      p_seplag_desc: "Guido lo sviluppo della soluzione di totem self-service per SEPLAG MG, la Segreteria di Stato per la Pianificazione e la Gestione di Minas Gerais, agendo come collegamento strategico tra le esigenze di business del cliente e il team di sviluppo.",
+      p_seplag_impact: "SEPLAG MG coordina una rete statale di Unità di Assistenza Integrata (UAI) con terminali self-service distribuiti in tutte le regioni di Minas Gerais, ampliando l'autonomia della popolazione nell'accesso ai servizi pubblici senza dover ricorrere all'assistenza in presenza.",
+      p_ecommerce_h4: "E-commerce integrato — vendita di biglietti via self-service",
+      p_ecommerce_desc: "Sono Product Owner del prodotto interno di e-commerce integrato nel totem, responsabile della vendita di biglietti direttamente tramite self-service.",
+      p_ecommerce_impact: "Ha dato al cliente finale un canale di acquisto autonomo, disponibile al di fuori dell'orario di assistenza in presenza, riducendo le code e la dipendenza da un addetto per la vendita dei biglietti.",
+      p_bowling_h4: "Bowling — vendita biglietti e apertura pista",
+      p_bowling_desc: "Sono Product Owner del prodotto Bowling, un totem self-service che permette al cliente di acquistare i biglietti e aprire la propria pista da bowling senza l'intervento di un addetto.",
+      p_bowling_impact: "Ha automatizzato fasi dell'assistenza in presenza nei bowling, velocizzando l'inizio del gioco per il cliente finale e riducendo la necessità di addetti dedicati a questo compito.",
+      p_psbr_h4: "PMO e gestione progetti per un gruppo funerario di 5 aziende", p_psbr_role: "Ruolo: Responsabile PMO e Project Manager",
+      p_psbr_desc: "Ho seguito un gruppo aziendale del settore funerario composto da cinque aziende — Museu Haas, Funerária Haas (azienda centenaria del settore), Neuhaus Crematório e Capelas, Plano Boa Vida e Crematório Pet — occupandomi della gestione dell'ERP del gruppo e dei siti istituzionali di Plano Boa Vida e Crematório Pet, agendo come Responsabile PMO e Project Manager.",
+      p_psbr_impact: "Ha centralizzato la governance di progetti e sistemi di un gruppo con cinque aziende distinte sotto un unico fronte PMO, garantendo coerenza di processi, tempistiche e budget tra le unità e sostenendo l'operatività digitale (ERP e siti) che supporta l'assistenza in un settore dove fiducia e continuità sono essenziali per le famiglie in momenti delicati.",
+      p_stellantis_h4: "App delle carte JEEP e RAM — gruppo Stellantis", p_stellantis_role: "Ruolo: Scrum Master di due team simultanei, in outsourcing tramite Stefanini",
+      p_stellantis_impact: "Ha ridotto il rework e mantenuto la roadmap delle due app coerente tra gli squad, contribuendo a stabilizzare la cadenza degli sprint in un ambiente multi-stakeholder (Stefanini, Stellantis e team interni) e rafforzando la fiducia del cliente nella consegna continua di un prodotto finanziario pionieristico nel mercato automobilistico brasiliano.",
+      p_beirario_h4: "Gestione documentale per atelier in outsourcing — Beira Rio Calçados",
+      p_beirario_desc: "Ho raccolto i requisiti e guidato lo sviluppo di un'applicazione affinché gli atelier in outsourcing incaricati da Beira Rio Calçados — una delle più grandi aziende calzaturiere al mondo, con oltre 9.000 dipendenti diretti e prodotti in più di 90 paesi — potessero centralizzare il controllo della propria documentazione legale, dei permessi e degli obblighi di lavoro.",
+      p_beirario_impact: "Ha dato a Beira Rio Calçados visibilità e controllo sulla conformità documentale dell'intera rete di atelier in outsourcing — parte di una catena produttiva che oggi conta centinaia di fornitori di servizi distribuiti nello stato del Rio Grande do Sul — riducendo il rischio giuslavoristico e normativo dell'operazione e dando agli stessi atelier l'autonomia per mantenere aggiornata la documentazione.",
+      p_higra_h4: "Monitoraggio IoT di turbogeneratori — HIGRA",
+      p_higra_desc: "Ho partecipato allo sviluppo di un sito web e di un'app mobile per il monitoraggio in tempo reale dei sensori installati sui turbogeneratori HIGRA, punto di riferimento nazionale per pompe e turbogeneratori anfibi, con apparecchiature operative in tutto il Brasile e anche su mercati internazionali, con trasmissione dati via protocollo MQTT.",
+      p_higra_impact: "Ha dato a HIGRA visibilità remota e in tempo reale su una flotta che oggi conta migliaia di unità installate in tutto il paese, supportando le decisioni di manutenzione preventiva e riducendo la necessità di spostamenti per l'ispezione in presenza.",
+      p_fcc_h4: "Fattibilità di integrazione con Salesforce — FCC", p_fcc_role: "Ruolo: Business Analyst",
+      p_fcc_desc: "Ho analizzato la fattibilità dell'integrazione con Salesforce per lo sviluppo di un nuovo sistema interno di logistica per FCC, industria di polimeri, mappando i processi e i requisiti tecnici del progetto.",
+      p_fcc_impact: "Ho consegnato una valutazione tecnica che ha guidato la decisione di FCC su come strutturare il suo futuro sistema di logistica integrato con Salesforce, anticipando i rischi prima dell'inizio dello sviluppo.",
+      p_payos_h4: "PayOS — prodotto interno di pagamenti", p_payos_role: "Ruolo: sviluppo con il team, dall'avvio alla consegna",
+      p_payos_desc: "Ho lavorato dall'inizio alla fine del ciclo di sviluppo di PayOS, prodotto interno di Paipe, partecipando alla concezione, alla raccolta dei requisiti e al monitoraggio fino al lancio.",
+      p_payos_impact: "Ha portato un prodotto interno dall'idea al lancio in modo end-to-end, consolidando la mia esperienza sull'intero ciclo di vita di un prodotto SaaS.",
+      p_paperon_h4: "PaperOn — prodotto interno", p_paperon_role: "Ruolo: partecipazione alla fase iniziale di sviluppo",
+      p_paperon_desc: "Ho fatto parte del team responsabile della concezione e delle prime fasi di sviluppo di PaperOn, prodotto interno di Paipe.",
+      p_paperon_impact: "Ho contribuito alle fondamenta del prodotto nella fase più critica di definizione dello scope e dei requisiti, quando le decisioni pesano di più sul risultato finale.",
+      p_letsdev_h4: "Lets Dev — formazione interna dei talenti", p_letsdev_role: "Ruolo: Coordinatrice e docente",
+      p_letsdev_desc: "Ho coordinato e insegnato in Lets Dev, programma interno di Paipe dedicato alla formazione di nuovi talenti in ambito tecnologico, coprendo Node.js, React, React Native, TypeScript e cloud computing.",
+      p_letsdev_impact: "Ha rafforzato la pipeline di talenti tecnici dell'azienda, formando professionisti internamente e riducendo la dipendenza da assunzioni esterne per ruoli tecnici.",
+      p_premium_h4: "Raccolta requisiti per la sostituzione dell'ERP", p_premium_role: "Ruolo: assunta per raccogliere i requisiti e modellare il nuovo sistema",
+      p_premium_desc: "Sono stata assunta specificamente per raccogliere i requisiti e modellare un nuovo ERP che avrebbe sostituito il sistema utilizzato fino ad allora dall'azienda. Il progetto di sostituzione è stato infine interrotto, e sono passata al supporto dell'ERP legacy.",
+      p_premium_impact: "Anche con l'interruzione del progetto, il lavoro di raccolta e modellazione ha lasciato una base di requisiti documentata per una futura modernizzazione, e il passaggio al supporto dell'ERP legacy ha garantito la continuità delle operazioni IT dell'azienda senza interruzioni.",
+      p_eletro_h4: "Monitoraggio in tempo reale della centrale termoelettrica", p_eletro_role: "Ruolo: manutenzione e aggiornamento del sito istituzionale",
+      p_eletro_desc: "Mi occupavo del sito dove venivano aggiornati in tempo reale i dati dei sensori della centrale termoelettrica di Candiota (UTE Candiota III), garantendo che le informazioni tecniche mostrate pubblicamente fossero sempre corrette e disponibili.",
+      p_eletro_impact: "La centrale a cui si riferivano quei dati aveva una capacità installata di 350 MW — circa il 9% dell'intera domanda energetica del Rio Grande do Sul in quel periodo. Mantenere questi dati affidabili e aggiornati sosteneva la trasparenza delle informazioni operative di un impianto dal peso reale nel mix energetico dello stato.",
+      formacao_eyebrow: "Formazione accademica", formacao_title: "Formazione",
+      edu1_period: "Gen/2025 – Dic/2026 · in corso", edu1_title: "Master in Ingegneria del Software",
+      edu2_period: "Set/2024 – Ott/2025", edu2_title: "MBA in Project Management e Metodologie Agili",
+      edu3_period: "Mar/2023 – Ago/2024", edu3_title: "MBA in Ingegneria del Software",
+      edu4_period: "Mar/2021 – Mar/2022", edu4_title: "Laurea in Informatica (indirizzo didattico)",
+      edu5_period: "Gen/2020 – Mag/2021", edu5_title: "Master post-laurea in Diritto Elettronico",
+      edu6_title: "Laurea triennale in Analisi e Sviluppo dei Sistemi", edu7_title: "Diploma tecnico in Informatica per Internet",
+      edu8_period: "Dic/2012 – Gen/2016", edu8_title: "Laurea in Economia Aziendale",
+      competencias_eyebrow: "Competenze", competencias_title: "Competenze, certificazioni e lingue",
+      skills_h3: "Competenze principali", certs_h3: "Certificazioni", langs_h3: "Lingue",
+      chip1: "Strategia di prodotto", chip8: "Gestione di backlog e roadmap",
+      cert2: "Scrum Scalato: LeSS Framework", cert3: "Comunicazione e Public Speaking", cert4: "Certificato di Competenza: JavaScript", cert6: "Lingua Inglese",
+      lang1_name: "Portoghese", lang1_level: "Madrelingua", lang2_name: "Inglese", lang3_name: "Spagnolo", lang4_name: "Italiano",
+      pesquisa_eyebrow: "Ricerca e community", pesquisa_title: "Ricerca, pubblicazioni e volontariato",
+      pesquisa_desc: "Dove la pratica di prodotto e progetto incontra il rigore scientifico e la community.",
+      tag_dissertacao: "Tesi", tag_artigo: "Articolo", tag_jogo: "Serious game", tag_voluntariado: "Volontariato", tag_comunidade: "Community",
+      card1_h3: "Valutazione empirica dell'IA nella gestione dei progetti",
+      card1_desc: "Tesi di master presso il PPGES/Unipampa sull'uso di strumenti di IA generativa e agentiva a supporto della gestione dei progetti software, con la guida GAFIA-GP come artefatto centrale.",
+      card1_meta: "Relatore: Prof. Dr. Maicon Bernardino",
+      card2_h3: "Tassonomia TAB-PMBOK7",
+      card2_desc: "Articolo sulla percezione della 7ª edizione della PMBOK® Guide tra i professionisti brasiliani, che propone la tassonomia TAB-PMBOK7, con dataset pubblicato su Zenodo.",
+      card2_meta: "Sottomesso alla rivista CSUR",
+      card3_desc: "Serious game 2D sul burnout e sulla gestione dei progetti software, frutto della ricerca di master, accettato al SE4Games 2026, workshop del CBSoft.",
+      card4_desc: "Volontaria presso il capitolo del Rio Grande do Sul del Project Management Institute, guidando iniziative volte alla professionalizzazione della gestione di progetti e prodotti e allo sviluppo della community.",
+      card4_meta: "Attività continuativa",
+      card5_h3: "5 mila follower su LinkedIn",
+      card5_desc: "Community costruita con post settimanali su gestione dei progetti, carriera e tecnologia, inclusa la serie Kickstart Monday.",
+      card5_meta: "Traguardo raggiunto nel 2026",
+      mentoria_eyebrow: "Servizio", mentoria_title: "Mentoring di carriera in tecnologia",
+      mentoria_h3: "Costruito caso per caso, a partire da dove vuoi arrivare",
+      mentoria_p: "Seguo persone che entrano nel settore tecnologico, cambiano ambito o vogliono specializzarsi, dallo sviluppo alla gestione dei progetti IT. Ogni sessione viene registrata e, alla fine, ricevi un'analisi completa con strategie per raggiungere il tuo obiettivo.",
+      mentoria_cta: "Parliamo di mentoring →", mentoria_slots_label: "Orari disponibili",
+      mentoria_slot1: "Martedì e giovedì · 18:00–20:00", mentoria_slot2: "Sabato · 13:00–15:00", mentoria_slot3: "Posti limitati a 6 persone a settimana",
+      footer_location: "Inaiara Soares dos Santos Seibel — Santa Cruz do Sul, RS, Brasile",
+      meta_title: "Inaiara Seibel — Project Manager Software, Prodotti Digitali e IA",
+      meta_description: "Portfolio di Inaiara Seibel: project manager per lo sviluppo software, prodotti digitali e IA. PMP®, Product Owner Senior, docente e ricercatrice in Ingegneria del Software."
+    }
+  };
+
+  const htmlLangMap = { pt: 'pt-BR', en: 'en', es: 'es', it: 'it' };
+  let currentLang = 'pt';
+
+  function updateEarlyToggleText(){
+    const dict = translations[currentLang] || translations.pt;
+    earlyToggle.textContent = earlyOpen ? dict.early_toggle_open : dict.early_toggle_closed;
+  }
+
+  function applyLanguage(lang){
+    if (!translations[lang]) lang = 'pt';
+    currentLang = lang;
+    const dict = translations[lang];
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if (dict[key] !== undefined){ el.textContent = dict[key]; }
+    });
+    updateEarlyToggleText();
+    document.documentElement.setAttribute('lang', htmlLangMap[lang] || 'pt-BR');
+    if (dict.meta_title) document.title = dict.meta_title;
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc && dict.meta_description) metaDesc.setAttribute('content', dict.meta_description);
+    document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('is-active', b.dataset.lang === lang));
+    try{ localStorage.setItem('portfolio-lang', lang); }catch(e){}
+  }
+
+  document.querySelectorAll('.lang-btn').forEach(b => {
+    b.addEventListener('click', () => applyLanguage(b.dataset.lang));
+  });
+
+  let initialLang = 'pt';
+  try{ initialLang = localStorage.getItem('portfolio-lang') || 'pt'; }catch(e){}
+  applyLanguage(initialLang);
 </script>
 
 </body>
