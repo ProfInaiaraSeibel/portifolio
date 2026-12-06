@@ -3,33 +3,36 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Inaiara Seibel — Gerente de Projetos de Software, Produtos Digitais & IA</title>
-<meta name="description" content="Portfólio de Inaiara Seibel: gerente de projetos de desenvolvimento de software, produtos digitais e IA. PMP®, Product Owner Sênior, professora e pesquisadora em Engenharia de Software.">
+<title>Inaiara Seibel — Gerente de Projetos PMP® | Governança, IA & Qualidade</title>
+<meta name="description" content="Portfólio de Inaiara Seibel: gerente de projetos PMP®, especialista em governança, IA e qualidade (ISO 9001, 27001, 27002) em times de desenvolvimento de software. Product Owner Sênior, professora e pesquisadora em Engenharia de Software.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg: #FAF9FC;
-    --bg-2: #F2EDFA;
-    --surface: #FFFFFF;
-    --ink: #221C31;
-    --ink-soft: #5F5876;
-    --ink-faint: #8B84A0;
-    --purple: #6C4FD6;
-    --purple-deep: #4E36A8;
+    --bg: #17102B;
+    --bg-2: #1F1640;
+    --surface: #241845;
+    --ink: #FAF8FF;
+    --ink-soft: rgba(250,248,255,0.76);
+    --ink-faint: rgba(250,248,255,0.52);
+    --purple: #7C3AED;
+    --purple-deep: #5B21B6;
+    --navy-deep: #120B22;
+    --navy-deep-2: #241845;
     --lilac: #B9A6F2;
-    --lilac-bg: #EEE8FC;
-    --lilac-bg-2: #E4DAFA;
-    --line: #E3DDF2;
-    --line-strong: #D2C7EE;
-    --tag-gestao: #4E36A8;
-    --tag-produto: #6C4FD6;
-    --tag-docencia: #9B4FBE;
-    --tag-pesquisa: #3E6FB0;
+    --accent: #C9B8FF;
+    --lilac-bg: rgba(124,58,237,0.18);
+    --lilac-bg-2: rgba(124,58,237,0.3);
+    --line: rgba(255,255,255,0.12);
+    --line-strong: rgba(255,255,255,0.22);
+    --tag-gestao: #F97316;
+    --tag-produto: #7C3AED;
+    --tag-docencia: #14B8A6;
+    --tag-pesquisa: #DB2777;
     --radius: 4px;
     --display: "Space Grotesk", sans-serif;
-    --body: "Source Serif 4", Georgia, serif;
+    --body: "Space Grotesk", sans-serif;
     --mono: "IBM Plex Mono", monospace;
   }
 
@@ -47,16 +50,22 @@
     font-family:var(--body);
     line-height:1.6;
     -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
   }
 
   a{ color:inherit; }
   :focus-visible{ outline:2px solid var(--purple); outline-offset:3px; }
   .wrap{ max-width:1180px; margin:0 auto; padding:0 2cm; }
+
+  .hero-sub, .section-desc, .about-text p, .tl-item p, .project-card p.desc,
+  .impact-box p, .research-card p, .cta-panel p, .ebook-card p{
+    text-align:justify; text-justify:inter-word; hyphens:auto;
+  }
   img,svg{ display:block; max-width:100%; }
 
   header.topnav{
     position:sticky; top:0; z-index:50;
-    background:rgba(250,249,252,0.9);
+    background:rgba(18,11,34,0.88);
     backdrop-filter:blur(8px);
     border-bottom:1px solid var(--line);
   }
@@ -76,7 +85,7 @@
     padding:8px 12px; border-radius:var(--radius);
     transition:background 0.15s ease, color 0.15s ease;
   }
-  nav.tabs a:hover{ background:var(--lilac-bg); color:var(--purple-deep); }
+  nav.tabs a:hover{ background:var(--lilac-bg); color:var(--lilac); }
 
   .nav-right{ display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
 
@@ -87,54 +96,59 @@
     padding:5px 10px; border-radius:16px; cursor:pointer;
     transition:background 0.15s ease, color 0.15s ease;
   }
-  .lang-btn:hover{ color:var(--purple-deep); }
+  .lang-btn:hover{ color:var(--lilac); }
   .lang-btn.is-active{ background:var(--purple); color:#fff; }
 
   main{ position:relative; z-index:1; }
-  .hero{ position:relative; padding:100px 0 56px; overflow:hidden; }
+  .hero{
+    position:relative; padding-top:100px; padding-bottom:56px; overflow:visible; color:#fff;
+    box-shadow:0 0 0 100vmax var(--navy-deep); clip-path:inset(0 -100vmax);
+  }
   .hero-node-art{
     position:absolute; top:-40px; right:-60px; width:520px; height:520px;
-    opacity:0.55; pointer-events:none; z-index:0;
+    opacity:0.7; pointer-events:none; z-index:0;
   }
   .hero-inner{ position:relative; z-index:1; max-width:760px; }
-  .eyebrow{
+  .hero .eyebrow{
     font-family:var(--mono); font-size:12.5px; letter-spacing:0.14em;
-    color:var(--purple); text-transform:uppercase; margin:0 0 22px;
+    color:var(--lilac); text-transform:uppercase; margin:0 0 22px;
   }
   h1.headline{
     font-family:var(--display); font-weight:700;
     font-size:clamp(2.2rem, 5vw, 3.4rem);
-    line-height:1.12; margin:0 0 22px; letter-spacing:-0.01em; color:var(--ink);
+    line-height:1.12; margin:0 0 22px; letter-spacing:-0.01em; color:#fff;
   }
   h1.headline .accent{
-    background:linear-gradient(90deg, var(--purple-deep), var(--purple) 60%, var(--lilac));
+    background:linear-gradient(90deg, var(--lilac), #fff 60%, var(--lilac));
     -webkit-background-clip:text; background-clip:text; color:transparent;
   }
   .hero-sub{
-    font-family:var(--body); font-size:1.12rem; color:var(--ink-soft);
+    font-family:var(--body); font-size:1.12rem; color:rgba(255,255,255,0.84);
     max-width:58ch; margin:0 0 34px;
   }
-  .hero-divider{ height:1px; background:var(--line-strong); margin:0 0 22px; max-width:640px; }
+  .hero-divider{ height:1px; background:rgba(255,255,255,0.18); margin:0 0 22px; max-width:640px; }
   .tag-line{
-    font-family:var(--mono); font-size:13px; color:var(--ink-soft);
+    font-family:var(--mono); font-size:13px; color:rgba(255,255,255,0.78);
     display:flex; flex-wrap:wrap; gap:0;
   }
-  .tag-line span:not(:last-child)::after{ content:"|"; margin-left:14px; margin-right:14px; color:var(--line-strong); }
+  .tag-line span:not(:last-child)::after{ content:"|"; margin-left:14px; margin-right:14px; color:rgba(255,255,255,0.3); }
 
   .facts{
     display:grid; grid-template-columns:repeat(4, 1fr); gap:1px;
-    background:var(--line); border:1px solid var(--line); border-radius:var(--radius);
+    background:rgba(255,255,255,0.14); border:1px solid rgba(255,255,255,0.14); border-radius:var(--radius);
     overflow:hidden; margin-top:48px;
   }
-  .fact{ background:var(--surface); padding:20px 22px; }
-  .fact .num{ font-family:var(--display); font-weight:700; font-size:1.5rem; color:var(--purple-deep); }
-  .fact .label{ font-family:var(--mono); font-size:11px; color:var(--ink-faint); letter-spacing:0.03em; margin-top:4px; }
+  .fact{ background:rgba(255,255,255,0.06); padding:20px 22px; }
+  .fact .num{ font-family:var(--display); font-weight:700; font-size:1.5rem; color:#fff; }
+  .fact .label{ font-family:var(--mono); font-size:11px; color:rgba(255,255,255,0.6); letter-spacing:0.03em; margin-top:4px; }
 
-  .section{ padding:64px 0; border-top:1px solid var(--line); }
+  .section{ padding-top:64px; padding-bottom:64px; border-top:1px solid var(--line); }
   .section-head{ margin-bottom:36px; max-width:640px; }
   .section-eyebrow{
-    font-family:var(--mono); font-size:12px; letter-spacing:0.12em;
-    color:var(--purple); text-transform:uppercase; margin:0 0 10px;
+    display:inline-block; font-family:var(--mono); font-weight:500; font-size:11px; letter-spacing:0.08em;
+    color:var(--accent); text-transform:uppercase; margin:0 0 14px;
+    background:var(--lilac-bg); border:1px solid var(--lilac-bg-2);
+    padding:5px 12px; border-radius:20px;
   }
   .section-title{
     font-family:var(--display); font-weight:600; font-size:clamp(1.5rem,3vw,2rem);
@@ -161,7 +175,7 @@
     box-shadow:0 0 0 2px var(--lilac);
   }
   .tl-period{
-    font-family:var(--mono); font-size:11.5px; color:var(--purple-deep);
+    font-family:var(--mono); font-size:11.5px; color:var(--accent);
     letter-spacing:0.03em; margin-bottom:6px; display:block;
   }
   .tl-item h3{
@@ -183,7 +197,7 @@
   .tl-tag.pesquisa{ background:var(--tag-pesquisa); }
 
   .early-toggle{
-    font-family:var(--mono); font-size:12.5px; color:var(--purple-deep);
+    font-family:var(--mono); font-size:12.5px; color:var(--accent);
     background:none; border:1px solid var(--line-strong); border-radius:var(--radius);
     padding:10px 16px; cursor:pointer; margin-top:8px;
     display:inline-flex; align-items:center; gap:8px;
@@ -223,7 +237,7 @@
     margin:0 0 6px; color:var(--ink);
   }
   .project-card .project-role{
-    font-family:var(--mono); font-size:11px; color:var(--purple-deep);
+    font-family:var(--mono); font-size:11px; color:var(--accent);
     margin-bottom:12px; display:block;
   }
   .project-card p.desc{ font-size:0.93rem; color:var(--ink-soft); margin:0 0 16px; }
@@ -233,13 +247,13 @@
   }
   .impact-box .impact-label{
     font-family:var(--mono); font-size:10px; letter-spacing:0.06em; text-transform:uppercase;
-    color:var(--purple-deep); display:block; margin-bottom:5px;
+    color:var(--accent); display:block; margin-bottom:5px;
   }
   .impact-box p{ font-size:0.9rem; color:var(--ink); margin:0; }
 
   .edu-grid{ display:grid; grid-template-columns:repeat(2, 1fr); gap:18px; }
   .edu-card{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:22px; }
-  .edu-card .period{ font-family:var(--mono); font-size:11px; color:var(--purple-deep); margin-bottom:8px; display:block; }
+  .edu-card .period{ font-family:var(--mono); font-size:11px; color:var(--accent); margin-bottom:8px; display:block; }
   .edu-card h3{ font-family:var(--display); font-size:1rem; font-weight:600; margin:0 0 4px; }
   .edu-card p{ font-size:0.92rem; color:var(--ink-soft); margin:0; }
 
@@ -251,7 +265,7 @@
   }
   .chip-row{ display:flex; flex-wrap:wrap; gap:8px; }
   .chip{
-    font-family:var(--mono); font-size:12px; color:var(--purple-deep);
+    font-family:var(--mono); font-size:12px; color:var(--accent);
     background:var(--lilac-bg); border:1px solid var(--lilac-bg-2);
     padding:6px 12px; border-radius:20px;
   }
@@ -262,9 +276,22 @@
     display:flex; justify-content:space-between; gap:12px;
   }
   .cert-list li:last-child, .lang-list li:last-child{ border-bottom:none; }
-  .lang-list .level{ font-family:var(--mono); font-size:11px; color:var(--purple-deep); white-space:nowrap; }
+  .lang-list .level{ font-family:var(--mono); font-size:11px; color:var(--accent); white-space:nowrap; }
 
   .research-grid{ display:grid; grid-template-columns:repeat(3, 1fr); gap:18px; }
+
+  .ebook-grid{ display:grid; grid-template-columns:repeat(2, 1fr); gap:18px; }
+  .ebook-card{
+    background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+    padding:24px; display:flex; flex-direction:column; gap:14px;
+  }
+  .ebook-card h4{ font-family:var(--display); font-size:1.08rem; font-weight:600; margin:0; color:var(--ink); }
+  .ebook-card p{ font-size:0.94rem; color:var(--ink-soft); margin:0; flex-grow:1; }
+  .ebook-cta{
+    align-self:flex-start; font-family:var(--mono); font-size:12px; color:var(--accent);
+    text-decoration:none; border-bottom:1px solid var(--accent); padding-bottom:2px;
+  }
+  .ebook-cta:hover{ color:var(--lilac); border-color:var(--lilac); }
   .research-card{
     background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
     padding:24px; display:flex; flex-direction:column; gap:10px;
@@ -275,7 +302,7 @@
   .research-card .meta{ font-family:var(--mono); font-size:11px; color:var(--ink-faint); }
 
   .cta-panel{
-    background:linear-gradient(135deg, var(--purple-deep), var(--purple));
+    background:linear-gradient(135deg, var(--navy-deep), var(--purple-deep) 55%, var(--purple));
     color:#fff; border-radius:var(--radius); padding:44px;
     display:grid; grid-template-columns:1.1fr 0.9fr; gap:36px; align-items:center;
   }
@@ -305,24 +332,25 @@
     color:var(--ink-soft); border-bottom:1px solid transparent;
     transition:color 0.15s ease, border-color 0.15s ease;
   }
-  .footer-links a:hover, .footer-contact a:hover{ color:var(--purple-deep); border-color:var(--purple-deep); }
+  .footer-links a:hover, .footer-contact a:hover{ color:var(--lilac); border-color:var(--lilac); }
   .footer-note{ font-family:var(--mono); font-size:11px; color:var(--ink-faint); }
 
   @media (max-width: 980px){
     .facts{ grid-template-columns:repeat(2,1fr); }
     .skills-grid{ grid-template-columns:1fr; gap:32px; }
     .research-grid{ grid-template-columns:1fr; }
+    .ebook-grid{ grid-template-columns:1fr; }
     .edu-grid{ grid-template-columns:1fr; }
     .project-cards{ grid-template-columns:1fr; }
     .cta-panel{ grid-template-columns:1fr; padding:30px; }
     .hero-node-art{ width:360px; height:360px; opacity:0.35; }
   }
   @media (max-width: 620px){
-    .wrap{ padding:0 18px; }
-    .topnav-inner{ padding:14px 18px; flex-direction:column; align-items:flex-start; gap:10px; }
-    .hero{ padding:56px 0 40px; }
+    .wrap{ padding:0 24px; }
+    .topnav-inner{ padding:14px 24px; flex-direction:column; align-items:flex-start; gap:10px; }
+    .hero{ padding-top:56px; padding-bottom:40px; }
     .facts{ grid-template-columns:1fr 1fr; }
-    .section{ padding:44px 0; }
+    .section{ padding-top:44px; padding-bottom:44px; }
     .timeline{ padding-left:22px; }
     .tl-item::before{ left:-27.5px; }
     .hero-node-art{ display:none; }
@@ -340,6 +368,7 @@
         <a href="#experiencia" data-i18n="nav_experiencia">Experiência</a>
         <a href="#projetos" data-i18n="nav_projetos">Projetos</a>
         <a href="#formacao" data-i18n="nav_formacao">Formação</a>
+        <a href="#trabalhos" data-i18n="nav_trabalhos">Trabalhos</a>
         <a href="#competencias" data-i18n="nav_competencias">Competências</a>
         <a href="#pesquisa" data-i18n="nav_pesquisa">Pesquisa</a>
         <a href="#mentoria" data-i18n="nav_mentoria">Mentoria</a>
@@ -371,7 +400,7 @@
         <line x1="440" y1="190" x2="370" y2="230"/>
         <line x1="370" y1="230" x2="410" y2="300"/>
       </g>
-      <g fill="#6C4FD6">
+      <g fill="#B9A6F2">
         <circle cx="420" cy="40" r="4"/>
         <circle cx="470" cy="110" r="3"/>
         <circle cx="360" cy="90" r="5"/>
@@ -386,22 +415,22 @@
 
     <div class="hero-inner">
       <p class="eyebrow" data-i18n="hero_eyebrow">Portfólio profissional</p>
-      <h1 class="headline"><span data-i18n="hero_headline_pre">Gestão de projetos e produtos de software guiados por</span> <span class="accent" data-i18n="hero_headline_accent">estratégia, dados e IA</span></h1>
-      <p class="hero-sub" data-i18n="hero_sub">Sou Inaiara Seibel, PMP®, com formação sólida em Engenharia de Software e experiência de ponta a ponta em produtos e projetos digitais complexos — do discovery à sustentação, sempre com foco em valor de negócio e eficiência operacional.</p>
+      <h1 class="headline"><span data-i18n="hero_headline_pre">Gestão de projetos e produtos digitais com</span> <span class="accent" data-i18n="hero_headline_accent">governança, IA e qualidade</span></h1>
+      <p class="hero-sub" data-i18n="hero_sub">Sou Inaiara Seibel, PMP®, gerente de projetos e produtos digitais especializada em governança, implantação de IA e normas de qualidade (ISO 9001, ISO 27001 e ISO 27002) em times de desenvolvimento de software. Hoje atuo como Product Owner Sênior, aplicando essa visão de ponta a ponta — do discovery à sustentação — sempre orientada por entrega contínua de valor.</p>
       <div class="hero-divider"></div>
       <p class="tag-line">
-        <span data-i18n="hero_tag1">Gerente de Projetos de TI</span>
-        <span data-i18n="hero_tag2">Product Owner Sênior</span>
+        <span data-i18n="hero_tag1">Gerente de Projetos PMP®</span>
+        <span data-i18n="hero_tag2">Governança & IA</span>
         <span>PMP®</span>
-        <span data-i18n="hero_tag4">IA Aplicada a Projetos</span>
-        <span data-i18n="hero_tag5">Engenharia de Software</span>
+        <span data-i18n="hero_tag4">Spec-Driven Development</span>
+        <span data-i18n="hero_tag5">ISO 9001 · 27001 · 27002</span>
       </p>
 
       <div class="facts">
-        <div class="fact"><div class="num">7+</div><div class="label" data-i18n="fact1_label">anos em projetos e produtos de TI</div></div>
-        <div class="fact"><div class="num">PMP®</div><div class="label" data-i18n="fact2_label">certificação vigente até 2029</div></div>
+        <div class="fact"><div class="num">7+</div><div class="label" data-i18n="fact1_label">anos em gestão de projetos de TI</div></div>
+        <div class="fact"><div class="num">PMP®</div><div class="label" data-i18n="fact2_label">certificação PMP® vigente até 2029</div></div>
         <div class="fact"><div class="num">MSc</div><div class="label" data-i18n="fact3_label">Engenharia de Software · Unipampa</div></div>
-        <div class="fact"><div class="num" data-i18n="fact4_num">5 mil+</div><div class="label" data-i18n="fact4_label">pessoas na comunidade do LinkedIn</div></div>
+        <div class="fact"><div class="num" data-i18n="fact4_num">ISO</div><div class="label" data-i18n="fact4_label">9001 · 27001 · 27002 — governança e qualidade</div></div>
       </div>
     </div>
   </section>
@@ -409,13 +438,13 @@
   <section class="section wrap" id="sobre">
     <div class="section-head">
       <p class="section-eyebrow" data-i18n="sobre_eyebrow">Sobre</p>
-      <h2 class="section-title" data-i18n="sobre_title">Elo estratégico entre negócio, tecnologia e pessoas</h2>
+      <h2 class="section-title" data-i18n="sobre_title">Gerente de projetos com autoridade em governança, IA e qualidade</h2>
     </div>
     <div class="about-text">
-      <p data-i18n="sobre_p1">Sou Product Owner com sólida formação em Engenharia de Software, atuando no design, evolução e sustentabilidade de produtos digitais complexos, com foco em valor de negócio, experiência do usuário e eficiência operacional. Meu trabalho combina visão técnica, analítica e estratégica, o que me permite transitar com segurança entre negócio e tecnologia.</p>
-      <p data-i18n="sobre_p2">Atuo de ponta a ponta no ciclo de vida do produto: lidero discovery contínuo, definição e priorização de backlog, planejamento e acompanhamento de roadmap, refinamento de requisitos e apoio à evolução e migração de sistemas. Tenho experiência em diferentes contextos — produtos SaaS, plataformas de autoatendimento e sistemas corporativos — sempre orientada por dados, hipóteses e métricas, aplicando metodologias ágeis, práticas de product discovery e forte colaboração com times multidisciplinares.</p>
+      <p data-i18n="sobre_p1">Sou gerente de projetos certificada PMP®, com sólida formação em Engenharia de Software, especializada em governança de projetos, implantação de IA e normas de qualidade — ISO 9001, ISO 27001 e ISO 27002 — em times de desenvolvimento. Meu trabalho combina visão técnica, analítica e estratégica, o que me permite transitar com segurança entre negócio, tecnologia e conformidade.</p>
+      <p data-i18n="sobre_p2">Hoje atuo como Product Owner Sênior, aplicando essa visão de ponta a ponta no ciclo de vida do produto: lidero discovery contínuo, definição e priorização de backlog, planejamento e acompanhamento de roadmap, refinamento de requisitos e apoio à evolução e migração de sistemas — com prática em Spec-Driven Development (SDD). Tenho experiência em diferentes contextos — produtos SaaS, plataformas de autoatendimento e sistemas corporativos — sempre orientada por dados, hipóteses e métricas, aplicando metodologias ágeis e forte colaboração com times multidisciplinares.</p>
       <p data-i18n="sobre_p3">Ao longo da carreira, atuo como elo estratégico entre stakeholders, times de engenharia e usuários finais, contribuindo para escopo e priorização mais claros, redução de riscos e retrabalho, decisões mais informadas e entregas sustentáveis e escaláveis. Sou Analista de Sistemas, Licenciada em Computação, tenho MBA em Engenharia de Software e MBA em Gerenciamento de Projetos e Métodos Ágeis, e curso atualmente Mestrado em Engenharia de Software — o que fortalece minha atuação prática com pensamento crítico, embasamento científico e mentalidade de melhoria contínua.</p>
-      <p data-i18n="sobre_p4">Também sou voluntária no PMI-RS, liderando iniciativas voltadas à profissionalização da gestão de projetos e produtos. Acredito no impacto da tecnologia quando guiada por uma visão de produto clara e por forte colaboração entre pessoas, processos e estratégia.</p>
+      <p data-i18n="sobre_p4">Também sou voluntária no PMI-RS, liderando iniciativas voltadas à profissionalização da gestão de projetos e produtos, e publico semanalmente a newsletter "Hora do Refinamento" no LinkedIn, com artigos sobre governança de IA, segurança da informação e qualidade em projetos de software. Acredito no impacto da tecnologia quando guiada por governança clara e por forte colaboração entre pessoas, processos e estratégia.</p>
     </div>
   </section>
 
@@ -433,7 +462,15 @@
         <span class="tl-period" data-i18n="exp1_period">Dezembro de 2024 — atual · Santa Cruz do Sul, RS</span>
         <h3 data-i18n="exp1_title">Product Owner Sênior</h3>
         <span class="tl-company">IMPLY</span>
-        <p data-i18n="exp1_desc">Responsável pela solução de totens de autoatendimento para clientes de grande porte como AEGEA, SEPLAG e SANEPAR, atuando como elo estratégico entre negócio e desenvolvimento. Lidero a gestão e priorização do backlog, o refinamento de requisitos com times multidisciplinares, o planejamento e acompanhamento do roadmap e o apoio a processos de migração e evolução de sistemas, sempre orientada por entrega contínua de valor.</p>
+        <p data-i18n="exp1_desc">Atuo simultaneamente em cerca de 6 projetos e produtos de totens de autoatendimento para clientes de diferentes setores, sendo o elo estratégico entre negócio e desenvolvimento. Desde novembro de 2026 também integro o time de Cashless. Lidero a gestão e priorização do backlog, o refinamento de requisitos com times multidisciplinares, o planejamento e acompanhamento do roadmap — incluindo a reconstrução do módulo de pagamentos da plataforma — e o apoio a processos de migração e evolução de sistemas, sempre orientada por entrega contínua de valor.</p>
+      </article>
+
+      <article class="tl-item">
+        <span class="tl-tag gestao" data-i18n="exp_pmirs_tag">Voluntariado</span>
+        <span class="tl-period" data-i18n="exp_pmirs_period">Fevereiro de 2022 — atual · Voluntariado</span>
+        <h3 data-i18n="exp_pmirs_title">Voluntária — Trajetória de Liderança</h3>
+        <span class="tl-company">PMI-RS (Rio Grande do Sul)</span>
+        <p data-i18n="exp_pmirs_desc">Assumi papéis crescentes de liderança voluntária no PMI-RS: Analista de Projetos (fev/2022–jul/2022), Gerente de Projetos do Time Ágil (jul/2022–jan/2023), Diretora de Educação (jan/2023–jan/2025), Diretora de Eventos Estratégicos (jan/2025–mar/2025) e Gerente de Projetos de Implantação do Núcleo Vale do Taquari (mar/2025–jan/2026). Desde outubro de 2026, atuo como Gerente de Projetos de Vendas do PMIRS Summit, liderando um time de nove voluntários na prospecção e no relacionamento com patrocinadores e parceiros comerciais do maior evento de gestão de projetos do Rio Grande do Sul.</p>
       </article>
 
       <article class="tl-item">
@@ -530,82 +567,22 @@
       </div>
       <div class="project-cards">
         <article class="project-card">
-          <h4 data-i18n="p_sanepar_h4">SANEPAR — totem de autoatendimento</h4>
+          <h4 data-i18n="p_totens_h4">Totens de autoatendimento — múltiplos setores</h4>
           <span class="project-role" data-i18n="role_po_backlog">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
-          <p class="desc" data-i18n="p_sanepar_desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a SANEPAR, companhia de saneamento do Paraná, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
+          <p class="desc" data-i18n="p_totens_desc">Atuo simultaneamente em cerca de 6 projetos e produtos de totens de autoatendimento para clientes de diferentes setores — saneamento, energia e setor público —, sendo o elo estratégico entre as necessidades de negócio de cada cliente e as equipes de desenvolvimento.</p>
           <div class="impact-box">
             <span class="impact-label" data-i18n="impact_label">Impacto</span>
-            <p data-i18n="p_sanepar_impact">A SANEPAR presta serviço de água e esgoto a 345 municípios do Paraná, com 100% da população urbana abastecida com água tratada. O totem que ajudo a evoluir é um dos canais de atendimento dessa operação de escala estadual.</p>
+            <p data-i18n="p_totens_impact">Cada totem amplia a autonomia da população no acesso a serviços essenciais, reduzindo filas e a dependência de atendimento presencial em operações de escala estadual.</p>
           </div>
         </article>
 
         <article class="project-card">
-          <h4 data-i18n="p_sabesp_h4">SABESP — totem de autoatendimento</h4>
+          <h4 data-i18n="p_cashless_h4">Cashless — autoatendimento sem dinheiro físico</h4>
           <span class="project-role" data-i18n="role_po_backlog">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
-          <p class="desc" data-i18n="p_sabesp_desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a SABESP, companhia de saneamento do estado de São Paulo, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
+          <p class="desc" data-i18n="p_cashless_desc">Desde novembro de 2026, também atuo no time de Cashless da IMPLY, apoiando o desenvolvimento de soluções de pagamento sem dinheiro físico integradas aos totens de autoatendimento, incluindo a reconstrução do módulo de pagamentos da plataforma.</p>
           <div class="impact-box">
             <span class="impact-label" data-i18n="impact_label">Impacto</span>
-            <p data-i18n="p_sabesp_impact">A SABESP abastece mais de 30 milhões de pessoas em 376 municípios paulistas, sendo uma das maiores companhias de saneamento do mundo em número de pessoas atendidas. O totem é um dos pontos de contato dessa base de clientes com a companhia.</p>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <h4 data-i18n="p_celesc_h4">CELESC — totem de autoatendimento</h4>
-          <span class="project-role" data-i18n="role_po_backlog">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
-          <p class="desc" data-i18n="p_celesc_desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a CELESC, distribuidora de energia elétrica de Santa Catarina, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
-          <div class="impact-box">
-            <span class="impact-label" data-i18n="impact_label">Impacto</span>
-            <p data-i18n="p_celesc_impact">A CELESC atende mais de 3,3 milhões de unidades consumidoras em 285 municípios de Santa Catarina e do Paraná, o que dá ao totem de autoatendimento um papel relevante na capilaridade do atendimento ao consumidor final.</p>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <h4 data-i18n="p_aguaspi_h4">AEGEA Águas do Piauí — totem de autoatendimento</h4>
-          <span class="project-role" data-i18n="role_po_backlog">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
-          <p class="desc" data-i18n="p_aguaspi_desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a Águas do Piauí, concessionária do grupo AEGEA responsável pelo saneamento no estado, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
-          <div class="impact-box">
-            <span class="impact-label" data-i18n="impact_label">Impacto</span>
-            <p data-i18n="p_aguaspi_impact">A Águas do Piauí atende mais de 2,3 milhões de pessoas em 221 municípios piauienses, em uma concessão que segue em expansão pelo estado. O totem soma-se aos canais digitais (app e central 24h) que sustentam esse atendimento em larga escala.</p>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <h4 data-i18n="p_aguaspa_h4">AEGEA Águas do Pará — totem de autoatendimento</h4>
-          <span class="project-role" data-i18n="role_po_backlog">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
-          <p class="desc" data-i18n="p_aguaspa_desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a Águas do Pará, concessionária do grupo AEGEA responsável pelo saneamento no estado, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
-          <div class="impact-box">
-            <span class="impact-label" data-i18n="impact_label">Impacto</span>
-            <p data-i18n="p_aguaspa_impact">A Águas do Pará já atende mais de 5,3 milhões de pessoas em 119 municípios paraenses, incluindo Belém, capital sede da COP30, em um contrato que prevê universalizar o saneamento no estado até 2033. O totem é parte da estrutura de atendimento dessa operação em plena expansão.</p>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <h4 data-i18n="p_seplag_h4">SEPLAG MG — totem de autoatendimento</h4>
-          <span class="project-role" data-i18n="role_po_backlog">Papel: Product Owner Sênior — backlog, roadmap e requisitos</span>
-          <p class="desc" data-i18n="p_seplag_desc">Lidero o desenvolvimento da solução de totens de autoatendimento para a SEPLAG MG, Secretaria de Estado de Planejamento e Gestão de Minas Gerais, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.</p>
-          <div class="impact-box">
-            <span class="impact-label" data-i18n="impact_label">Impacto</span>
-            <p data-i18n="p_seplag_impact">A SEPLAG MG coordena uma rede estadual de Unidades de Atendimento Integrado (UAIs) com terminais de autoatendimento distribuídos por todas as regiões de Minas Gerais, ampliando a autonomia da população mineira no acesso a serviços públicos sem depender de atendimento presencial.</p>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <h4 data-i18n="p_ecommerce_h4">E-commerce embarcado — venda de ingressos via autoatendimento</h4>
-          <span class="project-role" data-i18n="role_po_internal">Papel: Product Owner Sênior (produto interno)</span>
-          <p class="desc" data-i18n="p_ecommerce_desc">Sou Product Owner do produto interno de e-commerce embarcado no totem, responsável pela venda de ingressos diretamente via autoatendimento.</p>
-          <div class="impact-box">
-            <span class="impact-label" data-i18n="impact_label">Impacto</span>
-            <p data-i18n="p_ecommerce_impact">Deu ao cliente final um canal de compra autônomo, disponível fora do horário de atendimento presencial, reduzindo filas e a dependência de um atendente para a venda de ingressos.</p>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <h4 data-i18n="p_bowling_h4">Bowling — venda de ingressos e abertura de pista</h4>
-          <span class="project-role" data-i18n="role_po_internal">Papel: Product Owner Sênior (produto interno)</span>
-          <p class="desc" data-i18n="p_bowling_desc">Sou Product Owner do produto Bowling, totem de autoatendimento que permite ao cliente comprar ingressos e abrir a própria pista de boliche sem intervenção de um atendente.</p>
-          <div class="impact-box">
-            <span class="impact-label" data-i18n="impact_label">Impacto</span>
-            <p data-i18n="p_bowling_impact">Automatizou etapas do atendimento presencial em casas de boliche, agilizando o início do jogo para o cliente final e reduzindo a necessidade de atendentes dedicados a essa tarefa.</p>
+            <p data-i18n="p_cashless_impact">Amplia as formas de pagamento disponíveis nos totens e reforça a confiabilidade da operação financeira por trás de cada transação.</p>
           </div>
         </article>
       </div>
@@ -759,6 +736,11 @@
     </div>
     <div class="edu-grid">
       <div class="edu-card">
+        <span class="period" data-i18n="edu_pm3_period">Set/2026 – em andamento</span>
+        <h3 data-i18n="edu_pm3_title">Formação PM3</h3>
+        <p data-i18n="edu_pm3_status">Membership completo, com plano de concluir as 10 formações da escola em 1 ano. Concluídas: Product Management (6/6 módulos) e Product Discovery. Em andamento: AI Product Builder, AI Product Specialist, Analista de Dados, Product Analytics, Product Design, Product Growth, Product Leadership e Product Marketing.</p>
+      </div>
+      <div class="edu-card">
         <span class="period" data-i18n="edu1_period">Jan/2025 – Dez/2026 · em andamento</span>
         <h3 data-i18n="edu1_title">Mestrado em Engenharia de Software</h3>
         <p>Universidade Federal do Pampa (Unipampa)</p>
@@ -784,7 +766,7 @@
         <p>Faculdade Venda Nova do Imigrante (FAVENI)</p>
       </div>
       <div class="edu-card">
-        <span class="period">2015 – 2018</span>
+        <span class="period">2015 – 2019</span>
         <h3 data-i18n="edu6_title">Tecnologia em Análise e Desenvolvimento de Sistemas</h3>
         <p>IFSUL — Instituto Federal Sul-rio-grandense</p>
       </div>
@@ -798,6 +780,25 @@
         <h3 data-i18n="edu8_title">Bacharelado em Administração</h3>
         <p>UNINTER</p>
       </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="trabalhos">
+    <div class="section-head">
+      <p class="section-eyebrow" data-i18n="trabalhos_eyebrow">Trabalhos aplicados</p>
+      <h2 class="section-title" data-i18n="trabalhos_title">Trabalhos da formação PM3</h2>
+      <p class="section-desc" data-i18n="trabalhos_desc">Projetos práticos desenvolvidos ao longo da formação PM3, aplicando os conceitos de cada módulo em contextos reais de produto.</p>
+    </div>
+    <div class="ebook-grid">
+      <article class="ebook-card">
+        <h4 data-i18n="trabalho1_h4">Pesquisa de mercado — Totens de autoatendimento no Brasil</h4>
+        <p data-i18n="trabalho1_desc">Landing page desenvolvida como trabalho prático da formação em Product Management, reunindo uma pesquisa de mercado sobre totens de autoatendimento no Brasil.</p>
+        <a class="ebook-cta" href="trabalhos/pesquisa-totens.html" target="_blank" rel="noopener" data-i18n="trabalho_cta">Ver trabalho →</a>
+      </article>
+      <article class="ebook-card">
+        <h4 data-i18n="trabalho2_h4">Prototipação de telas com IA — Claude + Lovable e Claude + Figma</h4>
+        <p data-i18n="trabalho2_desc">Exercício prático da formação em Product Discovery da PM3: a partir de uma tarefa real de backlog, usei o Claude para elaborar o prompt e o Lovable para prototipar as telas de um serviço de totem de autoatendimento. Também já apliquei a combinação Claude + Figma para prototipação de telas em projetos internos da empresa.</p>
+      </article>
     </div>
   </section>
 
@@ -818,21 +819,28 @@
           <span class="chip">PMBOK</span>
           <span class="chip">Product Discovery</span>
           <span class="chip" data-i18n="chip8">Gestão de backlog e roadmap</span>
+          <span class="chip" data-i18n="chip_req">Levantamento de requisitos e documentação técnica</span>
           <span class="chip">SaaS</span>
           <span class="chip">Cloud (AWS · Azure · Oracle)</span>
           <span class="chip">IoT &amp; MQTT</span>
           <span class="chip">PCI-DSS &amp; LGPD</span>
+          <span class="chip" data-i18n="chip_sdd">Spec-Driven Development (SDD)</span>
+          <span class="chip" data-i18n="chip_ia_gov">Governança de IA</span>
+          <span class="chip">ISO 9001 · 27001 · 27002</span>
         </div>
       </div>
       <div class="skills-block">
         <h3 data-i18n="certs_h3">Certificações</h3>
         <ul class="cert-list">
           <li><span>PMP® — Project Management Professional</span></li>
+          <li><span>PMI — Value Stream Management</span></li>
+          <li><span data-i18n="cert8">PMI Essentials — M.O.R.E. Maximizing Project Success</span></li>
+          <li><span>PMI — Seven AI Project Patterns</span></li>
+          <li><span>PMI — AI in Agile Delivery</span></li>
+          <li><span>PMI — Disciplined Agile Essentials</span></li>
           <li><span data-i18n="cert2">Scrum Escalado: LeSS Framework</span></li>
           <li><span data-i18n="cert3">Comunicação e Oratória</span></li>
-          <li><span data-i18n="cert4">Certificado de Autoridade: JavaScript</span></li>
           <li><span>PMI-RS Summit 2024</span></li>
-          <li><span data-i18n="cert6">Língua Inglesa</span></li>
         </ul>
       </div>
       <div class="skills-block">
@@ -875,14 +883,14 @@
       <article class="research-card">
         <span class="tl-tag gestao" data-i18n="tag_voluntariado">Voluntariado</span>
         <h3>PMI-RS</h3>
-        <p data-i18n="card4_desc">Voluntária no capítulo gaúcho do Project Management Institute, liderando iniciativas voltadas à profissionalização da gestão de projetos e produtos e ao desenvolvimento da comunidade.</p>
-        <span class="meta" data-i18n="card4_meta">Atuação contínua</span>
+        <p data-i18n="card4_desc">Voluntária no PMI Rio Grande do Sul desde fevereiro de 2022, com passagem pelas funções de Analista de Projetos, Gerente de Projetos, Diretora de Educação, Diretora de Eventos Estratégicos e Gerente de Projetos de Implantação do Núcleo Vale do Taquari. Atualmente atuo como Analista de PMO voluntária e apoio a equipe de vendas do PMI-RS Summit 2026.</p>
+        <span class="meta" data-i18n="card4_meta">Voluntária desde 2022</span>
       </article>
       <article class="research-card">
         <span class="tl-tag docencia" data-i18n="tag_comunidade">Comunidade</span>
-        <h3 data-i18n="card5_h3">5 mil seguidores no LinkedIn</h3>
-        <p data-i18n="card5_desc">Comunidade construída com publicações semanais sobre gestão de projetos, carreira e tecnologia, incluindo a série Kickstart Monday.</p>
-        <span class="meta" data-i18n="card5_meta">Marco alcançado em 2026</span>
+        <h3 data-i18n="card5_h3">Newsletter "Hora do Refinamento" no LinkedIn</h3>
+        <p data-i18n="card5_desc">Newsletter semanal publicada aos sábados no LinkedIn, já com mais de 20 edições sobre gestão de projetos, requisitos, governança de IA, segurança da informação e qualidade em software — parte de uma comunidade que já ultrapassa 5 mil seguidores.</p>
+        <span class="meta" data-i18n="card5_meta">Publicada desde outubro de 2026</span>
       </article>
     </div>
   </section>
@@ -901,8 +909,7 @@
       <div class="service-slots">
         <strong data-i18n="mentoria_slots_label">Horários disponíveis</strong>
         <span data-i18n="mentoria_slot1">Terças e quintas · 18h às 20h</span><br>
-        <span data-i18n="mentoria_slot2">Sábados · 13h às 15h</span><br>
-        <span data-i18n="mentoria_slot3">Vagas limitadas a 6 pessoas por semana</span>
+        <span data-i18n="mentoria_slot2">Sábados · 13h às 15h</span>
       </div>
     </div>
   </section>
@@ -956,24 +963,26 @@
   const translations = {
     pt: {
       brand_tagline: "portfólio profissional",
-      nav_sobre: "Sobre", nav_experiencia: "Experiência", nav_projetos: "Projetos", nav_formacao: "Formação",
+      nav_sobre: "Sobre", nav_experiencia: "Experiência", nav_projetos: "Projetos", nav_formacao: "Formação", nav_trabalhos: "Trabalhos",
       nav_competencias: "Competências", nav_pesquisa: "Pesquisa", nav_mentoria: "Mentoria", nav_contato: "Contato",
       hero_eyebrow: "Portfólio profissional",
-      hero_headline_pre: "Gestão de projetos e produtos de software guiados por",
-      hero_headline_accent: "estratégia, dados e IA",
-      hero_sub: "Sou Inaiara Seibel, PMP®, com formação sólida em Engenharia de Software e experiência de ponta a ponta em produtos e projetos digitais complexos — do discovery à sustentação, sempre com foco em valor de negócio e eficiência operacional.",
-      hero_tag1: "Gerente de Projetos de TI", hero_tag2: "Product Owner Sênior", hero_tag4: "IA Aplicada a Projetos", hero_tag5: "Engenharia de Software",
-      fact1_label: "anos em projetos e produtos de TI", fact2_label: "certificação vigente até 2029", fact3_label: "Engenharia de Software · Unipampa",
-      fact4_num: "5 mil+", fact4_label: "pessoas na comunidade do LinkedIn",
-      sobre_eyebrow: "Sobre", sobre_title: "Elo estratégico entre negócio, tecnologia e pessoas",
-      sobre_p1: "Sou Product Owner com sólida formação em Engenharia de Software, atuando no design, evolução e sustentabilidade de produtos digitais complexos, com foco em valor de negócio, experiência do usuário e eficiência operacional. Meu trabalho combina visão técnica, analítica e estratégica, o que me permite transitar com segurança entre negócio e tecnologia.",
-      sobre_p2: "Atuo de ponta a ponta no ciclo de vida do produto: lidero discovery contínuo, definição e priorização de backlog, planejamento e acompanhamento de roadmap, refinamento de requisitos e apoio à evolução e migração de sistemas. Tenho experiência em diferentes contextos — produtos SaaS, plataformas de autoatendimento e sistemas corporativos — sempre orientada por dados, hipóteses e métricas, aplicando metodologias ágeis, práticas de product discovery e forte colaboração com times multidisciplinares.",
+      hero_headline_pre: "Gestão de projetos e produtos digitais com",
+      hero_headline_accent: "governança, IA e qualidade",
+      hero_sub: "Sou Inaiara Seibel, PMP®, gerente de projetos e produtos digitais especializada em governança, implantação de IA e normas de qualidade (ISO 9001, ISO 27001 e ISO 27002) em times de desenvolvimento de software. Hoje atuo como Product Owner Sênior, aplicando essa visão de ponta a ponta — do discovery à sustentação — sempre orientada por entrega contínua de valor.",
+      hero_tag1: "Gerente de Projetos PMP®", hero_tag2: "Governança & IA", hero_tag4: "Spec-Driven Development", hero_tag5: "ISO 9001 · 27001 · 27002",
+      fact1_label: "anos em gestão de projetos de TI", fact2_label: "certificação PMP® vigente até 2029", fact3_label: "Engenharia de Software · Unipampa",
+      fact4_num: "ISO", fact4_label: "9001 · 27001 · 27002 — governança e qualidade",
+      sobre_eyebrow: "Sobre", sobre_title: "Gerente de projetos com autoridade em governança, IA e qualidade",
+      sobre_p1: "Sou gerente de projetos certificada PMP®, com sólida formação em Engenharia de Software, especializada em governança de projetos, implantação de IA e normas de qualidade — ISO 9001, ISO 27001 e ISO 27002 — em times de desenvolvimento. Meu trabalho combina visão técnica, analítica e estratégica, o que me permite transitar com segurança entre negócio, tecnologia e conformidade.",
+      sobre_p2: "Hoje atuo como Product Owner Sênior, aplicando essa visão de ponta a ponta no ciclo de vida do produto: lidero discovery contínuo, definição e priorização de backlog, planejamento e acompanhamento de roadmap, refinamento de requisitos e apoio à evolução e migração de sistemas — com prática em Spec-Driven Development (SDD). Tenho experiência em diferentes contextos — produtos SaaS, plataformas de autoatendimento e sistemas corporativos — sempre orientada por dados, hipóteses e métricas, aplicando metodologias ágeis e forte colaboração com times multidisciplinares.",
       sobre_p3: "Ao longo da carreira, atuo como elo estratégico entre stakeholders, times de engenharia e usuários finais, contribuindo para escopo e priorização mais claros, redução de riscos e retrabalho, decisões mais informadas e entregas sustentáveis e escaláveis. Sou Analista de Sistemas, Licenciada em Computação, tenho MBA em Engenharia de Software e MBA em Gerenciamento de Projetos e Métodos Ágeis, e curso atualmente Mestrado em Engenharia de Software — o que fortalece minha atuação prática com pensamento crítico, embasamento científico e mentalidade de melhoria contínua.",
-      sobre_p4: "Também sou voluntária no PMI-RS, liderando iniciativas voltadas à profissionalização da gestão de projetos e produtos. Acredito no impacto da tecnologia quando guiada por uma visão de produto clara e por forte colaboração entre pessoas, processos e estratégia.",
+      sobre_p4: "Também sou voluntária no PMI-RS, liderando iniciativas voltadas à profissionalização da gestão de projetos e produtos, e publico semanalmente a newsletter \"Hora do Refinamento\" no LinkedIn, com artigos sobre governança de IA, segurança da informação e qualidade em projetos de software. Acredito no impacto da tecnologia quando guiada por governança clara e por forte colaboração entre pessoas, processos e estratégia.",
       experiencia_eyebrow: "Trajetória profissional", experiencia_title: "Experiência",
       experiencia_desc: "Do primeiro contato com sistemas de informação à gestão de projetos e produtos de software de ponta a ponta.",
       exp1_tag: "Produto", exp1_period: "Dezembro de 2024 — atual · Santa Cruz do Sul, RS", exp1_title: "Product Owner Sênior",
-      exp1_desc: "Responsável pela solução de totens de autoatendimento para clientes de grande porte como AEGEA, SEPLAG e SANEPAR, atuando como elo estratégico entre negócio e desenvolvimento. Lidero a gestão e priorização do backlog, o refinamento de requisitos com times multidisciplinares, o planejamento e acompanhamento do roadmap e o apoio a processos de migração e evolução de sistemas, sempre orientada por entrega contínua de valor.",
+      exp1_desc: "Atuo simultaneamente em cerca de 6 projetos e produtos de totens de autoatendimento para clientes de diferentes setores, sendo o elo estratégico entre negócio e desenvolvimento. Desde novembro de 2026 também integro o time de Cashless. Lidero a gestão e priorização do backlog, o refinamento de requisitos com times multidisciplinares, o planejamento e acompanhamento do roadmap — incluindo a reconstrução do módulo de pagamentos da plataforma — e o apoio a processos de migração e evolução de sistemas, sempre orientada por entrega contínua de valor.",
+      exp_pmirs_tag: "Voluntariado", exp_pmirs_period: "Fevereiro de 2022 — atual · Voluntariado", exp_pmirs_title: "Voluntária — Trajetória de Liderança",
+      exp_pmirs_desc: "Assumi papéis crescentes de liderança voluntária no PMI-RS: Analista de Projetos (fev/2022–jul/2022), Gerente de Projetos do Time Ágil (jul/2022–jan/2023), Diretora de Educação (jan/2023–jan/2025), Diretora de Eventos Estratégicos (jan/2025–mar/2025) e Gerente de Projetos de Implantação do Núcleo Vale do Taquari (mar/2025–jan/2026). Desde outubro de 2026, atuo como Gerente de Projetos de Vendas do PMIRS Summit, liderando um time de nove voluntários na prospecção e no relacionamento com patrocinadores e parceiros comerciais do maior evento de gestão de projetos do Rio Grande do Sul.",
       exp2_tag: "Docência", exp2_period: "Julho — dezembro de 2025 · Santa Cruz do Sul, RS", exp2_title: "Professora",
       exp2_desc: "Docente da disciplina de Análise e Design de Sistemas no curso Técnico em Informática.",
       exp3_tag: "Docência", exp3_period: "Março de 2023 — dezembro de 2024", exp3_title: "Professora",
@@ -998,32 +1007,14 @@
       imply_role: "Product Owner Sênior · dez/2024–atual", psbr_role: "Gerente de Projetos de TI Sênior (PMO) · 2023–2024",
       projetas_role: "Analista de Projetos Pleno (Scrum Master) · 2022–2023 · Uberlândia, MG", paipe_role: "Analista de Negócios Pleno · 2021–2022",
       premium_role: "Analista de Sistemas de TI Júnior · 2021", eletro_role: "Analista e Desenvolvedora de Sistemas · 2018",
-      impact_label: "Impacto", role_po_backlog: "Papel: Product Owner Sênior — backlog, roadmap e requisitos", role_po_internal: "Papel: Product Owner Sênior (produto interno)",
+      impact_label: "Impacto", role_po_backlog: "Papel: Product Owner Sênior — backlog, roadmap e requisitos",
       role_ba_pm: "Papel: Analista de Negócios e Gestora de Projeto",
-      p_sanepar_h4: "SANEPAR — totem de autoatendimento",
-      p_sanepar_desc: "Lidero o desenvolvimento da solução de totens de autoatendimento para a SANEPAR, companhia de saneamento do Paraná, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.",
-      p_sanepar_impact: "A SANEPAR presta serviço de água e esgoto a 345 municípios do Paraná, com 100% da população urbana abastecida com água tratada. O totem que ajudo a evoluir é um dos canais de atendimento dessa operação de escala estadual.",
-      p_sabesp_h4: "SABESP — totem de autoatendimento",
-      p_sabesp_desc: "Lidero o desenvolvimento da solução de totens de autoatendimento para a SABESP, companhia de saneamento do estado de São Paulo, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.",
-      p_sabesp_impact: "A SABESP abastece mais de 30 milhões de pessoas em 376 municípios paulistas, sendo uma das maiores companhias de saneamento do mundo em número de pessoas atendidas. O totem é um dos pontos de contato dessa base de clientes com a companhia.",
-      p_celesc_h4: "CELESC — totem de autoatendimento",
-      p_celesc_desc: "Lidero o desenvolvimento da solução de totens de autoatendimento para a CELESC, distribuidora de energia elétrica de Santa Catarina, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.",
-      p_celesc_impact: "A CELESC atende mais de 3,3 milhões de unidades consumidoras em 285 municípios de Santa Catarina e do Paraná, o que dá ao totem de autoatendimento um papel relevante na capilaridade do atendimento ao consumidor final.",
-      p_aguaspi_h4: "AEGEA Águas do Piauí — totem de autoatendimento",
-      p_aguaspi_desc: "Lidero o desenvolvimento da solução de totens de autoatendimento para a Águas do Piauí, concessionária do grupo AEGEA responsável pelo saneamento no estado, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.",
-      p_aguaspi_impact: "A Águas do Piauí atende mais de 2,3 milhões de pessoas em 221 municípios piauienses, em uma concessão que segue em expansão pelo estado. O totem soma-se aos canais digitais (app e central 24h) que sustentam esse atendimento em larga escala.",
-      p_aguaspa_h4: "AEGEA Águas do Pará — totem de autoatendimento",
-      p_aguaspa_desc: "Lidero o desenvolvimento da solução de totens de autoatendimento para a Águas do Pará, concessionária do grupo AEGEA responsável pelo saneamento no estado, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.",
-      p_aguaspa_impact: "A Águas do Pará já atende mais de 5,3 milhões de pessoas em 119 municípios paraenses, incluindo Belém, capital sede da COP30, em um contrato que prevê universalizar o saneamento no estado até 2033. O totem é parte da estrutura de atendimento dessa operação em plena expansão.",
-      p_seplag_h4: "SEPLAG MG — totem de autoatendimento",
-      p_seplag_desc: "Lidero o desenvolvimento da solução de totens de autoatendimento para a SEPLAG MG, Secretaria de Estado de Planejamento e Gestão de Minas Gerais, atuando como elo estratégico entre as necessidades de negócio do cliente e a equipe de desenvolvimento.",
-      p_seplag_impact: "A SEPLAG MG coordena uma rede estadual de Unidades de Atendimento Integrado (UAIs) com terminais de autoatendimento distribuídos por todas as regiões de Minas Gerais, ampliando a autonomia da população mineira no acesso a serviços públicos sem depender de atendimento presencial.",
-      p_ecommerce_h4: "E-commerce embarcado — venda de ingressos via autoatendimento",
-      p_ecommerce_desc: "Sou Product Owner do produto interno de e-commerce embarcado no totem, responsável pela venda de ingressos diretamente via autoatendimento.",
-      p_ecommerce_impact: "Deu ao cliente final um canal de compra autônomo, disponível fora do horário de atendimento presencial, reduzindo filas e a dependência de um atendente para a venda de ingressos.",
-      p_bowling_h4: "Bowling — venda de ingressos e abertura de pista",
-      p_bowling_desc: "Sou Product Owner do produto Bowling, totem de autoatendimento que permite ao cliente comprar ingressos e abrir a própria pista de boliche sem intervenção de um atendente.",
-      p_bowling_impact: "Automatizou etapas do atendimento presencial em casas de boliche, agilizando o início do jogo para o cliente final e reduzindo a necessidade de atendentes dedicados a essa tarefa.",
+      p_totens_h4: "Totens de autoatendimento — múltiplos setores",
+      p_totens_desc: "Atuo simultaneamente em cerca de 6 projetos e produtos de totens de autoatendimento para clientes de diferentes setores — saneamento, energia e setor público —, sendo o elo estratégico entre as necessidades de negócio de cada cliente e as equipes de desenvolvimento.",
+      p_totens_impact: "Cada totem amplia a autonomia da população no acesso a serviços essenciais, reduzindo filas e a dependência de atendimento presencial em operações de escala estadual.",
+      p_cashless_h4: "Cashless — autoatendimento sem dinheiro físico",
+      p_cashless_desc: "Desde novembro de 2026, também atuo no time de Cashless da IMPLY, apoiando o desenvolvimento de soluções de pagamento sem dinheiro físico integradas aos totens de autoatendimento, incluindo a reconstrução do módulo de pagamentos da plataforma.",
+      p_cashless_impact: "Amplia as formas de pagamento disponíveis nos totens e reforça a confiabilidade da operação financeira por trás de cada transação.",
       p_psbr_h4: "PMO e gestão de projetos para grupo funerário de 5 empresas", p_psbr_role: "Papel: Gerente de PMO e gerente de projetos",
       p_psbr_desc: "Atendi um grupo empresarial do ramo funerário formado por cinco empresas — Museu Haas, Funerária Haas (empresa centenária do setor), Neuhaus Crematório e Capelas, Plano Boa Vida e Crematório Pet — respondendo pela gestão do ERP do grupo e pelos sites institucionais do Plano Boa Vida e do Crematório Pet, atuando como Gerente de PMO e gerente de projetos.",
       p_psbr_impact: "Centralizou a governança de projetos e sistemas de um grupo com cinco empresas distintas sob uma única frente de PMO, garantindo consistência de processos, prazos e orçamento entre as unidades e sustentando a operação digital (ERP e sites) que dá suporte ao atendimento em um setor onde confiança e continuidade são essenciais para famílias em momentos sensíveis.",
@@ -1054,6 +1045,7 @@
       p_eletro_desc: "Cuidava do site onde eram atualizados os dados dos sensores da usina termelétrica de Candiota (UTE Candiota III) em tempo real, garantindo que as informações técnicas exibidas publicamente estivessem sempre corretas e disponíveis.",
       p_eletro_impact: "A usina que os dados exibidos representavam tinha 350 MW de capacidade instalada — cerca de 9% de toda a demanda de energia do Rio Grande do Sul na época. Manter esses dados confiáveis e atualizados sustentava a transparência das informações operacionais de uma planta com peso real na matriz energética do estado.",
       formacao_eyebrow: "Formação acadêmica", formacao_title: "Formação",
+      edu_pm3_period: "Set/2026 – em andamento", edu_pm3_title: "Formação PM3", edu_pm3_status: "Membership completo, com plano de concluir as 10 formações da escola em 1 ano. Concluídas: Product Management (6/6 módulos) e Product Discovery. Em andamento: AI Product Builder, AI Product Specialist, Analista de Dados, Product Analytics, Product Design, Product Growth, Product Leadership e Product Marketing.",
       edu1_period: "Jan/2025 – Dez/2026 · em andamento", edu1_title: "Mestrado em Engenharia de Software",
       edu2_period: "Set/2024 – Out/2025", edu2_title: "MBA em Gestão de Projetos e Metodologias Ágeis",
       edu3_period: "Mar/2023 – Ago/2024", edu3_title: "MBA em Engenharia de Software",
@@ -1061,10 +1053,17 @@
       edu5_period: "Jan/2020 – Mai/2021", edu5_title: "Pós-Graduação em Direito Eletrônico",
       edu6_title: "Tecnologia em Análise e Desenvolvimento de Sistemas", edu7_title: "Técnico em Informática para Internet",
       edu8_period: "Dez/2012 – Jan/2016", edu8_title: "Bacharelado em Administração",
+      trabalhos_eyebrow: "Trabalhos aplicados", trabalhos_title: "Trabalhos da formação PM3",
+      trabalhos_desc: "Projetos práticos desenvolvidos ao longo da formação PM3, aplicando os conceitos de cada módulo em contextos reais de produto.",
+      trabalho1_h4: "Pesquisa de mercado — Totens de autoatendimento no Brasil",
+      trabalho1_desc: "Landing page desenvolvida como trabalho prático da formação em Product Management, reunindo uma pesquisa de mercado sobre totens de autoatendimento no Brasil.",
+      trabalho2_h4: "Prototipação de telas com IA — Claude + Lovable e Claude + Figma",
+      trabalho2_desc: "Exercício prático da formação em Product Discovery da PM3: a partir de uma tarefa real de backlog, usei o Claude para elaborar o prompt e o Lovable para prototipar as telas de um serviço de totem de autoatendimento. Também já apliquei a combinação Claude + Figma para prototipação de telas em projetos internos da empresa.",
+      trabalho_cta: "Ver trabalho →",
       competencias_eyebrow: "Competências", competencias_title: "Competências, certificações e idiomas",
       skills_h3: "Principais competências", certs_h3: "Certificações", langs_h3: "Idiomas",
-      chip1: "Estratégia de produtos", chip8: "Gestão de backlog e roadmap",
-      cert2: "Scrum Escalado: LeSS Framework", cert3: "Comunicação e Oratória", cert4: "Certificado de Autoridade: JavaScript", cert6: "Língua Inglesa",
+      chip1: "Estratégia de produtos", chip8: "Gestão de backlog e roadmap", chip_req: "Levantamento de requisitos e documentação técnica", chip_sdd: "Spec-Driven Development (SDD)", chip_ia_gov: "Governança de IA",
+      cert2: "Scrum Escalado: LeSS Framework", cert3: "Comunicação e Oratória", cert8: "PMI Essentials — M.O.R.E. Maximizing Project Success",
       lang1_name: "Português", lang1_level: "Nativo", lang2_name: "Inglês", lang3_name: "Espanhol", lang4_name: "Italiano",
       pesquisa_eyebrow: "Pesquisa & comunidade", pesquisa_title: "Pesquisa, publicações e voluntariado",
       pesquisa_desc: "Onde a prática de produto e projeto encontra o embasamento científico e a comunidade.",
@@ -1076,40 +1075,42 @@
       card2_desc: "Artigo sobre a percepção do PMBOK® Guide 7ª edição entre profissionais brasileiros, propondo a taxonomia TAB-PMBOK7, com dataset publicado no Zenodo.",
       card2_meta: "Submissão a periódico CSUR",
       card3_desc: "Jogo sério 2D sobre burnout e gerência de projetos de software, fruto da pesquisa de mestrado, aceito no SE4Games 2026, workshop do CBSoft.",
-      card4_desc: "Voluntária no capítulo gaúcho do Project Management Institute, liderando iniciativas voltadas à profissionalização da gestão de projetos e produtos e ao desenvolvimento da comunidade.",
-      card4_meta: "Atuação contínua",
-      card5_h3: "5 mil seguidores no LinkedIn",
-      card5_desc: "Comunidade construída com publicações semanais sobre gestão de projetos, carreira e tecnologia, incluindo a série Kickstart Monday.",
-      card5_meta: "Marco alcançado em 2026",
+      card4_desc: "Voluntária no PMI Rio Grande do Sul desde fevereiro de 2022, com passagem pelas funções de Analista de Projetos, Gerente de Projetos, Diretora de Educação, Diretora de Eventos Estratégicos e Gerente de Projetos de Implantação do Núcleo Vale do Taquari. Atualmente atuo como Analista de PMO voluntária e apoio a equipe de vendas do PMI-RS Summit 2026.",
+      card4_meta: "Voluntária desde 2022",
+      card5_h3: "Newsletter \"Hora do Refinamento\" no LinkedIn",
+      card5_desc: "Newsletter semanal publicada aos sábados no LinkedIn, já com mais de 20 edições sobre gestão de projetos, requisitos, governança de IA, segurança da informação e qualidade em software — parte de uma comunidade que já ultrapassa 5 mil seguidores.",
+      card5_meta: "Publicada desde outubro de 2026",
       mentoria_eyebrow: "Serviço", mentoria_title: "Mentoria de carreira em tecnologia",
       mentoria_h3: "Construída caso a caso, a partir de onde você quer chegar",
       mentoria_p: "Atendo pessoas entrando no mercado de tecnologia, migrando de área ou buscando se aperfeiçoar, do desenvolvimento à gestão de projetos de TI. Cada sessão é gravada e, ao final, você recebe uma análise completa com estratégias para alcançar o seu objetivo.",
       mentoria_cta: "Falar sobre mentoria →", mentoria_slots_label: "Horários disponíveis",
-      mentoria_slot1: "Terças e quintas · 18h às 20h", mentoria_slot2: "Sábados · 13h às 15h", mentoria_slot3: "Vagas limitadas a 6 pessoas por semana",
+      mentoria_slot1: "Terças e quintas · 18h às 20h", mentoria_slot2: "Sábados · 13h às 15h",
       footer_location: "Inaiara Soares dos Santos Seibel — Santa Cruz do Sul, RS, Brasil",
       meta_title: "Inaiara Seibel — Gerente de Projetos de Software, Produtos Digitais & IA",
-      meta_description: "Portfólio de Inaiara Seibel: gerente de projetos de desenvolvimento de software, produtos digitais e IA. PMP®, Product Owner Sênior, professora e pesquisadora em Engenharia de Software."
+      meta_description: "Portfólio de Inaiara Seibel: gerente de projetos PMP®, especialista em governança, IA e qualidade (ISO 9001, 27001, 27002) em times de desenvolvimento de software. Product Owner Sênior, professora e pesquisadora em Engenharia de Software."
     },
     en: {
       brand_tagline: "professional portfolio",
-      nav_sobre: "About", nav_experiencia: "Experience", nav_projetos: "Projects", nav_formacao: "Education",
+      nav_sobre: "About", nav_experiencia: "Experience", nav_projetos: "Projects", nav_formacao: "Education", nav_trabalhos: "Work Samples",
       nav_competencias: "Skills", nav_pesquisa: "Research", nav_mentoria: "Mentoring", nav_contato: "Contact",
       hero_eyebrow: "Professional portfolio",
-      hero_headline_pre: "Software project and product management guided by",
-      hero_headline_accent: "strategy, data and AI",
-      hero_sub: "I'm Inaiara Seibel, PMP®, with a solid background in Software Engineering and end-to-end experience in complex digital products and projects — from discovery to sustainment, always focused on business value and operational efficiency.",
-      hero_tag1: "IT Project Manager", hero_tag2: "Senior Product Owner", hero_tag4: "AI Applied to Projects", hero_tag5: "Software Engineering",
-      fact1_label: "years in IT projects and products", fact2_label: "certification valid until 2029", fact3_label: "Software Engineering · Unipampa",
-      fact4_num: "5k+", fact4_label: "people in the LinkedIn community",
-      sobre_eyebrow: "About", sobre_title: "Strategic link between business, technology and people",
-      sobre_p1: "I'm a Product Owner with a solid background in Software Engineering, working on the design, evolution and sustainability of complex digital products, with a focus on business value, user experience and operational efficiency. My work combines technical, analytical and strategic vision, which lets me move confidently between business and technology.",
-      sobre_p2: "I work end-to-end across the product lifecycle: leading continuous discovery, backlog definition and prioritization, roadmap planning and tracking, requirements refinement, and supporting system evolution and migration. I have experience across different contexts — SaaS products, self-service platforms and corporate systems — always driven by data, hypotheses and metrics, applying agile methodologies, product discovery practices and strong collaboration with cross-functional teams.",
+      hero_headline_pre: "Project and digital product management with",
+      hero_headline_accent: "governance, AI and quality",
+      hero_sub: "I'm Inaiara Seibel, PMP®, a project and digital product manager specializing in governance, AI implementation and quality standards (ISO 9001, ISO 27001 and ISO 27002) in software development teams. I currently work as a Senior Product Owner, applying that vision end-to-end — from discovery to sustainment — always driven by continuous value delivery.",
+      hero_tag1: "PMP® Project Manager", hero_tag2: "Governance & AI", hero_tag4: "Spec-Driven Development", hero_tag5: "ISO 9001 · 27001 · 27002",
+      fact1_label: "years in IT project management", fact2_label: "PMP® certification valid until 2029", fact3_label: "Software Engineering · Unipampa",
+      fact4_num: "ISO", fact4_label: "9001 · 27001 · 27002 — governance & quality",
+      sobre_eyebrow: "About", sobre_title: "Project leader with authority in governance, AI and quality",
+      sobre_p1: "I'm a PMP®-certified project manager with a solid background in Software Engineering, specializing in project governance, AI implementation and quality standards — ISO 9001, ISO 27001 and ISO 27002 — in development teams. My work combines technical, analytical and strategic vision, letting me move confidently between business, technology and compliance.",
+      sobre_p2: "I currently work as a Senior Product Owner, applying that vision end-to-end across the product lifecycle: leading continuous discovery, backlog definition and prioritization, roadmap planning and tracking, requirements refinement, and supporting system evolution and migration — with hands-on practice in Spec-Driven Development (SDD). I have experience across different contexts — SaaS products, self-service platforms and corporate systems — always driven by data, hypotheses and metrics, applying agile methodologies and strong collaboration with cross-functional teams.",
       sobre_p3: "Throughout my career, I've acted as a strategic link between stakeholders, engineering teams and end users, helping bring clearer scope and prioritization, reduced risk and rework, better-informed decisions, and sustainable, scalable delivery. I'm a Systems Analyst, hold a teaching degree in Computer Science, an MBA in Software Engineering and an MBA in Project Management and Agile Methods, and I'm currently pursuing a Master's in Software Engineering — which strengthens my practice with critical thinking, scientific grounding and a continuous-improvement mindset.",
-      sobre_p4: "I'm also a volunteer at PMI-RS, leading initiatives focused on professionalizing project and product management. I believe in the impact of technology when it's guided by a clear product vision and strong collaboration between people, process and strategy.",
+      sobre_p4: "I'm also a volunteer at PMI-RS, leading initiatives focused on professionalizing project and product management, and I publish a weekly LinkedIn newsletter, \"Hora do Refinamento,\" with articles on AI governance, information security and quality in software projects. I believe in the impact of technology when it's guided by clear governance and strong collaboration between people, process and strategy.",
       experiencia_eyebrow: "Career path", experiencia_title: "Experience",
       experiencia_desc: "From my first contact with information systems to end-to-end management of software projects and products.",
       exp1_tag: "Product", exp1_period: "December 2024 — present · Santa Cruz do Sul, Brazil", exp1_title: "Senior Product Owner",
-      exp1_desc: "Responsible for the self-service kiosk solution for large clients such as AEGEA, SEPLAG and SANEPAR, acting as a strategic link between business and development. I lead backlog management and prioritization, requirements refinement with cross-functional teams, roadmap planning and tracking, and support for system migration and evolution, always driven by continuous value delivery.",
+      exp1_desc: "I work simultaneously across about 6 self-service kiosk projects and products for clients in different sectors, acting as the strategic link between business and development. Since November 2026 I've also been part of the Cashless team. I lead backlog management and prioritization, requirements refinement with cross-functional teams, roadmap planning and tracking — including a rebuild of the platform's payment module — and support for system migration and evolution, always driven by continuous value delivery.",
+      exp_pmirs_tag: "Volunteering", exp_pmirs_period: "February 2022 — present · Volunteer", exp_pmirs_title: "Volunteer — Leadership Track",
+      exp_pmirs_desc: "I took on progressively senior volunteer leadership roles at PMI-RS: Project Analyst (Feb/2022–Jul/2022), Agile Team Project Manager (Jul/2022–Jan/2023), Education Director (Jan/2023–Jan/2025), Strategic Events Director (Jan/2025–Mar/2025), and Implementation Project Manager for the Vale do Taquari chapter (Mar/2025–Jan/2026). Since October 2026, I've served as Sales Project Manager for the PMIRS Summit, leading a team of nine volunteers in prospecting and relationship management with sponsors and commercial partners of Rio Grande do Sul's largest project management event.",
       exp2_tag: "Teaching", exp2_period: "July — December 2025 · Santa Cruz do Sul, Brazil", exp2_title: "Lecturer",
       exp2_desc: "Lecturer for the Systems Analysis and Design course within the Information Technology technical program.",
       exp3_tag: "Teaching", exp3_period: "March 2023 — December 2024", exp3_title: "Lecturer",
@@ -1134,32 +1135,14 @@
       imply_role: "Senior Product Owner · Dec/2024–present", psbr_role: "Senior IT Project Manager (PMO) · 2023–2024",
       projetas_role: "Mid-level Project Analyst (Scrum Master) · 2022–2023 · Uberlândia, Brazil", paipe_role: "Mid-level Business Analyst · 2021–2022",
       premium_role: "Junior IT Systems Analyst · 2021", eletro_role: "Systems Analyst and Developer · 2018",
-      impact_label: "Impact", role_po_backlog: "Role: Senior Product Owner — backlog, roadmap and requirements", role_po_internal: "Role: Senior Product Owner (internal product)",
+      impact_label: "Impact", role_po_backlog: "Role: Senior Product Owner — backlog, roadmap and requirements",
       role_ba_pm: "Role: Business Analyst and Project Manager",
-      p_sanepar_h4: "SANEPAR — self-service kiosk",
-      p_sanepar_desc: "I lead development of the self-service kiosk solution for SANEPAR, the sanitation utility of Paraná state, acting as a strategic link between the client's business needs and the development team.",
-      p_sanepar_impact: "SANEPAR provides water and sewage services to 345 municipalities in Paraná, with 100% of the urban population supplied with treated water. The kiosk I help evolve is one of the service channels for this state-wide operation.",
-      p_sabesp_h4: "SABESP — self-service kiosk",
-      p_sabesp_desc: "I lead development of the self-service kiosk solution for SABESP, the sanitation utility of São Paulo state, acting as a strategic link between the client's business needs and the development team.",
-      p_sabesp_impact: "SABESP supplies more than 30 million people across 376 municipalities in São Paulo state, making it one of the largest sanitation companies in the world by people served. The kiosk is one of the touchpoints this customer base has with the company.",
-      p_celesc_h4: "CELESC — self-service kiosk",
-      p_celesc_desc: "I lead development of the self-service kiosk solution for CELESC, the electric utility of Santa Catarina state, acting as a strategic link between the client's business needs and the development team.",
-      p_celesc_impact: "CELESC serves more than 3.3 million consumer units across 285 municipalities in Santa Catarina and Paraná, which gives the self-service kiosk a meaningful role in reaching end consumers at scale.",
-      p_aguaspi_h4: "AEGEA Águas do Piauí — self-service kiosk",
-      p_aguaspi_desc: "I lead development of the self-service kiosk solution for Águas do Piauí, an AEGEA group utility responsible for sanitation in the state, acting as a strategic link between the client's business needs and the development team.",
-      p_aguaspi_impact: "Águas do Piauí serves more than 2.3 million people in 221 municipalities across Piauí state, under a concession that continues to expand statewide. The kiosk adds to the digital channels (app and 24h call center) that support this large-scale service.",
-      p_aguaspa_h4: "AEGEA Águas do Pará — self-service kiosk",
-      p_aguaspa_desc: "I lead development of the self-service kiosk solution for Águas do Pará, an AEGEA group utility responsible for sanitation in the state, acting as a strategic link between the client's business needs and the development team.",
-      p_aguaspa_impact: "Águas do Pará already serves more than 5.3 million people in 119 municipalities across Pará state, including Belém, the host city of COP30, under a contract aimed at universalizing sanitation in the state by 2033. The kiosk is part of the service structure for this fast-growing operation.",
-      p_seplag_h4: "SEPLAG MG — self-service kiosk",
-      p_seplag_desc: "I lead development of the self-service kiosk solution for SEPLAG MG, the Minas Gerais State Department of Planning and Management, acting as a strategic link between the client's business needs and the development team.",
-      p_seplag_impact: "SEPLAG MG coordinates a statewide network of Integrated Service Units (UAIs) with self-service terminals distributed across every region of Minas Gerais, expanding residents' autonomy in accessing public services without relying on in-person assistance.",
-      p_ecommerce_h4: "Embedded e-commerce — ticket sales via self-service",
-      p_ecommerce_desc: "I'm the Product Owner for the internal e-commerce product embedded in the kiosk, responsible for selling tickets directly through self-service.",
-      p_ecommerce_impact: "Gave end customers an autonomous purchase channel, available outside in-person service hours, reducing lines and dependence on an attendant for ticket sales.",
-      p_bowling_h4: "Bowling — ticket sales and lane opening",
-      p_bowling_desc: "I'm the Product Owner for the Bowling product, a self-service kiosk that lets customers buy tickets and open their own bowling lane without an attendant's involvement.",
-      p_bowling_impact: "Automated steps of in-person service at bowling venues, speeding up the start of the game for the end customer and reducing the need for attendants dedicated to that task.",
+      p_totens_h4: "Self-service kiosks — multiple sectors",
+      p_totens_desc: "I work simultaneously across about 6 self-service kiosk projects and products for clients in different sectors — sanitation, energy and the public sector —, acting as the strategic link between each client's business needs and the development teams.",
+      p_totens_impact: "Each kiosk expands residents' autonomy in accessing essential services, reducing lines and reliance on in-person assistance in state-wide operations.",
+      p_cashless_h4: "Cashless — card-only self-service",
+      p_cashless_desc: "Since November 2026, I've also been working with IMPLY's Cashless team, supporting the development of card-only payment solutions integrated into the self-service kiosks, including a rebuild of the platform's payment module.",
+      p_cashless_impact: "Expands the payment methods available on the kiosks and strengthens the reliability of the financial operation behind each transaction.",
       p_psbr_h4: "PMO and project management for a 5-company funeral services group", p_psbr_role: "Role: PMO Manager and Project Manager",
       p_psbr_desc: "I served a business group in the funeral services industry made up of five companies — Museu Haas, Funerária Haas (a century-old company in the sector), Neuhaus Crematório e Capelas, Plano Boa Vida and Crematório Pet — overseeing the group's ERP and the institutional websites of Plano Boa Vida and Crematório Pet, acting as PMO Manager and Project Manager.",
       p_psbr_impact: "Centralized project and systems governance for a group of five distinct companies under a single PMO front, ensuring consistency in processes, timelines and budget across units, and sustaining the digital operation (ERP and websites) that supports service in an industry where trust and continuity are essential for families at sensitive moments.",
@@ -1190,6 +1173,7 @@
       p_eletro_desc: "I maintained the website where sensor data from the Candiota thermal power plant (UTE Candiota III) was updated in real time, ensuring the technical information displayed publicly was always accurate and available.",
       p_eletro_impact: "The plant behind that data had 350 MW of installed capacity — around 9% of Rio Grande do Sul's entire energy demand at the time. Keeping that data reliable and up to date sustained the transparency of operational information for a plant with real weight in the state's energy mix.",
       formacao_eyebrow: "Academic background", formacao_title: "Education",
+      edu_pm3_period: "Sep/2026 – in progress", edu_pm3_title: "PM3 Program", edu_pm3_status: "Full membership, with a plan to complete all 10 of the school's programs within 1 year. Completed: Product Management (6/6 modules) and Product Discovery. In progress: AI Product Builder, AI Product Specialist, Data Analyst, Product Analytics, Product Design, Product Growth, Product Leadership and Product Marketing.",
       edu1_period: "Jan/2025 – Dec/2026 · in progress", edu1_title: "Master's in Software Engineering",
       edu2_period: "Sep/2024 – Oct/2025", edu2_title: "MBA in Project Management and Agile Methods",
       edu3_period: "Mar/2023 – Aug/2024", edu3_title: "MBA in Software Engineering",
@@ -1197,10 +1181,17 @@
       edu5_period: "Jan/2020 – May/2021", edu5_title: "Postgraduate Certificate in Electronic Law",
       edu6_title: "Associate Degree in Systems Analysis and Development", edu7_title: "Technical Diploma in Internet Computing",
       edu8_period: "Dec/2012 – Jan/2016", edu8_title: "Bachelor's in Business Administration",
+      trabalhos_eyebrow: "Applied work", trabalhos_title: "PM3 program work samples",
+      trabalhos_desc: "Practical projects developed throughout the PM3 program, applying each module's concepts to real product contexts.",
+      trabalho1_h4: "Market research — Self-service kiosks in Brazil",
+      trabalho1_desc: "Landing page developed as a practical assignment for the Product Management track, presenting market research on self-service kiosks in Brazil. (Content in Portuguese.)",
+      trabalho2_h4: "AI-assisted screen prototyping — Claude + Lovable and Claude + Figma",
+      trabalho2_desc: "Practical exercise from the PM3 Product Discovery track: starting from a real backlog task, I used Claude to craft the prompt and Lovable to prototype the screens for a self-service kiosk service. I've also applied the Claude + Figma combination for screen prototyping in internal company projects.",
+      trabalho_cta: "View work →",
       competencias_eyebrow: "Skills", competencias_title: "Skills, certifications and languages",
       skills_h3: "Core skills", certs_h3: "Certifications", langs_h3: "Languages",
-      chip1: "Product strategy", chip8: "Backlog and roadmap management",
-      cert2: "Scaled Scrum: LeSS Framework", cert3: "Communication and Public Speaking", cert4: "JavaScript Authority Certificate", cert6: "English Language",
+      chip1: "Product strategy", chip8: "Backlog and roadmap management", chip_req: "Requirements gathering and technical documentation", chip_sdd: "Spec-Driven Development (SDD)", chip_ia_gov: "AI Governance",
+      cert2: "Scaled Scrum: LeSS Framework", cert3: "Communication and Public Speaking", cert8: "PMI Essentials — M.O.R.E. Maximizing Project Success",
       lang1_name: "Portuguese", lang1_level: "Native", lang2_name: "English", lang3_name: "Spanish", lang4_name: "Italian",
       pesquisa_eyebrow: "Research & community", pesquisa_title: "Research, publications and volunteering",
       pesquisa_desc: "Where product and project practice meets scientific grounding and community.",
@@ -1212,40 +1203,42 @@
       card2_desc: "Paper on the perception of the PMBOK® Guide 7th edition among Brazilian practitioners, proposing the TAB-PMBOK7 taxonomy, with a dataset published on Zenodo.",
       card2_meta: "Submitted to CSUR journal",
       card3_desc: "2D serious game about burnout and software project management, born from the master's research, accepted at SE4Games 2026, a CBSoft workshop.",
-      card4_desc: "Volunteer at the Rio Grande do Sul chapter of the Project Management Institute, leading initiatives focused on professionalizing project and product management and developing the community.",
-      card4_meta: "Ongoing",
-      card5_h3: "5,000 followers on LinkedIn",
-      card5_desc: "A community built through weekly posts on project management, career and technology, including the Kickstart Monday series.",
-      card5_meta: "Milestone reached in 2026",
+      card4_desc: "Volunteer at PMI Rio Grande do Sul since February 2022, having held roles as Project Analyst, Project Manager, Director of Education, Director of Strategic Events, and Implementation Project Manager for the Vale do Taquari chapter. I currently serve as a volunteer PMO Analyst and support the sales team for the PMI-RS Summit 2026.",
+      card4_meta: "Volunteer since 2022",
+      card5_h3: "\"Hora do Refinamento\" LinkedIn newsletter",
+      card5_desc: "Weekly newsletter published on Saturdays on LinkedIn, now with more than 20 editions on project management, requirements, AI governance, information security and software quality — part of a community that has grown past 5,000 followers.",
+      card5_meta: "Published since October 2026",
       mentoria_eyebrow: "Service", mentoria_title: "Tech career mentoring",
       mentoria_h3: "Built case by case, starting from where you want to go",
       mentoria_p: "I work with people entering the tech industry, switching careers, or looking to level up, from development to IT project management. Every session is recorded, and at the end you receive a full analysis with strategies to reach your goal.",
       mentoria_cta: "Talk about mentoring →", mentoria_slots_label: "Available time slots",
-      mentoria_slot1: "Tuesdays and Thursdays · 6pm–8pm", mentoria_slot2: "Saturdays · 1pm–3pm", mentoria_slot3: "Limited to 6 people per week",
+      mentoria_slot1: "Tuesdays and Thursdays · 6pm–8pm", mentoria_slot2: "Saturdays · 1pm–3pm",
       footer_location: "Inaiara Soares dos Santos Seibel — Santa Cruz do Sul, RS, Brazil",
       meta_title: "Inaiara Seibel — Software Project Manager, Digital Products & AI",
-      meta_description: "Portfolio of Inaiara Seibel: software development project manager, digital products and AI. PMP®, Senior Product Owner, lecturer and researcher in Software Engineering."
+      meta_description: "Portfolio of Inaiara Seibel: PMP® project manager specializing in governance, AI and quality (ISO 9001, 27001, 27002) in software development teams. Senior Product Owner, lecturer and researcher in Software Engineering."
     },
     es: {
       brand_tagline: "portafolio profesional",
-      nav_sobre: "Sobre mí", nav_experiencia: "Experiencia", nav_projetos: "Proyectos", nav_formacao: "Formación",
+      nav_sobre: "Sobre mí", nav_experiencia: "Experiencia", nav_projetos: "Proyectos", nav_formacao: "Formación", nav_trabalhos: "Trabajos",
       nav_competencias: "Competencias", nav_pesquisa: "Investigación", nav_mentoria: "Mentoría", nav_contato: "Contacto",
       hero_eyebrow: "Portafolio profesional",
-      hero_headline_pre: "Gestión de proyectos y productos de software guiada por",
-      hero_headline_accent: "estrategia, datos e IA",
-      hero_sub: "Soy Inaiara Seibel, PMP®, con una sólida formación en Ingeniería de Software y experiencia de punta a punta en productos y proyectos digitales complejos — desde el discovery hasta el soporte, siempre enfocada en el valor de negocio y la eficiencia operativa.",
-      hero_tag1: "Gerente de Proyectos de TI", hero_tag2: "Product Owner Sénior", hero_tag4: "IA Aplicada a Proyectos", hero_tag5: "Ingeniería de Software",
-      fact1_label: "años en proyectos y productos de TI", fact2_label: "certificación vigente hasta 2029", fact3_label: "Ingeniería de Software · Unipampa",
-      fact4_num: "5 mil+", fact4_label: "personas en la comunidad de LinkedIn",
-      sobre_eyebrow: "Sobre mí", sobre_title: "Vínculo estratégico entre negocio, tecnología y personas",
-      sobre_p1: "Soy Product Owner con sólida formación en Ingeniería de Software, actuando en el diseño, evolución y sostenibilidad de productos digitales complejos, con foco en valor de negocio, experiencia de usuario y eficiencia operativa. Mi trabajo combina visión técnica, analítica y estratégica, lo que me permite transitar con seguridad entre negocio y tecnología.",
-      sobre_p2: "Actúo de punta a punta en el ciclo de vida del producto: lidero discovery continuo, definición y priorización de backlog, planificación y seguimiento de roadmap, refinamiento de requisitos y apoyo a la evolución y migración de sistemas. Tengo experiencia en diferentes contextos — productos SaaS, plataformas de autoatención y sistemas corporativos — siempre orientada por datos, hipótesis y métricas, aplicando metodologías ágiles, prácticas de product discovery y fuerte colaboración con equipos multidisciplinarios.",
+      hero_headline_pre: "Gestión de proyectos y productos digitales con",
+      hero_headline_accent: "gobernanza, IA y calidad",
+      hero_sub: "Soy Inaiara Seibel, PMP®, gerente de proyectos y productos digitales especializada en gobernanza, implementación de IA y normas de calidad (ISO 9001, ISO 27001 e ISO 27002) en equipos de desarrollo de software. Actualmente actúo como Product Owner Sénior, aplicando esa visión de punta a punta —desde el discovery hasta el soporte— siempre orientada a la entrega continua de valor.",
+      hero_tag1: "Gerente de Proyectos PMP®", hero_tag2: "Gobernanza e IA", hero_tag4: "Spec-Driven Development", hero_tag5: "ISO 9001 · 27001 · 27002",
+      fact1_label: "años en gestión de proyectos de TI", fact2_label: "certificación PMP® vigente hasta 2029", fact3_label: "Ingeniería de Software · Unipampa",
+      fact4_num: "ISO", fact4_label: "9001 · 27001 · 27002 — gobernanza y calidad",
+      sobre_eyebrow: "Sobre mí", sobre_title: "Líder de proyectos con autoridad en gobernanza, IA y calidad",
+      sobre_p1: "Soy gerente de proyectos certificada PMP®, con sólida formación en Ingeniería de Software, especializada en gobernanza de proyectos, implementación de IA y normas de calidad —ISO 9001, ISO 27001 e ISO 27002— en equipos de desarrollo. Mi trabajo combina visión técnica, analítica y estratégica, lo que me permite transitar con seguridad entre negocio, tecnología y cumplimiento.",
+      sobre_p2: "Actualmente actúo como Product Owner Sénior, aplicando esa visión de punta a punta en el ciclo de vida del producto: lidero discovery continuo, definición y priorización de backlog, planificación y seguimiento de roadmap, refinamiento de requisitos y apoyo a la evolución y migración de sistemas —con práctica en Spec-Driven Development (SDD). Tengo experiencia en diferentes contextos — productos SaaS, plataformas de autoatención y sistemas corporativos — siempre orientada por datos, hipótesis y métricas, aplicando metodologías ágiles y fuerte colaboración con equipos multidisciplinarios.",
       sobre_p3: "A lo largo de mi carrera, actúo como vínculo estratégico entre stakeholders, equipos de ingeniería y usuarios finales, contribuyendo a un alcance y priorización más claros, menor riesgo y retrabajo, decisiones más informadas y entregas sostenibles y escalables. Soy Analista de Sistemas, Licenciada en Computación, tengo un MBA en Ingeniería de Software y un MBA en Gestión de Proyectos y Métodos Ágiles, y actualmente curso una Maestría en Ingeniería de Software — lo que fortalece mi actuación práctica con pensamiento crítico, base científica y mentalidad de mejora continua.",
-      sobre_p4: "También soy voluntaria en el PMI-RS, liderando iniciativas orientadas a la profesionalización de la gestión de proyectos y productos. Creo en el impacto de la tecnología cuando está guiada por una visión de producto clara y por una fuerte colaboración entre personas, procesos y estrategia.",
+      sobre_p4: "También soy voluntaria en el PMI-RS, liderando iniciativas orientadas a la profesionalización de la gestión de proyectos y productos, y publico semanalmente la newsletter \"Hora do Refinamento\" en LinkedIn, con artículos sobre gobernanza de IA, seguridad de la información y calidad en proyectos de software. Creo en el impacto de la tecnología cuando está guiada por una gobernanza clara y por una fuerte colaboración entre personas, procesos y estrategia.",
       experiencia_eyebrow: "Trayectoria profesional", experiencia_title: "Experiencia",
       experiencia_desc: "Del primer contacto con sistemas de información a la gestión de proyectos y productos de software de punta a punta.",
       exp1_tag: "Producto", exp1_period: "Diciembre de 2024 — actual · Santa Cruz do Sul, Brasil", exp1_title: "Product Owner Sénior",
-      exp1_desc: "Responsable de la solución de totems de autoatención para clientes de gran porte como AEGEA, SEPLAG y SANEPAR, actuando como vínculo estratégico entre negocio y desarrollo. Lidero la gestión y priorización del backlog, el refinamiento de requisitos con equipos multidisciplinarios, la planificación y seguimiento del roadmap y el apoyo a procesos de migración y evolución de sistemas, siempre orientada a la entrega continua de valor.",
+      exp1_desc: "Actúo simultáneamente en cerca de 6 proyectos y productos de totems de autoatención para clientes de diferentes sectores, siendo el vínculo estratégico entre negocio y desarrollo. Desde noviembre de 2026 también formo parte del equipo de Cashless. Lidero la gestión y priorización del backlog, el refinamiento de requisitos con equipos multidisciplinarios, la planificación y seguimiento del roadmap —incluyendo la reconstrucción del módulo de pagos de la plataforma— y el apoyo a procesos de migración y evolución de sistemas, siempre orientada a la entrega continua de valor.",
+      exp_pmirs_tag: "Voluntariado", exp_pmirs_period: "Febrero de 2022 — actual · Voluntariado", exp_pmirs_title: "Voluntaria — Trayectoria de Liderazgo",
+      exp_pmirs_desc: "Asumí roles crecientes de liderazgo voluntario en el PMI-RS: Analista de Proyectos (feb/2022–jul/2022), Gerente de Proyectos del Equipo Ágil (jul/2022–ene/2023), Directora de Educación (ene/2023–ene/2025), Directora de Eventos Estratégicos (ene/2025–mar/2025) y Gerente de Proyectos de Implementación del Núcleo Vale do Taquari (mar/2025–ene/2026). Desde octubre de 2026, actúo como Gerente de Proyectos de Ventas del PMIRS Summit, liderando un equipo de nueve voluntarios en la prospección y relación con patrocinadores y socios comerciales del mayor evento de gestión de proyectos de Rio Grande do Sul.",
       exp2_tag: "Docencia", exp2_period: "Julio — diciembre de 2025 · Santa Cruz do Sul, Brasil", exp2_title: "Profesora",
       exp2_desc: "Docente de la asignatura de Análisis y Diseño de Sistemas en el curso Técnico en Informática.",
       exp3_tag: "Docencia", exp3_period: "Marzo de 2023 — diciembre de 2024", exp3_title: "Profesora",
@@ -1270,32 +1263,14 @@
       imply_role: "Product Owner Sénior · dic/2024–actual", psbr_role: "Gerente de Proyectos de TI Sénior (PMO) · 2023–2024",
       projetas_role: "Analista de Proyectos Pleno (Scrum Master) · 2022–2023 · Uberlândia, Brasil", paipe_role: "Analista de Negocios Pleno · 2021–2022",
       premium_role: "Analista de Sistemas de TI Júnior · 2021", eletro_role: "Analista y Desarrolladora de Sistemas · 2018",
-      impact_label: "Impacto", role_po_backlog: "Rol: Product Owner Sénior — backlog, roadmap y requisitos", role_po_internal: "Rol: Product Owner Sénior (producto interno)",
+      impact_label: "Impacto", role_po_backlog: "Rol: Product Owner Sénior — backlog, roadmap y requisitos",
       role_ba_pm: "Rol: Analista de Negocios y Gestora de Proyecto",
-      p_sanepar_h4: "SANEPAR — totem de autoatención",
-      p_sanepar_desc: "Lidero el desarrollo de la solución de totems de autoatención para SANEPAR, compañía de saneamiento de Paraná, actuando como vínculo estratégico entre las necesidades de negocio del cliente y el equipo de desarrollo.",
-      p_sanepar_impact: "SANEPAR presta servicio de agua y alcantarillado a 345 municipios de Paraná, con el 100% de la población urbana abastecida con agua tratada. El totem que ayudo a evolucionar es uno de los canales de atención de esta operación a escala estatal.",
-      p_sabesp_h4: "SABESP — totem de autoatención",
-      p_sabesp_desc: "Lidero el desarrollo de la solución de totems de autoatención para SABESP, compañía de saneamiento del estado de São Paulo, actuando como vínculo estratégico entre las necesidades de negocio del cliente y el equipo de desarrollo.",
-      p_sabesp_impact: "SABESP abastece a más de 30 millones de personas en 376 municipios paulistas, siendo una de las mayores compañías de saneamiento del mundo en número de personas atendidas. El totem es uno de los puntos de contacto de esta base de clientes con la compañía.",
-      p_celesc_h4: "CELESC — totem de autoatención",
-      p_celesc_desc: "Lidero el desarrollo de la solución de totems de autoatención para CELESC, distribuidora de energía eléctrica de Santa Catarina, actuando como vínculo estratégico entre las necesidades de negocio del cliente y el equipo de desarrollo.",
-      p_celesc_impact: "CELESC atiende a más de 3,3 millones de unidades consumidoras en 285 municipios de Santa Catarina y Paraná, lo que le da al totem de autoatención un papel relevante en la capilaridad de la atención al consumidor final.",
-      p_aguaspi_h4: "AEGEA Águas do Piauí — totem de autoatención",
-      p_aguaspi_desc: "Lidero el desarrollo de la solución de totems de autoatención para Águas do Piauí, concesionaria del grupo AEGEA responsable del saneamiento en el estado, actuando como vínculo estratégico entre las necesidades de negocio del cliente y el equipo de desarrollo.",
-      p_aguaspi_impact: "Águas do Piauí atiende a más de 2,3 millones de personas en 221 municipios de Piauí, en una concesión que sigue en expansión por el estado. El totem se suma a los canales digitales (app y central 24h) que sostienen esta atención a gran escala.",
-      p_aguaspa_h4: "AEGEA Águas do Pará — totem de autoatención",
-      p_aguaspa_desc: "Lidero el desarrollo de la solución de totems de autoatención para Águas do Pará, concesionaria del grupo AEGEA responsable del saneamiento en el estado, actuando como vínculo estratégico entre las necesidades de negocio del cliente y el equipo de desarrollo.",
-      p_aguaspa_impact: "Águas do Pará ya atiende a más de 5,3 millones de personas en 119 municipios de Pará, incluyendo Belém, ciudad sede de la COP30, en un contrato que prevé universalizar el saneamiento en el estado hasta 2033. El totem es parte de la estructura de atención de esta operación en plena expansión.",
-      p_seplag_h4: "SEPLAG MG — totem de autoatención",
-      p_seplag_desc: "Lidero el desarrollo de la solución de totems de autoatención para SEPLAG MG, Secretaría de Estado de Planificación y Gestión de Minas Gerais, actuando como vínculo estratégico entre las necesidades de negocio del cliente y el equipo de desarrollo.",
-      p_seplag_impact: "SEPLAG MG coordina una red estatal de Unidades de Atención Integrada (UAIs) con terminales de autoatención distribuidos por todas las regiones de Minas Gerais, ampliando la autonomía de la población para acceder a servicios públicos sin depender de la atención presencial.",
-      p_ecommerce_h4: "E-commerce embarcado — venta de entradas vía autoatención",
-      p_ecommerce_desc: "Soy Product Owner del producto interno de e-commerce embarcado en el totem, responsable de la venta de entradas directamente vía autoatención.",
-      p_ecommerce_impact: "Le dio al cliente final un canal de compra autónomo, disponible fuera del horario de atención presencial, reduciendo filas y la dependencia de un empleado para la venta de entradas.",
-      p_bowling_h4: "Bowling — venta de entradas y apertura de pista",
-      p_bowling_desc: "Soy Product Owner del producto Bowling, totem de autoatención que permite al cliente comprar entradas y abrir su propia pista de boliche sin intervención de un empleado.",
-      p_bowling_impact: "Automatizó etapas de la atención presencial en boleras, agilizando el inicio del juego para el cliente final y reduciendo la necesidad de empleados dedicados a esa tarea.",
+      p_totens_h4: "Totems de autoatención — múltiples sectores",
+      p_totens_desc: "Actúo simultáneamente en cerca de 6 proyectos y productos de totems de autoatención para clientes de diferentes sectores — saneamiento, energía y sector público —, siendo el vínculo estratégico entre las necesidades de negocio de cada cliente y los equipos de desarrollo.",
+      p_totens_impact: "Cada totem amplía la autonomía de la población en el acceso a servicios esenciales, reduciendo filas y la dependencia de la atención presencial en operaciones a escala estatal.",
+      p_cashless_h4: "Cashless — autoatención sin dinero físico",
+      p_cashless_desc: "Desde noviembre de 2026, también actúo en el equipo de Cashless de IMPLY, apoyando el desarrollo de soluciones de pago sin dinero físico integradas a los totems de autoatención, incluyendo la reconstrucción del módulo de pagos de la plataforma.",
+      p_cashless_impact: "Amplía las formas de pago disponibles en los totems y refuerza la confiabilidad de la operación financiera detrás de cada transacción.",
       p_psbr_h4: "PMO y gestión de proyectos para grupo funerario de 5 empresas", p_psbr_role: "Rol: Gerente de PMO y gerente de proyectos",
       p_psbr_desc: "Atendí a un grupo empresarial del rubro funerario formado por cinco empresas — Museu Haas, Funerária Haas (empresa centenaria del sector), Neuhaus Crematório e Capelas, Plano Boa Vida y Crematório Pet — a cargo de la gestión del ERP del grupo y de los sitios institucionales de Plano Boa Vida y Crematório Pet, actuando como Gerente de PMO y gerente de proyectos.",
       p_psbr_impact: "Centralizó la gobernanza de proyectos y sistemas de un grupo con cinco empresas distintas bajo un único frente de PMO, garantizando consistencia de procesos, plazos y presupuesto entre las unidades y sosteniendo la operación digital (ERP y sitios) que da soporte a la atención en un sector donde la confianza y la continuidad son esenciales para las familias en momentos sensibles.",
@@ -1326,6 +1301,7 @@
       p_eletro_desc: "Cuidaba el sitio donde se actualizaban los datos de los sensores de la planta termoeléctrica de Candiota (UTE Candiota III) en tiempo real, garantizando que la información técnica exhibida públicamente estuviera siempre correcta y disponible.",
       p_eletro_impact: "La planta que representaban esos datos tenía 350 MW de capacidad instalada — cerca del 9% de toda la demanda de energía de Rio Grande do Sul en ese momento. Mantener esos datos confiables y actualizados sostenía la transparencia de la información operativa de una planta con peso real en la matriz energética del estado.",
       formacao_eyebrow: "Formación académica", formacao_title: "Formación",
+      edu_pm3_period: "Sep/2026 – en curso", edu_pm3_title: "Formación PM3", edu_pm3_status: "Membership completo, con el plan de completar las 10 formaciones de la escuela en 1 año. Completadas: Product Management (6/6 módulos) y Product Discovery. En curso: AI Product Builder, AI Product Specialist, Analista de Datos, Product Analytics, Product Design, Product Growth, Product Leadership y Product Marketing.",
       edu1_period: "Ene/2025 – Dic/2026 · en curso", edu1_title: "Maestría en Ingeniería de Software",
       edu2_period: "Sep/2024 – Oct/2025", edu2_title: "MBA en Gestión de Proyectos y Metodologías Ágiles",
       edu3_period: "Mar/2023 – Ago/2024", edu3_title: "MBA en Ingeniería de Software",
@@ -1333,10 +1309,17 @@
       edu5_period: "Ene/2020 – May/2021", edu5_title: "Posgrado en Derecho Electrónico",
       edu6_title: "Tecnólogo en Análisis y Desarrollo de Sistemas", edu7_title: "Técnico en Informática para Internet",
       edu8_period: "Dic/2012 – Ene/2016", edu8_title: "Licenciatura en Administración",
+      trabalhos_eyebrow: "Trabajos aplicados", trabalhos_title: "Trabajos de la formación PM3",
+      trabalhos_desc: "Proyectos prácticos desarrollados a lo largo de la formación PM3, aplicando los conceptos de cada módulo en contextos reales de producto.",
+      trabalho1_h4: "Investigación de mercado — Totems de autoatención en Brasil",
+      trabalho1_desc: "Landing page desarrollada como trabajo práctico de la formación en Product Management, con una investigación de mercado sobre totems de autoatención en Brasil. (Contenido en portugués.)",
+      trabalho2_h4: "Prototipado de pantallas con IA — Claude + Lovable y Claude + Figma",
+      trabalho2_desc: "Ejercicio práctico de la formación en Product Discovery de la PM3: a partir de una tarea real de backlog, usé Claude para elaborar el prompt y Lovable para prototipar las pantallas de un servicio de totem de autoatención. También apliqué la combinación Claude + Figma para prototipado de pantallas en proyectos internos de la empresa.",
+      trabalho_cta: "Ver trabajo →",
       competencias_eyebrow: "Competencias", competencias_title: "Competencias, certificaciones e idiomas",
       skills_h3: "Principales competencias", certs_h3: "Certificaciones", langs_h3: "Idiomas",
-      chip1: "Estrategia de productos", chip8: "Gestión de backlog y roadmap",
-      cert2: "Scrum Escalado: LeSS Framework", cert3: "Comunicación y Oratoria", cert4: "Certificado de Autoridad: JavaScript", cert6: "Idioma Inglés",
+      chip1: "Estrategia de productos", chip8: "Gestión de backlog y roadmap", chip_req: "Relevamiento de requisitos y documentación técnica", chip_sdd: "Spec-Driven Development (SDD)", chip_ia_gov: "Gobernanza de IA",
+      cert2: "Scrum Escalado: LeSS Framework", cert3: "Comunicación y Oratoria", cert8: "PMI Essentials — M.O.R.E. Maximizing Project Success",
       lang1_name: "Portugués", lang1_level: "Nativo", lang2_name: "Inglés", lang3_name: "Español", lang4_name: "Italiano",
       pesquisa_eyebrow: "Investigación y comunidad", pesquisa_title: "Investigación, publicaciones y voluntariado",
       pesquisa_desc: "Donde la práctica de producto y proyecto se encuentra con el sustento científico y la comunidad.",
@@ -1348,40 +1331,42 @@
       card2_desc: "Artículo sobre la percepción de la 7ª edición del PMBOK® Guide entre profesionales brasileños, proponiendo la taxonomía TAB-PMBOK7, con dataset publicado en Zenodo.",
       card2_meta: "Enviado a la revista CSUR",
       card3_desc: "Juego serio 2D sobre burnout y gerencia de proyectos de software, fruto de la investigación de maestría, aceptado en SE4Games 2026, workshop de CBSoft.",
-      card4_desc: "Voluntaria en el capítulo gaúcho del Project Management Institute, liderando iniciativas orientadas a la profesionalización de la gestión de proyectos y productos y al desarrollo de la comunidad.",
-      card4_meta: "Actuación continua",
-      card5_h3: "5 mil seguidores en LinkedIn",
-      card5_desc: "Comunidad construida con publicaciones semanales sobre gestión de proyectos, carrera y tecnología, incluyendo la serie Kickstart Monday.",
-      card5_meta: "Hito alcanzado en 2026",
+      card4_desc: "Voluntaria en el PMI Rio Grande do Sul desde febrero de 2022, habiendo ocupado los cargos de Analista de Proyectos, Gerente de Proyectos, Directora de Educación, Directora de Eventos Estratégicos y Gerente de Proyectos de Implementación del núcleo Vale do Taquari. Actualmente actúo como Analista de PMO voluntaria y apoyo al equipo de ventas del PMI-RS Summit 2026.",
+      card4_meta: "Voluntaria desde 2022",
+      card5_h3: "Newsletter \"Hora do Refinamento\" en LinkedIn",
+      card5_desc: "Newsletter semanal publicada los sábados en LinkedIn, ya con más de 20 ediciones sobre gestión de proyectos, requisitos, gobernanza de IA, seguridad de la información y calidad en software — parte de una comunidad que ya supera los 5 mil seguidores.",
+      card5_meta: "Publicada desde octubre de 2026",
       mentoria_eyebrow: "Servicio", mentoria_title: "Mentoría de carrera en tecnología",
       mentoria_h3: "Construida caso a caso, a partir de adónde quieres llegar",
       mentoria_p: "Atiendo a personas que están entrando al mercado de tecnología, migrando de área o buscando perfeccionarse, desde el desarrollo hasta la gestión de proyectos de TI. Cada sesión se graba y, al final, recibes un análisis completo con estrategias para alcanzar tu objetivo.",
       mentoria_cta: "Hablar sobre mentoría →", mentoria_slots_label: "Horarios disponibles",
-      mentoria_slot1: "Martes y jueves · 18h a 20h", mentoria_slot2: "Sábados · 13h a 15h", mentoria_slot3: "Cupos limitados a 6 personas por semana",
+      mentoria_slot1: "Martes y jueves · 18h a 20h", mentoria_slot2: "Sábados · 13h a 15h",
       footer_location: "Inaiara Soares dos Santos Seibel — Santa Cruz do Sul, RS, Brasil",
       meta_title: "Inaiara Seibel — Gerente de Proyectos de Software, Productos Digitales e IA",
-      meta_description: "Portafolio de Inaiara Seibel: gerente de proyectos de desarrollo de software, productos digitales e IA. PMP®, Product Owner Sénior, profesora e investigadora en Ingeniería de Software."
+      meta_description: "Portafolio de Inaiara Seibel: gerente de proyectos PMP®, especialista en gobernanza, IA y calidad (ISO 9001, 27001, 27002) en equipos de desarrollo de software. Product Owner Sénior, profesora e investigadora en Ingeniería de Software."
     },
     it: {
       brand_tagline: "portfolio professionale",
-      nav_sobre: "Chi sono", nav_experiencia: "Esperienza", nav_projetos: "Progetti", nav_formacao: "Formazione",
+      nav_sobre: "Chi sono", nav_experiencia: "Esperienza", nav_projetos: "Progetti", nav_formacao: "Formazione", nav_trabalhos: "Lavori",
       nav_competencias: "Competenze", nav_pesquisa: "Ricerca", nav_mentoria: "Mentoring", nav_contato: "Contatto",
       hero_eyebrow: "Portfolio professionale",
-      hero_headline_pre: "Gestione di progetti e prodotti software guidata da",
-      hero_headline_accent: "strategia, dati e IA",
-      hero_sub: "Sono Inaiara Seibel, PMP®, con una solida formazione in Ingegneria del Software ed esperienza end-to-end in prodotti e progetti digitali complessi — dalla discovery al mantenimento, sempre con focus sul valore di business e sull'efficienza operativa.",
-      hero_tag1: "Project Manager IT", hero_tag2: "Product Owner Senior", hero_tag4: "IA Applicata ai Progetti", hero_tag5: "Ingegneria del Software",
-      fact1_label: "anni in progetti e prodotti IT", fact2_label: "certificazione valida fino al 2029", fact3_label: "Ingegneria del Software · Unipampa",
-      fact4_num: "5 mila+", fact4_label: "persone nella community di LinkedIn",
-      sobre_eyebrow: "Chi sono", sobre_title: "Collegamento strategico tra business, tecnologia e persone",
-      sobre_p1: "Sono una Product Owner con una solida formazione in Ingegneria del Software, che lavora sulla progettazione, evoluzione e sostenibilità di prodotti digitali complessi, con focus su valore di business, esperienza utente ed efficienza operativa. Il mio lavoro combina visione tecnica, analitica e strategica, il che mi permette di muovermi con sicurezza tra business e tecnologia.",
-      sobre_p2: "Lavoro end-to-end lungo tutto il ciclo di vita del prodotto: guido la discovery continua, la definizione e priorizzazione del backlog, la pianificazione e il monitoraggio della roadmap, il raffinamento dei requisiti e il supporto all'evoluzione e migrazione dei sistemi. Ho esperienza in diversi contesti — prodotti SaaS, piattaforme di self-service e sistemi aziendali — sempre guidata da dati, ipotesi e metriche, applicando metodologie agili, pratiche di product discovery e una forte collaborazione con team multidisciplinari.",
+      hero_headline_pre: "Gestione di progetti e prodotti digitali con",
+      hero_headline_accent: "governance, IA e qualità",
+      hero_sub: "Sono Inaiara Seibel, PMP®, project manager e product manager specializzata in governance, implementazione dell'IA e standard di qualità (ISO 9001, ISO 27001 e ISO 27002) nei team di sviluppo software. Attualmente lavoro come Product Owner Senior, applicando questa visione end-to-end — dalla discovery al mantenimento — sempre orientata alla consegna continua di valore.",
+      hero_tag1: "Project Manager PMP®", hero_tag2: "Governance & IA", hero_tag4: "Spec-Driven Development", hero_tag5: "ISO 9001 · 27001 · 27002",
+      fact1_label: "anni nella gestione di progetti IT", fact2_label: "certificazione PMP® valida fino al 2029", fact3_label: "Ingegneria del Software · Unipampa",
+      fact4_num: "ISO", fact4_label: "9001 · 27001 · 27002 — governance e qualità",
+      sobre_eyebrow: "Chi sono", sobre_title: "Leader di progetto con autorità in governance, IA e qualità",
+      sobre_p1: "Sono una project manager certificata PMP®, con una solida formazione in Ingegneria del Software, specializzata in governance dei progetti, implementazione dell'IA e standard di qualità — ISO 9001, ISO 27001 e ISO 27002 — nei team di sviluppo. Il mio lavoro combina visione tecnica, analitica e strategica, il che mi permette di muovermi con sicurezza tra business, tecnologia e conformità.",
+      sobre_p2: "Attualmente lavoro come Product Owner Senior, applicando questa visione end-to-end lungo tutto il ciclo di vita del prodotto: guido la discovery continua, la definizione e priorizzazione del backlog, la pianificazione e il monitoraggio della roadmap, il raffinamento dei requisiti e il supporto all'evoluzione e migrazione dei sistemi — con pratica in Spec-Driven Development (SDD). Ho esperienza in diversi contesti — prodotti SaaS, piattaforme di self-service e sistemi aziendali — sempre guidata da dati, ipotesi e metriche, applicando metodologie agili e una forte collaborazione con team multidisciplinari.",
       sobre_p3: "Nel corso della mia carriera, ho agito come collegamento strategico tra stakeholder, team di ingegneria e utenti finali, contribuendo a uno scope e una priorizzazione più chiari, minori rischi e rework, decisioni più informate e consegne sostenibili e scalabili. Sono un'Analista di Sistemi, laureata in Informatica (indirizzo didattico), con un MBA in Ingegneria del Software e un MBA in Project Management e Metodi Agili, e sto attualmente frequentando un Master in Ingegneria del Software — il che rafforza la mia pratica con pensiero critico, basi scientifiche e mentalità di miglioramento continuo.",
-      sobre_p4: "Sono anche volontaria presso il PMI-RS, dove guido iniziative volte alla professionalizzazione della gestione di progetti e prodotti. Credo nell'impatto della tecnologia quando è guidata da una visione di prodotto chiara e da una forte collaborazione tra persone, processi e strategia.",
+      sobre_p4: "Sono anche volontaria presso il PMI-RS, dove guido iniziative volte alla professionalizzazione della gestione di progetti e prodotti, e pubblico settimanalmente la newsletter \"Hora do Refinamento\" su LinkedIn, con articoli su governance dell'IA, sicurezza delle informazioni e qualità nei progetti software. Credo nell'impatto della tecnologia quando è guidata da una governance chiara e da una forte collaborazione tra persone, processi e strategia.",
       experiencia_eyebrow: "Percorso professionale", experiencia_title: "Esperienza",
       experiencia_desc: "Dal primo contatto con i sistemi informativi alla gestione end-to-end di progetti e prodotti software.",
       exp1_tag: "Prodotto", exp1_period: "Dicembre 2024 — attuale · Santa Cruz do Sul, Brasile", exp1_title: "Product Owner Senior",
-      exp1_desc: "Responsabile della soluzione di totem self-service per grandi clienti come AEGEA, SEPLAG e SANEPAR, agendo come collegamento strategico tra business e sviluppo. Guido la gestione e priorizzazione del backlog, il raffinamento dei requisiti con team multidisciplinari, la pianificazione e il monitoraggio della roadmap e il supporto ai processi di migrazione ed evoluzione dei sistemi, sempre orientata alla consegna continua di valore.",
+      exp1_desc: "Lavoro simultaneamente su circa 6 progetti e prodotti di totem self-service per clienti di settori diversi, fungendo da collegamento strategico tra business e sviluppo. Da novembre 2026 faccio parte anche del team Cashless. Guido la gestione e priorizzazione del backlog, il raffinamento dei requisiti con team multidisciplinari, la pianificazione e il monitoraggio della roadmap — inclusa la ricostruzione del modulo di pagamento della piattaforma — e il supporto ai processi di migrazione ed evoluzione dei sistemi, sempre orientata alla consegna continua di valore.",
+      exp_pmirs_tag: "Volontariato", exp_pmirs_period: "Febbraio 2022 — attuale · Volontariato", exp_pmirs_title: "Volontaria — Percorso di Leadership",
+      exp_pmirs_desc: "Ho assunto ruoli di leadership volontaria progressivamente più senior presso il PMI-RS: Analista di Progetti (feb/2022–lug/2022), Project Manager del Team Agile (lug/2022–gen/2023), Direttrice dell'Educazione (gen/2023–gen/2025), Direttrice degli Eventi Strategici (gen/2025–mar/2025) e Project Manager di Implementazione del Núcleo Vale do Taquari (mar/2025–gen/2026). Da ottobre 2026, sono Project Manager Vendite del PMIRS Summit, alla guida di un team di nove volontari nella prospezione e nella gestione delle relazioni con sponsor e partner commerciali del più grande evento di project management del Rio Grande do Sul.",
       exp2_tag: "Insegnamento", exp2_period: "Luglio — dicembre 2025 · Santa Cruz do Sul, Brasile", exp2_title: "Docente",
       exp2_desc: "Docente del corso di Analisi e Progettazione dei Sistemi nell'ambito del corso tecnico in Informatica.",
       exp3_tag: "Insegnamento", exp3_period: "Marzo 2023 — dicembre 2024", exp3_title: "Docente",
@@ -1406,32 +1391,14 @@
       imply_role: "Product Owner Senior · dic/2024–attuale", psbr_role: "Project Manager IT Senior (PMO) · 2023–2024",
       projetas_role: "Project Analyst (Scrum Master) · 2022–2023 · Uberlândia, Brasile", paipe_role: "Business Analyst · 2021–2022",
       premium_role: "Analista di Sistemi IT Junior · 2021", eletro_role: "Analista e Sviluppatrice di Sistemi · 2018",
-      impact_label: "Impatto", role_po_backlog: "Ruolo: Product Owner Senior — backlog, roadmap e requisiti", role_po_internal: "Ruolo: Product Owner Senior (prodotto interno)",
+      impact_label: "Impatto", role_po_backlog: "Ruolo: Product Owner Senior — backlog, roadmap e requisiti",
       role_ba_pm: "Ruolo: Business Analyst e Project Manager",
-      p_sanepar_h4: "SANEPAR — totem self-service",
-      p_sanepar_desc: "Guido lo sviluppo della soluzione di totem self-service per SANEPAR, l'azienda di servizi idrici dello stato del Paraná, agendo come collegamento strategico tra le esigenze di business del cliente e il team di sviluppo.",
-      p_sanepar_impact: "SANEPAR fornisce servizi idrici e fognari a 345 comuni del Paraná, con il 100% della popolazione urbana rifornita di acqua trattata. Il totem che contribuisco a far evolvere è uno dei canali di assistenza di questa operazione su scala statale.",
-      p_sabesp_h4: "SABESP — totem self-service",
-      p_sabesp_desc: "Guido lo sviluppo della soluzione di totem self-service per SABESP, l'azienda di servizi idrici dello stato di San Paolo, agendo come collegamento strategico tra le esigenze di business del cliente e il team di sviluppo.",
-      p_sabesp_impact: "SABESP rifornisce oltre 30 milioni di persone in 376 comuni dello stato di San Paolo, risultando una delle più grandi aziende di servizi idrici al mondo per numero di persone servite. Il totem è uno dei punti di contatto di questa base clienti con l'azienda.",
-      p_celesc_h4: "CELESC — totem self-service",
-      p_celesc_desc: "Guido lo sviluppo della soluzione di totem self-service per CELESC, il distributore di energia elettrica di Santa Catarina, agendo come collegamento strategico tra le esigenze di business del cliente e il team di sviluppo.",
-      p_celesc_impact: "CELESC serve oltre 3,3 milioni di utenze in 285 comuni tra Santa Catarina e Paraná, il che conferisce al totem self-service un ruolo rilevante nella capillarità del servizio al consumatore finale.",
-      p_aguaspi_h4: "AEGEA Águas do Piauí — totem self-service",
-      p_aguaspi_desc: "Guido lo sviluppo della soluzione di totem self-service per Águas do Piauí, concessionaria del gruppo AEGEA responsabile dei servizi idrici nello stato, agendo come collegamento strategico tra le esigenze di business del cliente e il team di sviluppo.",
-      p_aguaspi_impact: "Águas do Piauí serve oltre 2,3 milioni di persone in 221 comuni dello stato del Piauí, nell'ambito di una concessione in continua espansione. Il totem si aggiunge ai canali digitali (app e centrale 24h) che sostengono questo servizio su larga scala.",
-      p_aguaspa_h4: "AEGEA Águas do Pará — totem self-service",
-      p_aguaspa_desc: "Guido lo sviluppo della soluzione di totem self-service per Águas do Pará, concessionaria del gruppo AEGEA responsabile dei servizi idrici nello stato, agendo come collegamento strategico tra le esigenze di business del cliente e il team di sviluppo.",
-      p_aguaspa_impact: "Águas do Pará serve già oltre 5,3 milioni di persone in 119 comuni dello stato del Pará, inclusa Belém, città che ospita la COP30, nell'ambito di un contratto che prevede l'universalizzazione dei servizi idrici nello stato entro il 2033. Il totem fa parte della struttura di assistenza di questa operazione in piena espansione.",
-      p_seplag_h4: "SEPLAG MG — totem self-service",
-      p_seplag_desc: "Guido lo sviluppo della soluzione di totem self-service per SEPLAG MG, la Segreteria di Stato per la Pianificazione e la Gestione di Minas Gerais, agendo come collegamento strategico tra le esigenze di business del cliente e il team di sviluppo.",
-      p_seplag_impact: "SEPLAG MG coordina una rete statale di Unità di Assistenza Integrata (UAI) con terminali self-service distribuiti in tutte le regioni di Minas Gerais, ampliando l'autonomia della popolazione nell'accesso ai servizi pubblici senza dover ricorrere all'assistenza in presenza.",
-      p_ecommerce_h4: "E-commerce integrato — vendita di biglietti via self-service",
-      p_ecommerce_desc: "Sono Product Owner del prodotto interno di e-commerce integrato nel totem, responsabile della vendita di biglietti direttamente tramite self-service.",
-      p_ecommerce_impact: "Ha dato al cliente finale un canale di acquisto autonomo, disponibile al di fuori dell'orario di assistenza in presenza, riducendo le code e la dipendenza da un addetto per la vendita dei biglietti.",
-      p_bowling_h4: "Bowling — vendita biglietti e apertura pista",
-      p_bowling_desc: "Sono Product Owner del prodotto Bowling, un totem self-service che permette al cliente di acquistare i biglietti e aprire la propria pista da bowling senza l'intervento di un addetto.",
-      p_bowling_impact: "Ha automatizzato fasi dell'assistenza in presenza nei bowling, velocizzando l'inizio del gioco per il cliente finale e riducendo la necessità di addetti dedicati a questo compito.",
+      p_totens_h4: "Totem self-service — settori multipli",
+      p_totens_desc: "Lavoro simultaneamente su circa 6 progetti e prodotti di totem self-service per clienti di settori diversi — servizi idrici, energia e settore pubblico —, fungendo da collegamento strategico tra le esigenze di business di ciascun cliente e i team di sviluppo.",
+      p_totens_impact: "Ogni totem amplia l'autonomia della popolazione nell'accesso ai servizi essenziali, riducendo le code e la dipendenza dall'assistenza in presenza in operazioni su scala statale.",
+      p_cashless_h4: "Cashless — self-service senza contante",
+      p_cashless_desc: "Da novembre 2026 lavoro anche con il team Cashless di IMPLY, supportando lo sviluppo di soluzioni di pagamento senza contante integrate nei totem self-service, inclusa la ricostruzione del modulo di pagamento della piattaforma.",
+      p_cashless_impact: "Amplia le modalità di pagamento disponibili sui totem e rafforza l'affidabilità dell'operazione finanziaria dietro ogni transazione.",
       p_psbr_h4: "PMO e gestione progetti per un gruppo funerario di 5 aziende", p_psbr_role: "Ruolo: Responsabile PMO e Project Manager",
       p_psbr_desc: "Ho seguito un gruppo aziendale del settore funerario composto da cinque aziende — Museu Haas, Funerária Haas (azienda centenaria del settore), Neuhaus Crematório e Capelas, Plano Boa Vida e Crematório Pet — occupandomi della gestione dell'ERP del gruppo e dei siti istituzionali di Plano Boa Vida e Crematório Pet, agendo come Responsabile PMO e Project Manager.",
       p_psbr_impact: "Ha centralizzato la governance di progetti e sistemi di un gruppo con cinque aziende distinte sotto un unico fronte PMO, garantendo coerenza di processi, tempistiche e budget tra le unità e sostenendo l'operatività digitale (ERP e siti) che supporta l'assistenza in un settore dove fiducia e continuità sono essenziali per le famiglie in momenti delicati.",
@@ -1462,6 +1429,7 @@
       p_eletro_desc: "Mi occupavo del sito dove venivano aggiornati in tempo reale i dati dei sensori della centrale termoelettrica di Candiota (UTE Candiota III), garantendo che le informazioni tecniche mostrate pubblicamente fossero sempre corrette e disponibili.",
       p_eletro_impact: "La centrale a cui si riferivano quei dati aveva una capacità installata di 350 MW — circa il 9% dell'intera domanda energetica del Rio Grande do Sul in quel periodo. Mantenere questi dati affidabili e aggiornati sosteneva la trasparenza delle informazioni operative di un impianto dal peso reale nel mix energetico dello stato.",
       formacao_eyebrow: "Formazione accademica", formacao_title: "Formazione",
+      edu_pm3_period: "Set/2026 – in corso", edu_pm3_title: "Percorso PM3", edu_pm3_status: "Membership completo, con il piano di completare i 10 percorsi della scuola in 1 anno. Completati: Product Management (6/6 moduli) e Product Discovery. In corso: AI Product Builder, AI Product Specialist, Analista di Dati, Product Analytics, Product Design, Product Growth, Product Leadership e Product Marketing.",
       edu1_period: "Gen/2025 – Dic/2026 · in corso", edu1_title: "Master in Ingegneria del Software",
       edu2_period: "Set/2024 – Ott/2025", edu2_title: "MBA in Project Management e Metodologie Agili",
       edu3_period: "Mar/2023 – Ago/2024", edu3_title: "MBA in Ingegneria del Software",
@@ -1469,10 +1437,17 @@
       edu5_period: "Gen/2020 – Mag/2021", edu5_title: "Master post-laurea in Diritto Elettronico",
       edu6_title: "Laurea triennale in Analisi e Sviluppo dei Sistemi", edu7_title: "Diploma tecnico in Informatica per Internet",
       edu8_period: "Dic/2012 – Gen/2016", edu8_title: "Laurea in Economia Aziendale",
+      trabalhos_eyebrow: "Lavori applicati", trabalhos_title: "Lavori del percorso PM3",
+      trabalhos_desc: "Progetti pratici sviluppati durante il percorso PM3, applicando i concetti di ogni modulo a contesti reali di prodotto.",
+      trabalho1_h4: "Ricerca di mercato — Totem self-service in Brasile",
+      trabalho1_desc: "Landing page sviluppata come lavoro pratico del percorso in Product Management, con una ricerca di mercato sui totem self-service in Brasile. (Contenuto in portoghese.)",
+      trabalho2_h4: "Prototipazione di schermate con IA — Claude + Lovable e Claude + Figma",
+      trabalho2_desc: "Esercizio pratico del percorso Product Discovery della PM3: a partire da un'attività reale del backlog, ho usato Claude per elaborare il prompt e Lovable per prototipare le schermate di un servizio di totem self-service. Ho anche applicato la combinazione Claude + Figma per la prototipazione di schermate in progetti interni dell'azienda.",
+      trabalho_cta: "Vedi il lavoro →",
       competencias_eyebrow: "Competenze", competencias_title: "Competenze, certificazioni e lingue",
       skills_h3: "Competenze principali", certs_h3: "Certificazioni", langs_h3: "Lingue",
-      chip1: "Strategia di prodotto", chip8: "Gestione di backlog e roadmap",
-      cert2: "Scrum Scalato: LeSS Framework", cert3: "Comunicazione e Public Speaking", cert4: "Certificato di Competenza: JavaScript", cert6: "Lingua Inglese",
+      chip1: "Strategia di prodotto", chip8: "Gestione di backlog e roadmap", chip_req: "Raccolta requisiti e documentazione tecnica", chip_sdd: "Spec-Driven Development (SDD)", chip_ia_gov: "Governance dell'IA",
+      cert2: "Scrum Scalato: LeSS Framework", cert3: "Comunicazione e Public Speaking", cert8: "PMI Essentials — M.O.R.E. Maximizing Project Success",
       lang1_name: "Portoghese", lang1_level: "Madrelingua", lang2_name: "Inglese", lang3_name: "Spagnolo", lang4_name: "Italiano",
       pesquisa_eyebrow: "Ricerca e community", pesquisa_title: "Ricerca, pubblicazioni e volontariato",
       pesquisa_desc: "Dove la pratica di prodotto e progetto incontra il rigore scientifico e la community.",
@@ -1484,19 +1459,19 @@
       card2_desc: "Articolo sulla percezione della 7ª edizione della PMBOK® Guide tra i professionisti brasiliani, che propone la tassonomia TAB-PMBOK7, con dataset pubblicato su Zenodo.",
       card2_meta: "Sottomesso alla rivista CSUR",
       card3_desc: "Serious game 2D sul burnout e sulla gestione dei progetti software, frutto della ricerca di master, accettato al SE4Games 2026, workshop del CBSoft.",
-      card4_desc: "Volontaria presso il capitolo del Rio Grande do Sul del Project Management Institute, guidando iniziative volte alla professionalizzazione della gestione di progetti e prodotti e allo sviluppo della community.",
-      card4_meta: "Attività continuativa",
-      card5_h3: "5 mila follower su LinkedIn",
-      card5_desc: "Community costruita con post settimanali su gestione dei progetti, carriera e tecnologia, inclusa la serie Kickstart Monday.",
-      card5_meta: "Traguardo raggiunto nel 2026",
+      card4_desc: "Volontaria presso il PMI Rio Grande do Sul dal febbraio 2022, avendo ricoperto i ruoli di Analista di Progetti, Project Manager, Direttrice dell'Educazione, Direttrice degli Eventi Strategici e Project Manager per l'implementazione del nucleo Vale do Taquari. Attualmente ricopro il ruolo di Analista PMO volontaria e supporto il team vendite del PMI-RS Summit 2026.",
+      card4_meta: "Volontaria dal 2022",
+      card5_h3: "Newsletter \"Hora do Refinamento\" su LinkedIn",
+      card5_desc: "Newsletter settimanale pubblicata il sabato su LinkedIn, ormai con oltre 20 edizioni su gestione dei progetti, requisiti, governance dell'IA, sicurezza delle informazioni e qualità del software — parte di una community che supera i 5 mila follower.",
+      card5_meta: "Pubblicata da ottobre 2026",
       mentoria_eyebrow: "Servizio", mentoria_title: "Mentoring di carriera in tecnologia",
       mentoria_h3: "Costruito caso per caso, a partire da dove vuoi arrivare",
       mentoria_p: "Seguo persone che entrano nel settore tecnologico, cambiano ambito o vogliono specializzarsi, dallo sviluppo alla gestione dei progetti IT. Ogni sessione viene registrata e, alla fine, ricevi un'analisi completa con strategie per raggiungere il tuo obiettivo.",
       mentoria_cta: "Parliamo di mentoring →", mentoria_slots_label: "Orari disponibili",
-      mentoria_slot1: "Martedì e giovedì · 18:00–20:00", mentoria_slot2: "Sabato · 13:00–15:00", mentoria_slot3: "Posti limitati a 6 persone a settimana",
+      mentoria_slot1: "Martedì e giovedì · 18:00–20:00", mentoria_slot2: "Sabato · 13:00–15:00",
       footer_location: "Inaiara Soares dos Santos Seibel — Santa Cruz do Sul, RS, Brasile",
       meta_title: "Inaiara Seibel — Project Manager Software, Prodotti Digitali e IA",
-      meta_description: "Portfolio di Inaiara Seibel: project manager per lo sviluppo software, prodotti digitali e IA. PMP®, Product Owner Senior, docente e ricercatrice in Ingegneria del Software."
+      meta_description: "Portfolio di Inaiara Seibel: project manager PMP®, specialista in governance, IA e qualità (ISO 9001, 27001, 27002) in team di sviluppo software. Product Owner Senior, docente e ricercatrice in Ingegneria del Software."
     }
   };
 
